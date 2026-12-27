@@ -2,7 +2,7 @@
 ATTACH 'incentives.duckdb' AS i;
 CREATE OR REPLACE TABLE i.rebated AS
 SELECT DISTINCT wallet, try_cast(id AS INTEGER) AS market, day
-FROM read_parquet('rebates/rows_*.parquet') JOIN '00_november/markets_final.parquet' USING (condition_id) WHERE usd > 0;
+FROM read_parquet('rebates/rows_*.parquet') JOIN '../../00_november/markets_final.parquet' USING (condition_id) WHERE usd > 0;
 CREATE OR REPLACE TABLE i.rebate_wallets AS SELECT DISTINCT wallet FROM read_parquet('payouts/paid_*.parquet') WHERE kind = 'MAKER_REBATE' AND usd > 0;
 CREATE OR REPLACE TABLE i.reward_wallets AS SELECT DISTINCT wallet FROM read_parquet('payouts/paid_*.parquet') WHERE kind = 'REWARD' AND usd > 0;
 CREATE OR REPLACE TABLE i.asked AS SELECT DISTINCT wallet, day FROM read_parquet('rebates/asked_*.parquet');

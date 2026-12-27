@@ -1,15 +1,17 @@
 """Independent token and market validation using the raw filled asset, block and log."""
-from hashaudit import d,Path
+from pathlib import Path
+import duckdb
 import time
+d=duckdb.connect(config={"threads":4, "memory_limit":"8GB", "temp_directory":"scratch"})
 def query(sql):
     print(time.asctime(),flush=True)
     d.execute(sql)
 def meta():
     query("""create temp table markets as select try_cast(id as integer) market,hash(token1) t1,hash(token2) t2
-             from '00_november/markets_final.parquet'""")
+             from '../../00_november/markets_final.parquet'""")
     query("""create temp table raw as select bl,li,buy,asset from 'decoded/*.parquet' where not sm""")
 def test():
-    query("""copy (with r as (select f.*,buy,asset,t1,t2 from 'role/joined.parquet' f
+    query("""copy (with r as (select f.*,buy,asset,t1,t2 from 'role/joined/*.parquet' f
     join raw using(bl,li) left join markets using(market)) select market,bl,li,thash,oh,asset,t1,t2,buy,up,
       if(asset=t1 or asset=t2,'direction','market') issue from r
       where (asset not in (t1,t2)) or ((asset=t1)<> (buy=up::boolean)) or t1 is null) to 'role/flagged.parquet' (format parquet)""")
@@ -24,7 +26,6 @@ def summary():
           count(distinct market) markets,min(bl) first_block,max(bl) last_block from 'role/flagged.parquet'
           group by 1) to 'results/hash_quality.csv' (header)""")
 def main():
-    d.execute("set threads=4;set memory_limit='64GB'")
     meta()
     test()
     summary()

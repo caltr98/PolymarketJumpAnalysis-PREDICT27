@@ -1,6 +1,6 @@
 # A Raise or a Bluff? Reading Price Jumps on Polymarket
 
-[Supplementary material, Tables S1 to S18](05_paper_results/supplementary_material/supplement.pdf) · [Data and attribution](https://huggingface.co/datasets/caltr98/PolymarketJumpAnalysis) · [Paper tables](05_paper_results/tables) · [Figure panels](05_paper_results/figures)
+[Supplementary material, Tables S1 to S18](05_paper_results/supplementary_material/supplement.pdf) · [Data and attribution](https://huggingface.co/datasets/caltr98/PolymarketJumpAnalysis) · [Data guide](DATA_GUIDE.md) · [Paper tables](05_paper_results/tables) · [Figure panels](05_paper_results/figures)
 
 The study follows 2,720,052 price jumps in 1,367,215 Polymarket markets through 27 November 2026. A jump improves a forecast if the Brier score falls from the preceding occupied slot to the jump slot. The price of the rising token is identifiable from this rule when the jump slot closes.
 
@@ -44,7 +44,7 @@ python 06_reproduction/summarize_widths.py
 python 06_reproduction/render_sensitivity.py
 ```
 
-The first script projects the verified trades into 64 market partitions. The calibration pools eligible markets for the general rule, then scores disjoint groups. The scripts use four threads in total for DuckDB with an 8 GB memory budget. The calibration runs four single-threaded connections and orders trades within each market before summing. The scripts reuse completed partitions. For a fresh run, start in a clean copy.
+The first script projects the verified trades into 64 market partitions. The calibration pools eligible markets for the general rule, then scores disjoint groups. The price reconstruction scripts use four threads in total for DuckDB with an 8 GB memory budget. The calibration runs four single-threaded connections and orders trades within each market before summing. The scripts reuse completed partitions. For a fresh run, start in a clean copy.
 
 The C++ routine constructs occupied slots for the 27 combinations in [Table S18](04_additional_analyses/width_sensitivity/widths.csv). The summary compares the selected rules with the archived jump records if present, and with the historical slot files if available. See the [jump audit](04_additional_analyses/width_sensitivity/jump_audit.csv) and [slot audit](04_additional_analyses/width_sensitivity/slot_audit.csv). The three rules used for scoring are 1,800 seconds and 17 percentage points in general markets, 5 seconds and 16 points for five-minute contracts, and 60 seconds and 19 points for fifteen-minute contracts.
 

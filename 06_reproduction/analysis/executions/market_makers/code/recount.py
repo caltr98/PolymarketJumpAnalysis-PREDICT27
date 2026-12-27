@@ -11,7 +11,7 @@ db = duckdb.connect(config={"threads": 4, "memory_limit": "32GB"}); db.execute("
 found = [r[0] for r in db.execute("SELECT DISTINCT market FROM read_parquet('reversal_rows/*.parquet') ORDER BY 1").fetchall()]
 markets = random.Random(20261225).sample(found, N); names = ",".join(f"'{m}'" for m in markets)
 trades = db.execute(f"""SELECT market_id::INT, block_number, log_index, lower(maker), lower(taker), round(token_amount, 6), (maker_direction = 'BUY') = (nonusdc_side = 'token1')
-  FROM read_parquet('00_november/trades_final.parquet') WHERE block_number BETWEEN 86126080 AND 98079014 AND timestamp >= 1777374000 AND market_id IN ({names}) ORDER BY 2, 3""").fetchall()
+  FROM read_parquet('../../00_november/trades_final.parquet') WHERE block_number BETWEEN 86126080 AND 98079014 AND timestamp >= 1777374000 AND market_id IN ({names}) ORDER BY 2, 3""").fetchall()
 
 
 def look(history, wallet, other):

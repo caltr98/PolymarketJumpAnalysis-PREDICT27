@@ -2,9 +2,9 @@ from pathlib import Path
 import time,os
 import duckdb
 import numpy as np
-db=duckdb.connect(config={'threads':7,'memory_limit':'108GB','temp_directory':'scratch','preserve_insertion_order':False})
+db=duckdb.connect(config={'threads':4,'memory_limit':'8GB','temp_directory':'scratch','preserve_insertion_order':False})
 base='../order_execution'
-trades='00_november/trades_final.parquet'
+trades='../../00_november/trades_final.parquet'
 start=time.time()
 def log(*args):
     print(time.asctime(),round(time.time()-start),*args,flush=True)
@@ -25,7 +25,7 @@ def metadata():
     CASE WHEN category0='5/15-min crypto' THEN 1 WHEN category0='Crypto (excl. 5/15 min)' THEN 2 WHEN category0='Sports & esports' THEN 3
     WHEN regexp_matches(lower(tags),'(^|[;,|])\\s*(politics|elections)\\s*([;,|]|$)') THEN 5 ELSE 4 END AS cat
     FROM (select market,width,category AS category0 from '{base}/marks/markets.parquet') a
-    LEFT JOIN '00_november/markets_final.parquet' b ON market=try_cast(b.id AS int)""")
+    LEFT JOIN '../../00_november/markets_final.parquet' b ON market=try_cast(b.id AS int)""")
     db.execute(f"""CREATE TEMP TABLE hashes AS SELECT block_number bl,summary_log sl,((block_number::bigint<<32)+summary_log+delta) AS th FROM '{base}/order_audit/match_ids.parquet'""")
     log(db.sql('select cat,count(*),count(distinct market),min(width),max(width) from m group by all').fetchall())
     log(db.sql(f"select category,count(*) from '{base}/marks/markets.parquet' group by 1").fetchall())

@@ -7,7 +7,7 @@ COPY (SELECT block_number::UINTEGER block_number, log_index::UINTEGER log_index,
 -- Run below in the order execution folder.
 COPY (WITH wallets AS (SELECT DISTINCT lower(taker) AS w FROM 'order_audit/observed_maker_fills.parquet')
  SELECT block_number, log_index, lower(maker) AS a, lower(taker) AS b
- FROM '00_november/trades_final.parquet'
+ FROM '../../00_november/trades_final.parquet'
  WHERE lower(maker) IN (SELECT w FROM wallets) OR lower(taker) IN (SELECT w FROM wallets)
  ) TO 'order_audit/counterparty_history.parquet' (FORMAT PARQUET, COMPRESSION ZSTD);
 COPY (WITH target_pairs AS (

@@ -1,5 +1,5 @@
 from native import *
-src='../camera_ready_moves_20261224/in'
+src='../../02_processed_data'
 def buildmeta():
     write(f"""select m.market,width,coalesce(epoch(e.end_date),-1)::bigint from '{base}/marks/markets.parquet' m
         left join '{src}/ends_final.parquet' e using(market) order by market""",Path('meta.bin'),'i4,i4,i8')

@@ -11,7 +11,7 @@ dtypes='i4 i4 i4 u8 u8 u4 u4 i8 f8 u1 u1 i4 i4 i4 i4'.split()
 labels='market ending day wallet other bl li qty usd circ exact pre full_n pre_other full_other'.split()
 dtype=np.dtype(list(zip(labels,dtypes)))
 def connection():
-    db=duckdb.connect(config={'threads':4,'memory_limit':'32GB','preserve_insertion_order':False,'temp_directory':'comparison/temp'})
+    db=duckdb.connect(config={'threads':4,'memory_limit':'8GB','preserve_insertion_order':False,'temp_directory':'comparison/temp'})
     db.execute('set enable_progress_bar=false')
     return db
 def folders():

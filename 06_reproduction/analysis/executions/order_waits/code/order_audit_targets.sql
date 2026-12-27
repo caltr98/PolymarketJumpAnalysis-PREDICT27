@@ -1,7 +1,7 @@
 COPY (SELECT block_number, log_index, transaction_hash, order_hash, summary_log,
     maker, taker, market_id, token_amount, token_native, timestamp
- from '00_november/trades_final.parquet' join (select block_number,log_index from 'full/*/*.parquet' where exact and round(shares,6)=0.02) using(block_number,log_index) where block_number between 86126080 and 98079014 ) TO 'order_audit/targets.parquet' (FORMAT PARQUET);
-COPY (SELECT block_number, log_index, transaction_hash, order_hash, summary_log, maker, taker, market_id, token_amount, token_native, timestamp FROM '00_november/trades_final.parquet' WHERE order_hash IN (SELECT order_hash FROM 'order_audit/targets.parquet' WHERE order_hash IS NOT NULL)) TO 'order_audit/observed_maker_fills.parquet' (FORMAT PARQUET);
+ from '../../00_november/trades_final.parquet' join (select block_number,log_index from 'full/*/*.parquet' where exact and round(shares,6)=0.02) using(block_number,log_index) where block_number between 86126080 and 98079014 ) TO 'order_audit/targets.parquet' (FORMAT PARQUET);
+COPY (SELECT block_number, log_index, transaction_hash, order_hash, summary_log, maker, taker, market_id, token_amount, token_native, timestamp FROM '../../00_november/trades_final.parquet' WHERE order_hash IN (SELECT order_hash FROM 'order_audit/targets.parquet' WHERE order_hash IS NOT NULL)) TO 'order_audit/observed_maker_fills.parquet' (FORMAT PARQUET);
 WITH orders AS (
   SELECT order_hash, count(*) AS fills, count(DISTINCT lower(maker)) AS makers,
          count(DISTINCT lower(taker)) AS takers, count(DISTINCT (block_number, log_index)) AS positions,

@@ -1,14 +1,16 @@
 """Taker-order overlap with and without fills later or earlier as resting order."""
-from hashaudit import d,Path,time
+from pathlib import Path
+import duckdb
+import time
+d=duckdb.connect(config={"threads":4, "memory_limit":"8GB", "temp_directory":"scratch"})
 import pandas as pd
-d.execute('set threads=7')
 def out(sql,filename):
     r=d.sql(sql).df()
     print(filename,r.to_string(index=False),flush=True)
     r.to_csv('results/'+filename+'.csv',index=False)
 def distribute():
     if Path('role/segments.ok').exists():return
-    d.execute("""copy (select market,bl,li,m,t,up,q,oh,thash,market%32 bucket from 'role/joined.parquet') to 'role/segments'
+    d.execute("""copy (select market,bl,li,m,t,up,q,oh,thash,market%32 bucket from 'role/joined/*.parquet') to 'role/segments'
         (format parquet,partition_by(bucket),compression zstd,overwrite_or_ignore)""")
     Path('role/segments.ok').touch()
 def read(i):
