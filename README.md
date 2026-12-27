@@ -4,7 +4,7 @@
 
 The study follows 2,720,052 price jumps in 1,367,215 Polymarket markets through 27 November 2026. A jump improves a forecast if the Brier score falls from the preceding occupied slot to the jump slot. The price of the rising token is identifiable from this rule when the jump slot closes.
 
-The **data release is in progress**. See the [files currently available](https://huggingface.co/datasets/caltr98/PolymarketJumpAnalysis/tree/main). The checks below distinguish results that use the small tables, those that need the scored records and those that need the complete trade file. Some execution and incentive checks use additional observations.
+The [file index](https://huggingface.co/datasets/caltr98/PolymarketJumpAnalysis/resolve/main/06_reproduction/file_index.csv) gives the path, size and SHA-256 digest of each research file. Use the [dataset listing](https://huggingface.co/datasets/caltr98/PolymarketJumpAnalysis/tree/main) to download individual files or archives. The checks below distinguish results that use the small tables, those that need the scored records and those that need the complete trade file. Some execution and incentive checks use additional observations.
 
 ## Check the tables and calibration
 
@@ -76,4 +76,4 @@ The [supplement sources](05_paper_results/supplementary_material) compile with p
 
 The [additional analysis sources](06_reproduction/analysis) document individual study stages. Some expect the original stage-specific directory layout, intermediate tables, order records, hardware or historical API responses. The published comparisons include archived results from these stages. The aggregate checks do not rerun every network search or counterparty simulation.
 
-The historical graph archive retains the detector results for all 512 partitions of markets with jumps and all 512 of markets without jumps. The underlying execution graphs are available for all 512 partitions of the former group and only 59 of the latter. The November price file alone does not identify every historical complementary execution. A missing graph partition must never be treated as an empty market. See the [dataset card](https://huggingface.co/datasets/caltr98/PolymarketJumpAnalysis) for provenance and the status of the larger files.
+The historical graph archive retains the detector results for all 512 partitions of markets with jumps and all 512 of markets without jumps. The underlying execution graphs are available for all 512 partitions of the former group and only 59 of the latter. The November price file alone does not identify every historical complementary execution. A missing graph partition must never be treated as an empty market. See the [dataset card](https://huggingface.co/datasets/caltr98/PolymarketJumpAnalysis) for sources and coverage.

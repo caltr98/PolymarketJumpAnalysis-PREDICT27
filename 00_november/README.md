@@ -1,6 +1,6 @@
 # November snapshot
 
-The two starting files are `markets_final.parquet` and `trades_final.parquet`. Both are read-only inputs for the analysis. Retain the original trade row order. The repository is being populated in stages.
+The two starting files are `markets_final.parquet` and `trades_final.parquet`. Both are read-only inputs for the analysis. Retain the original trade row order. Use the SHA-256 digests in the file index to verify both inputs.
 
 ## Market catalog
 

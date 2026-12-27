@@ -1,6 +1,6 @@
 # Data guide
 
-The [dataset](https://huggingface.co/datasets/caltr98/PolymarketJumpAnalysis/tree/main) is being released in stages. See [the reproduction instructions](README.md) for the compact analysis. A file listed here may still be in transit. Each ZIP contains paths relative to the project root and can be unpacked independently. Do not concatenate ZIPs. The order of rows inside the original trade file matters.
+Use the [dataset listing](https://huggingface.co/datasets/caltr98/PolymarketJumpAnalysis/tree/main) to select individual files or archives. See [the reproduction instructions](README.md) for the compact analysis. Each ZIP contains paths relative to the project root and can be unpacked independently. Do not concatenate ZIPs. The order of rows inside the original trade file matters.
 
 ## Data flow
 
