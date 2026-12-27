@@ -1,0 +1,1051 @@
+source,measure,size,category,rows,known,mean,percentile,value
+marked_trades,"Herfindahl, shares",all,5/15-min crypto,25710364,25008520,0.1410831547808533,10,0.02511741
+marked_trades,"Herfindahl, shares",all,5/15-min crypto,25710364,25008520,0.1410831547808533,25,0.03770922
+marked_trades,"Herfindahl, shares",all,5/15-min crypto,25710364,25008520,0.1410831547808533,50,0.06748584
+marked_trades,"Herfindahl, shares",all,5/15-min crypto,25710364,25008520,0.1410831547808533,75,0.14432071
+marked_trades,"Herfindahl, shares",all,5/15-min crypto,25710364,25008520,0.1410831547808533,90,0.33752066
+marked_trades,"Herfindahl, shares",all,All,43730726,42492439,0.1404314424779584,10,0.023321357
+marked_trades,"Herfindahl, shares",all,All,43730726,42492439,0.1404314424779584,25,0.037366282
+marked_trades,"Herfindahl, shares",all,All,43730726,42492439,0.1404314424779584,50,0.06950549
+marked_trades,"Herfindahl, shares",all,All,43730726,42492439,0.1404314424779584,75,0.14951143
+marked_trades,"Herfindahl, shares",all,All,43730726,42492439,0.1404314424779584,90,0.3346284
+marked_trades,"Herfindahl, shares",all,Crypto (excl. 5/15 min),4070962,3997573,0.1675969792019077,10,0.036557034
+marked_trades,"Herfindahl, shares",all,Crypto (excl. 5/15 min),4070962,3997573,0.1675969792019077,25,0.058914337
+marked_trades,"Herfindahl, shares",all,Crypto (excl. 5/15 min),4070962,3997573,0.1675969792019077,50,0.10313804
+marked_trades,"Herfindahl, shares",all,Crypto (excl. 5/15 min),4070962,3997573,0.1675969792019077,75,0.19533397
+marked_trades,"Herfindahl, shares",all,Crypto (excl. 5/15 min),4070962,3997573,0.1675969792019077,90,0.37363258
+marked_trades,"Herfindahl, shares",all,"Non-sports, non-crypto",3643486,3384662,0.13840936512143556,10,0.013016628
+marked_trades,"Herfindahl, shares",all,"Non-sports, non-crypto",3643486,3384662,0.13840936512143556,25,0.025286915
+marked_trades,"Herfindahl, shares",all,"Non-sports, non-crypto",3643486,3384662,0.13840936512143556,50,0.052389205
+marked_trades,"Herfindahl, shares",all,"Non-sports, non-crypto",3643486,3384662,0.13840936512143556,75,0.12710431
+marked_trades,"Herfindahl, shares",all,"Non-sports, non-crypto",3643486,3384662,0.13840936512143556,90,0.38657683
+marked_trades,"Herfindahl, shares",all,Sports & esports,10305914,10101684,0.12874521987291992,10,0.019574244
+marked_trades,"Herfindahl, shares",all,Sports & esports,10305914,10101684,0.12874521987291992,25,0.03509533
+marked_trades,"Herfindahl, shares",all,Sports & esports,10305914,10101684,0.12874521987291992,50,0.06804641
+marked_trades,"Herfindahl, shares",all,Sports & esports,10305914,10101684,0.12874521987291992,75,0.14550118
+marked_trades,"Herfindahl, shares",all,Sports & esports,10305914,10101684,0.12874521987291992,90,0.30056712
+marked_trades,"Herfindahl, shares",only 0.02,5/15-min crypto,4163459,3683356,0.37734294436692656,10,0.08000591
+marked_trades,"Herfindahl, shares",only 0.02,5/15-min crypto,4163459,3683356,0.37734294436692656,25,0.13891862
+marked_trades,"Herfindahl, shares",only 0.02,5/15-min crypto,4163459,3683356,0.37734294436692656,50,0.27086622
+marked_trades,"Herfindahl, shares",only 0.02,5/15-min crypto,4163459,3683356,0.37734294436692656,75,0.5154173
+marked_trades,"Herfindahl, shares",only 0.02,5/15-min crypto,4163459,3683356,0.37734294436692656,90,1.0
+marked_trades,"Herfindahl, shares",only 0.02,All,4219243,3687411,0.3771025243585613,10,0.07974382
+marked_trades,"Herfindahl, shares",only 0.02,All,4219243,3687411,0.3771025243585613,25,0.13868433
+marked_trades,"Herfindahl, shares",only 0.02,All,4219243,3687411,0.3771025243585613,50,0.27061388
+marked_trades,"Herfindahl, shares",only 0.02,All,4219243,3687411,0.3771025243585613,75,0.5151673
+marked_trades,"Herfindahl, shares",only 0.02,All,4219243,3687411,0.3771025243585613,90,1.0
+marked_trades,"Herfindahl, shares",only 0.02,Crypto (excl. 5/15 min),264,262,0.15918837021680848,10,0.037002843
+marked_trades,"Herfindahl, shares",only 0.02,Crypto (excl. 5/15 min),264,262,0.15918837021680848,25,0.054589126
+marked_trades,"Herfindahl, shares",only 0.02,Crypto (excl. 5/15 min),264,262,0.15918837021680848,50,0.11017917
+marked_trades,"Herfindahl, shares",only 0.02,Crypto (excl. 5/15 min),264,262,0.15918837021680848,75,0.15221836
+marked_trades,"Herfindahl, shares",only 0.02,Crypto (excl. 5/15 min),264,262,0.15918837021680848,90,0.32044175
+marked_trades,"Herfindahl, shares",only 0.02,"Non-sports, non-crypto",54076,2354,0.18965505971553512,10,0.008832793
+marked_trades,"Herfindahl, shares",only 0.02,"Non-sports, non-crypto",54076,2354,0.18965505971553512,25,0.015006157
+marked_trades,"Herfindahl, shares",only 0.02,"Non-sports, non-crypto",54076,2354,0.18965505971553512,50,0.03923776
+marked_trades,"Herfindahl, shares",only 0.02,"Non-sports, non-crypto",54076,2354,0.18965505971553512,75,0.16439916
+marked_trades,"Herfindahl, shares",only 0.02,"Non-sports, non-crypto",54076,2354,0.18965505971553512,90,1.0
+marked_trades,"Herfindahl, shares",only 0.02,Sports & esports,1444,1439,0.10802146794612288,10,0.005714549
+marked_trades,"Herfindahl, shares",only 0.02,Sports & esports,1444,1439,0.10802146794612288,25,0.01885042
+marked_trades,"Herfindahl, shares",only 0.02,Sports & esports,1444,1439,0.10802146794612288,50,0.04999486
+marked_trades,"Herfindahl, shares",only 0.02,Sports & esports,1444,1439,0.10802146794612288,75,0.113328494
+marked_trades,"Herfindahl, shares",only 0.02,Sports & esports,1444,1439,0.10802146794612288,90,0.2918701
+marked_trades,"Herfindahl, shares",without 0.02,5/15-min crypto,21546905,21325164,0.10027554769606835,10,0.023831524
+marked_trades,"Herfindahl, shares",without 0.02,5/15-min crypto,21546905,21325164,0.10027554769606835,25,0.03467244
+marked_trades,"Herfindahl, shares",without 0.02,5/15-min crypto,21546905,21325164,0.10027554769606835,50,0.057497077
+marked_trades,"Herfindahl, shares",without 0.02,5/15-min crypto,21546905,21325164,0.10027554769606835,75,0.10631108
+marked_trades,"Herfindahl, shares",without 0.02,5/15-min crypto,21546905,21325164,0.10027554769606835,90,0.20522623
+marked_trades,"Herfindahl, shares",without 0.02,All,39511483,38805028,0.11794199727749916,10,0.022461722
+marked_trades,"Herfindahl, shares",without 0.02,All,39511483,38805028,0.11794199727749916,25,0.035420008
+marked_trades,"Herfindahl, shares",without 0.02,All,39511483,38805028,0.11794199727749916,50,0.06316559
+marked_trades,"Herfindahl, shares",without 0.02,All,39511483,38805028,0.11794199727749916,75,0.12598735
+marked_trades,"Herfindahl, shares",without 0.02,All,39511483,38805028,0.11794199727749916,90,0.26030597
+marked_trades,"Herfindahl, shares",without 0.02,Crypto (excl. 5/15 min),4070698,3997311,0.16759753033629632,10,0.03655703
+marked_trades,"Herfindahl, shares",without 0.02,Crypto (excl. 5/15 min),4070698,3997311,0.16759753033629632,25,0.058915246
+marked_trades,"Herfindahl, shares",without 0.02,Crypto (excl. 5/15 min),4070698,3997311,0.16759753033629632,50,0.10313798
+marked_trades,"Herfindahl, shares",without 0.02,Crypto (excl. 5/15 min),4070698,3997311,0.16759753033629632,75,0.19533533
+marked_trades,"Herfindahl, shares",without 0.02,Crypto (excl. 5/15 min),4070698,3997311,0.16759753033629632,90,0.3736383
+marked_trades,"Herfindahl, shares",without 0.02,"Non-sports, non-crypto",3589410,3382308,0.13837369942656846,10,0.013021869
+marked_trades,"Herfindahl, shares",without 0.02,"Non-sports, non-crypto",3589410,3382308,0.13837369942656846,25,0.025298182
+marked_trades,"Herfindahl, shares",without 0.02,"Non-sports, non-crypto",3589410,3382308,0.13837369942656846,50,0.05240219
+marked_trades,"Herfindahl, shares",without 0.02,"Non-sports, non-crypto",3589410,3382308,0.13837369942656846,75,0.12709945
+marked_trades,"Herfindahl, shares",without 0.02,"Non-sports, non-crypto",3589410,3382308,0.13837369942656846,90,0.386323
+marked_trades,"Herfindahl, shares",without 0.02,Sports & esports,10304470,10100245,0.1287481724229841,10,0.019576224
+marked_trades,"Herfindahl, shares",without 0.02,Sports & esports,10304470,10100245,0.1287481724229841,25,0.03509709
+marked_trades,"Herfindahl, shares",without 0.02,Sports & esports,10304470,10100245,0.1287481724229841,50,0.06804734
+marked_trades,"Herfindahl, shares",without 0.02,Sports & esports,10304470,10100245,0.1287481724229841,75,0.14550383
+marked_trades,"Herfindahl, shares",without 0.02,Sports & esports,10304470,10100245,0.1287481724229841,90,0.30056712
+marked_trades,"Herfindahl, trades",all,5/15-min crypto,25710364,25008520,0.1146247927126722,10,0.016568048
+marked_trades,"Herfindahl, trades",all,5/15-min crypto,25710364,25008520,0.1146247927126722,25,0.025878906
+marked_trades,"Herfindahl, trades",all,5/15-min crypto,25710364,25008520,0.1146247927126722,50,0.05016928
+marked_trades,"Herfindahl, trades",all,5/15-min crypto,25710364,25008520,0.1146247927126722,75,0.11111111
+marked_trades,"Herfindahl, trades",all,5/15-min crypto,25710364,25008520,0.1146247927126722,90,0.26530612
+marked_trades,"Herfindahl, trades",all,All,43730726,42492439,0.11185900645472123,10,0.015641008
+marked_trades,"Herfindahl, trades",all,All,43730726,42492439,0.11185900645472123,25,0.02625499
+marked_trades,"Herfindahl, trades",all,All,43730726,42492439,0.11185900645472123,50,0.05142857
+marked_trades,"Herfindahl, trades",all,All,43730726,42492439,0.11185900645472123,75,0.11111111
+marked_trades,"Herfindahl, trades",all,All,43730726,42492439,0.11185900645472123,90,0.25
+marked_trades,"Herfindahl, trades",all,Crypto (excl. 5/15 min),4070962,3997573,0.13516670067138095,10,0.028196922
+marked_trades,"Herfindahl, trades",all,Crypto (excl. 5/15 min),4070962,3997573,0.13516670067138095,25,0.045454547
+marked_trades,"Herfindahl, trades",all,Crypto (excl. 5/15 min),4070962,3997573,0.13516670067138095,50,0.079724096
+marked_trades,"Herfindahl, trades",all,Crypto (excl. 5/15 min),4070962,3997573,0.13516670067138095,75,0.1510107
+marked_trades,"Herfindahl, trades",all,Crypto (excl. 5/15 min),4070962,3997573,0.13516670067138095,90,0.29179958
+marked_trades,"Herfindahl, trades",all,"Non-sports, non-crypto",3643486,3384662,0.11928037102470805,10,0.008843042
+marked_trades,"Herfindahl, trades",all,"Non-sports, non-crypto",3643486,3384662,0.11928037102470805,25,0.019771209
+marked_trades,"Herfindahl, trades",all,"Non-sports, non-crypto",3643486,3384662,0.11928037102470805,50,0.043434363
+marked_trades,"Herfindahl, trades",all,"Non-sports, non-crypto",3643486,3384662,0.11928037102470805,75,0.097222224
+marked_trades,"Herfindahl, trades",all,"Non-sports, non-crypto",3643486,3384662,0.11928037102470805,90,0.33333334
+marked_trades,"Herfindahl, trades",all,Sports & esports,10305914,10101684,0.09330158170368112,10,0.0129732145
+marked_trades,"Herfindahl, trades",all,Sports & esports,10305914,10101684,0.09330158170368112,25,0.024336657
+marked_trades,"Herfindahl, trades",all,Sports & esports,10305914,10101684,0.09330158170368112,50,0.0473391
+marked_trades,"Herfindahl, trades",all,Sports & esports,10305914,10101684,0.09330158170368112,75,0.0980975
+marked_trades,"Herfindahl, trades",all,Sports & esports,10305914,10101684,0.09330158170368112,90,0.2
+marked_trades,"Herfindahl, trades",only 0.02,5/15-min crypto,4163459,3683356,0.3113140732114186,10,0.054820415
+marked_trades,"Herfindahl, trades",only 0.02,5/15-min crypto,4163459,3683356,0.3113140732114186,25,0.097222224
+marked_trades,"Herfindahl, trades",only 0.02,5/15-min crypto,4163459,3683356,0.3113140732114186,50,0.19135803
+marked_trades,"Herfindahl, trades",only 0.02,5/15-min crypto,4163459,3683356,0.3113140732114186,75,0.42
+marked_trades,"Herfindahl, trades",only 0.02,5/15-min crypto,4163459,3683356,0.3113140732114186,90,1.0
+marked_trades,"Herfindahl, trades",only 0.02,All,4219243,3687411,0.3111229159980974,10,0.054693878
+marked_trades,"Herfindahl, trades",only 0.02,All,4219243,3687411,0.3111229159980974,25,0.097222224
+marked_trades,"Herfindahl, trades",only 0.02,All,4219243,3687411,0.3111229159980974,50,0.19111112
+marked_trades,"Herfindahl, trades",only 0.02,All,4219243,3687411,0.3111229159980974,75,0.41666666
+marked_trades,"Herfindahl, trades",only 0.02,All,4219243,3687411,0.3111229159980974,90,1.0
+marked_trades,"Herfindahl, trades",only 0.02,Crypto (excl. 5/15 min),264,262,0.12272599569294346,10,0.026398392
+marked_trades,"Herfindahl, trades",only 0.02,Crypto (excl. 5/15 min),264,262,0.12272599569294346,25,0.03398416
+marked_trades,"Herfindahl, trades",only 0.02,Crypto (excl. 5/15 min),264,262,0.12272599569294346,50,0.09312983
+marked_trades,"Herfindahl, trades",only 0.02,Crypto (excl. 5/15 min),264,262,0.12272599569294346,75,0.162151
+marked_trades,"Herfindahl, trades",only 0.02,Crypto (excl. 5/15 min),264,262,0.12272599569294346,90,0.2178695
+marked_trades,"Herfindahl, trades",only 0.02,"Non-sports, non-crypto",54076,2354,0.1677490558721835,10,0.006448889
+marked_trades,"Herfindahl, trades",only 0.02,"Non-sports, non-crypto",54076,2354,0.1677490558721835,25,0.0098012835
+marked_trades,"Herfindahl, trades",only 0.02,"Non-sports, non-crypto",54076,2354,0.1677490558721835,50,0.030625
+marked_trades,"Herfindahl, trades",only 0.02,"Non-sports, non-crypto",54076,2354,0.1677490558721835,75,0.12142594
+marked_trades,"Herfindahl, trades",only 0.02,"Non-sports, non-crypto",54076,2354,0.1677490558721835,90,1.0
+marked_trades,"Herfindahl, trades",only 0.02,Sports & esports,1444,1439,0.090665647913663,10,0.00738687
+marked_trades,"Herfindahl, trades",only 0.02,Sports & esports,1444,1439,0.090665647913663,25,0.012558593
+marked_trades,"Herfindahl, trades",only 0.02,Sports & esports,1444,1439,0.090665647913663,50,0.032101516
+marked_trades,"Herfindahl, trades",only 0.02,Sports & esports,1444,1439,0.090665647913663,75,0.0733697
+marked_trades,"Herfindahl, trades",only 0.02,Sports & esports,1444,1439,0.090665647913663,90,0.21064013
+marked_trades,"Herfindahl, trades",without 0.02,5/15-min crypto,21546905,21325164,0.08065194066516906,10,0.015684154
+marked_trades,"Herfindahl, trades",without 0.02,5/15-min crypto,21546905,21325164,0.08065194066516906,25,0.023644444
+marked_trades,"Herfindahl, trades",without 0.02,5/15-min crypto,21546905,21325164,0.08065194066516906,50,0.041880153
+marked_trades,"Herfindahl, trades",without 0.02,5/15-min crypto,21546905,21325164,0.08065194066516906,75,0.083333336
+marked_trades,"Herfindahl, trades",without 0.02,5/15-min crypto,21546905,21325164,0.08065194066516906,90,0.16666667
+marked_trades,"Herfindahl, trades",without 0.02,All,39511483,38805028,0.09292414234501717,10,0.015018262
+marked_trades,"Herfindahl, trades",without 0.02,All,39511483,38805028,0.09292414234501717,25,0.024796667
+marked_trades,"Herfindahl, trades",without 0.02,All,39511483,38805028,0.09292414234501717,50,0.046666667
+marked_trades,"Herfindahl, trades",without 0.02,All,39511483,38805028,0.09292414234501717,75,0.09467456
+marked_trades,"Herfindahl, trades",without 0.02,All,39511483,38805028,0.09292414234501717,90,0.2
+marked_trades,"Herfindahl, trades",without 0.02,Crypto (excl. 5/15 min),4070698,3997311,0.13516751608571934,10,0.028196922
+marked_trades,"Herfindahl, trades",without 0.02,Crypto (excl. 5/15 min),4070698,3997311,0.13516751608571934,25,0.045454547
+marked_trades,"Herfindahl, trades",without 0.02,Crypto (excl. 5/15 min),4070698,3997311,0.13516751608571934,50,0.079722226
+marked_trades,"Herfindahl, trades",without 0.02,Crypto (excl. 5/15 min),4070698,3997311,0.13516751608571934,75,0.1510107
+marked_trades,"Herfindahl, trades",without 0.02,Crypto (excl. 5/15 min),4070698,3997311,0.13516751608571934,90,0.29181084
+marked_trades,"Herfindahl, trades",without 0.02,"Non-sports, non-crypto",3589410,3382308,0.11924663805771306,10,0.008844721
+marked_trades,"Herfindahl, trades",without 0.02,"Non-sports, non-crypto",3589410,3382308,0.11924663805771306,25,0.019778805
+marked_trades,"Herfindahl, trades",without 0.02,"Non-sports, non-crypto",3589410,3382308,0.11924663805771306,50,0.04344376
+marked_trades,"Herfindahl, trades",without 0.02,"Non-sports, non-crypto",3589410,3382308,0.11924663805771306,75,0.097222224
+marked_trades,"Herfindahl, trades",without 0.02,"Non-sports, non-crypto",3589410,3382308,0.11924663805771306,90,0.33333334
+marked_trades,"Herfindahl, trades",without 0.02,Sports & esports,10304470,10100245,0.09330195724989052,10,0.012975675
+marked_trades,"Herfindahl, trades",without 0.02,Sports & esports,10304470,10100245,0.09330195724989052,25,0.02433748
+marked_trades,"Herfindahl, trades",without 0.02,Sports & esports,10304470,10100245,0.09330195724989052,50,0.04734267
+marked_trades,"Herfindahl, trades",without 0.02,Sports & esports,10304470,10100245,0.09330195724989052,75,0.09810248
+marked_trades,"Herfindahl, trades",without 0.02,Sports & esports,10304470,10100245,0.09330195724989052,90,0.2
+marked_trades,inventory imbalance,all,5/15-min crypto,25710364,25086943,0.18621765297253476,10,0.0075910618
+marked_trades,inventory imbalance,all,5/15-min crypto,25710364,25086943,0.18621765297253476,25,0.02677527
+marked_trades,inventory imbalance,all,5/15-min crypto,25710364,25086943,0.18621765297253476,50,0.083452605
+marked_trades,inventory imbalance,all,5/15-min crypto,25710364,25086943,0.18621765297253476,75,0.22440107
+marked_trades,inventory imbalance,all,5/15-min crypto,25710364,25086943,0.18621765297253476,90,0.5275151
+marked_trades,inventory imbalance,all,All,43730726,42638010,0.17211366051582927,10,0.004926222
+marked_trades,inventory imbalance,all,All,43730726,42638010,0.17211366051582927,25,0.020541422
+marked_trades,inventory imbalance,all,All,43730726,42638010,0.17211366051582927,50,0.071428575
+marked_trades,inventory imbalance,all,All,43730726,42638010,0.17211366051582927,75,0.20663214
+marked_trades,inventory imbalance,all,All,43730726,42638010,0.17211366051582927,90,0.497525
+marked_trades,inventory imbalance,all,Crypto (excl. 5/15 min),4070962,4012400,0.1494041868725323,10,0.0056912657
+marked_trades,inventory imbalance,all,Crypto (excl. 5/15 min),4070962,4012400,0.1494041868725323,25,0.019695982
+marked_trades,inventory imbalance,all,Crypto (excl. 5/15 min),4070962,4012400,0.1494041868725323,50,0.06332942
+marked_trades,inventory imbalance,all,Crypto (excl. 5/15 min),4070962,4012400,0.1494041868725323,75,0.17752574
+marked_trades,inventory imbalance,all,Crypto (excl. 5/15 min),4070962,4012400,0.1494041868725323,90,0.40949485
+marked_trades,inventory imbalance,all,"Non-sports, non-crypto",3643486,3416128,0.12602894875554663,10,0.0001519799
+marked_trades,inventory imbalance,all,"Non-sports, non-crypto",3643486,3416128,0.12602894875554663,25,0.0051390636
+marked_trades,inventory imbalance,all,"Non-sports, non-crypto",3643486,3416128,0.12602894875554663,50,0.030917143
+marked_trades,inventory imbalance,all,"Non-sports, non-crypto",3643486,3416128,0.12602894875554663,75,0.13043478
+marked_trades,inventory imbalance,all,"Non-sports, non-crypto",3643486,3416128,0.12602894875554663,90,0.3846154
+marked_trades,inventory imbalance,all,Sports & esports,10305914,10122539,0.16171357328735242,10,0.0035904967
+marked_trades,inventory imbalance,all,Sports & esports,10305914,10122539,0.16171357328735242,25,0.016017238
+marked_trades,inventory imbalance,all,Sports & esports,10305914,10122539,0.16171357328735242,50,0.059127115
+marked_trades,inventory imbalance,all,Sports & esports,10305914,10122539,0.16171357328735242,75,0.2
+marked_trades,inventory imbalance,all,Sports & esports,10305914,10122539,0.16171357328735242,90,0.48460814
+marked_trades,inventory imbalance,only 0.02,5/15-min crypto,4163459,3737695,0.4083119857596257,10,0.023195205
+marked_trades,inventory imbalance,only 0.02,5/15-min crypto,4163459,3737695,0.4083119857596257,25,0.084256776
+marked_trades,inventory imbalance,only 0.02,5/15-min crypto,4163459,3737695,0.4083119857596257,50,0.2668574
+marked_trades,inventory imbalance,only 0.02,5/15-min crypto,4163459,3737695,0.4083119857596257,75,0.76049495
+marked_trades,inventory imbalance,only 0.02,5/15-min crypto,4163459,3737695,0.4083119857596257,90,1.0
+marked_trades,inventory imbalance,only 0.02,All,4219243,3741756,0.4080543371579736,10,0.023044886
+marked_trades,inventory imbalance,only 0.02,All,4219243,3741756,0.4080543371579736,25,0.08402985
+marked_trades,inventory imbalance,only 0.02,All,4219243,3741756,0.4080543371579736,50,0.26653102
+marked_trades,inventory imbalance,only 0.02,All,4219243,3741756,0.4080543371579736,75,0.7598204
+marked_trades,inventory imbalance,only 0.02,All,4219243,3741756,0.4080543371579736,90,1.0
+marked_trades,inventory imbalance,only 0.02,Crypto (excl. 5/15 min),264,262,0.0755197502861993,10,0.00068549695
+marked_trades,inventory imbalance,only 0.02,Crypto (excl. 5/15 min),264,262,0.0755197502861993,25,0.0050637177
+marked_trades,inventory imbalance,only 0.02,Crypto (excl. 5/15 min),264,262,0.0755197502861993,50,0.027396023
+marked_trades,inventory imbalance,only 0.02,Crypto (excl. 5/15 min),264,262,0.0755197502861993,75,0.0683114
+marked_trades,inventory imbalance,only 0.02,Crypto (excl. 5/15 min),264,262,0.0755197502861993,90,0.14410481
+marked_trades,inventory imbalance,only 0.02,"Non-sports, non-crypto",54076,2360,0.1998092626360845,10,7.3368035e-05
+marked_trades,inventory imbalance,only 0.02,"Non-sports, non-crypto",54076,2360,0.1998092626360845,25,0.0008561493
+marked_trades,inventory imbalance,only 0.02,"Non-sports, non-crypto",54076,2360,0.1998092626360845,50,0.018616874
+marked_trades,inventory imbalance,only 0.02,"Non-sports, non-crypto",54076,2360,0.1998092626360845,75,0.18520108
+marked_trades,inventory imbalance,only 0.02,"Non-sports, non-crypto",54076,2360,0.1998092626360845,90,1.0
+marked_trades,inventory imbalance,only 0.02,Sports & esports,1444,1439,0.1409039184509851,10,0.00031925648
+marked_trades,inventory imbalance,only 0.02,Sports & esports,1444,1439,0.1409039184509851,25,0.0065412824
+marked_trades,inventory imbalance,only 0.02,Sports & esports,1444,1439,0.1409039184509851,50,0.04247953
+marked_trades,inventory imbalance,only 0.02,Sports & esports,1444,1439,0.1409039184509851,75,0.19533867
+marked_trades,inventory imbalance,only 0.02,Sports & esports,1444,1439,0.1409039184509851,90,0.43661776
+marked_trades,inventory imbalance,without 0.02,5/15-min crypto,21546905,21349248,0.1473347435048755,10,0.006703046
+marked_trades,inventory imbalance,without 0.02,5/15-min crypto,21546905,21349248,0.1473347435048755,25,0.023407787
+marked_trades,inventory imbalance,without 0.02,5/15-min crypto,21546905,21349248,0.1473347435048755,50,0.07092642
+marked_trades,inventory imbalance,without 0.02,5/15-min crypto,21546905,21349248,0.1473347435048755,75,0.18100782
+marked_trades,inventory imbalance,without 0.02,5/15-min crypto,21546905,21349248,0.1473347435048755,90,0.3828026
+marked_trades,inventory imbalance,without 0.02,All,39511483,38896254,0.14941655342495133,10,0.004465624
+marked_trades,inventory imbalance,without 0.02,All,39511483,38896254,0.14941655342495133,25,0.01867585
+marked_trades,inventory imbalance,without 0.02,All,39511483,38896254,0.14941655342495133,50,0.063974
+marked_trades,inventory imbalance,without 0.02,All,39511483,38896254,0.14941655342495133,75,0.1817743
+marked_trades,inventory imbalance,without 0.02,All,39511483,38896254,0.14941655342495133,90,0.4115024
+marked_trades,inventory imbalance,without 0.02,Crypto (excl. 5/15 min),4070698,4012138,0.14940901166230394,10,0.005692242
+marked_trades,inventory imbalance,without 0.02,Crypto (excl. 5/15 min),4070698,4012138,0.14940901166230394,25,0.019698726
+marked_trades,inventory imbalance,without 0.02,Crypto (excl. 5/15 min),4070698,4012138,0.14940901166230394,50,0.06333361
+marked_trades,inventory imbalance,without 0.02,Crypto (excl. 5/15 min),4070698,4012138,0.14940901166230394,75,0.17754127
+marked_trades,inventory imbalance,without 0.02,Crypto (excl. 5/15 min),4070698,4012138,0.14940901166230394,90,0.40950307
+marked_trades,inventory imbalance,without 0.02,"Non-sports, non-crypto",3589410,3413768,0.1259779430806553,10,0.00015198377
+marked_trades,inventory imbalance,without 0.02,"Non-sports, non-crypto",3589410,3413768,0.1259779430806553,25,0.0051464466
+marked_trades,inventory imbalance,without 0.02,"Non-sports, non-crypto",3589410,3413768,0.1259779430806553,50,0.030917143
+marked_trades,inventory imbalance,without 0.02,"Non-sports, non-crypto",3589410,3413768,0.1259779430806553,75,0.13043478
+marked_trades,inventory imbalance,without 0.02,"Non-sports, non-crypto",3589410,3413768,0.1259779430806553,90,0.3845207
+marked_trades,inventory imbalance,without 0.02,Sports & esports,10304470,10121100,0.1617165319670705,10,0.0035909535
+marked_trades,inventory imbalance,without 0.02,Sports & esports,10304470,10121100,0.1617165319670705,25,0.01601904
+marked_trades,inventory imbalance,without 0.02,Sports & esports,10304470,10121100,0.1617165319670705,50,0.0591278
+marked_trades,inventory imbalance,without 0.02,Sports & esports,10304470,10121100,0.1617165319670705,75,0.2
+marked_trades,inventory imbalance,without 0.02,Sports & esports,10304470,10121100,0.1617165319670705,90,0.48461112
+marked_trades,"largest counterparty, shares",all,5/15-min crypto,25710364,25008520,0.22670861104280143,10,0.07051742
+marked_trades,"largest counterparty, shares",all,5/15-min crypto,25710364,25008520,0.22670861104280143,25,0.09939053
+marked_trades,"largest counterparty, shares",all,5/15-min crypto,25710364,25008520,0.22670861104280143,50,0.15523686
+marked_trades,"largest counterparty, shares",all,5/15-min crypto,25710364,25008520,0.22670861104280143,75,0.26666668
+marked_trades,"largest counterparty, shares",all,5/15-min crypto,25710364,25008520,0.22670861104280143,90,0.4870158
+marked_trades,"largest counterparty, shares",all,All,43730726,42492439,0.2299982557590977,10,0.06915129
+marked_trades,"largest counterparty, shares",all,All,43730726,42492439,0.2299982557590977,25,0.10063286
+marked_trades,"largest counterparty, shares",all,All,43730726,42492439,0.2299982557590977,50,0.16095124
+marked_trades,"largest counterparty, shares",all,All,43730726,42492439,0.2299982557590977,75,0.27813324
+marked_trades,"largest counterparty, shares",all,All,43730726,42492439,0.2299982557590977,90,0.4921805
+marked_trades,"largest counterparty, shares",all,Crypto (excl. 5/15 min),4070962,3997573,0.2796212151447337,10,0.098789565
+marked_trades,"largest counterparty, shares",all,Crypto (excl. 5/15 min),4070962,3997573,0.2796212151447337,25,0.14162801
+marked_trades,"largest counterparty, shares",all,Crypto (excl. 5/15 min),4070962,3997573,0.2796212151447337,50,0.2194042
+marked_trades,"largest counterparty, shares",all,Crypto (excl. 5/15 min),4070962,3997573,0.2796212151447337,75,0.35224444
+marked_trades,"largest counterparty, shares",all,Crypto (excl. 5/15 min),4070962,3997573,0.2796212151447337,90,0.5417938
+marked_trades,"largest counterparty, shares",all,"Non-sports, non-crypto",3643486,3384662,0.21720279185320396,10,0.05052821
+marked_trades,"largest counterparty, shares",all,"Non-sports, non-crypto",3643486,3384662,0.21720279185320396,25,0.08094036
+marked_trades,"largest counterparty, shares",all,"Non-sports, non-crypto",3643486,3384662,0.21720279185320396,50,0.13014549
+marked_trades,"largest counterparty, shares",all,"Non-sports, non-crypto",3643486,3384662,0.21720279185320396,75,0.25
+marked_trades,"largest counterparty, shares",all,"Non-sports, non-crypto",3643486,3384662,0.21720279185320396,90,0.50287354
+marked_trades,"largest counterparty, shares",all,Sports & esports,10305914,10101684,0.22279213681051113,10,0.06544161
+marked_trades,"largest counterparty, shares",all,Sports & esports,10305914,10101684,0.22279213681051113,25,0.10014187
+marked_trades,"largest counterparty, shares",all,Sports & esports,10305914,10101684,0.22279213681051113,50,0.16302964
+marked_trades,"largest counterparty, shares",all,Sports & esports,10305914,10101684,0.22279213681051113,75,0.27674744
+marked_trades,"largest counterparty, shares",all,Sports & esports,10305914,10101684,0.22279213681051113,90,0.461343
+marked_trades,"largest counterparty, shares",only 0.02,5/15-min crypto,4163459,3683356,0.4742691603265257,10,0.16102496
+marked_trades,"largest counterparty, shares",only 0.02,5/15-min crypto,4163459,3683356,0.4742691603265257,25,0.24524248
+marked_trades,"largest counterparty, shares",only 0.02,5/15-min crypto,4163459,3683356,0.4742691603265257,50,0.40219867
+marked_trades,"largest counterparty, shares",only 0.02,5/15-min crypto,4163459,3683356,0.4742691603265257,75,0.65293825
+marked_trades,"largest counterparty, shares",only 0.02,5/15-min crypto,4163459,3683356,0.4742691603265257,90,1.0
+marked_trades,"largest counterparty, shares",only 0.02,All,4219243,3687411,0.47401658597544727,10,0.16071036
+marked_trades,"largest counterparty, shares",only 0.02,All,4219243,3687411,0.47401658597544727,25,0.24497816
+marked_trades,"largest counterparty, shares",only 0.02,All,4219243,3687411,0.47401658597544727,50,0.40201005
+marked_trades,"largest counterparty, shares",only 0.02,All,4219243,3687411,0.47401658597544727,75,0.6525285
+marked_trades,"largest counterparty, shares",only 0.02,All,4219243,3687411,0.47401658597544727,90,1.0
+marked_trades,"largest counterparty, shares",only 0.02,Crypto (excl. 5/15 min),264,262,0.27630024107585427,10,0.08530561
+marked_trades,"largest counterparty, shares",only 0.02,Crypto (excl. 5/15 min),264,262,0.27630024107585427,25,0.13988939
+marked_trades,"largest counterparty, shares",only 0.02,Crypto (excl. 5/15 min),264,262,0.27630024107585427,50,0.2558384
+marked_trades,"largest counterparty, shares",only 0.02,Crypto (excl. 5/15 min),264,262,0.27630024107585427,75,0.3209033
+marked_trades,"largest counterparty, shares",only 0.02,Crypto (excl. 5/15 min),264,262,0.27630024107585427,90,0.49981192
+marked_trades,"largest counterparty, shares",only 0.02,"Non-sports, non-crypto",54076,2354,0.26818974949411584,10,0.04570863
+marked_trades,"largest counterparty, shares",only 0.02,"Non-sports, non-crypto",54076,2354,0.26818974949411584,25,0.062879086
+marked_trades,"largest counterparty, shares",only 0.02,"Non-sports, non-crypto",54076,2354,0.26818974949411584,50,0.12307332
+marked_trades,"largest counterparty, shares",only 0.02,"Non-sports, non-crypto",54076,2354,0.26818974949411584,75,0.3243422
+marked_trades,"largest counterparty, shares",only 0.02,"Non-sports, non-crypto",54076,2354,0.26818974949411584,90,1.0
+marked_trades,"largest counterparty, shares",only 0.02,Sports & esports,1444,1439,0.20021311408510695,10,0.03210695
+marked_trades,"largest counterparty, shares",only 0.02,Sports & esports,1444,1439,0.20021311408510695,25,0.07189116
+marked_trades,"largest counterparty, shares",only 0.02,Sports & esports,1444,1439,0.20021311408510695,50,0.1370027
+marked_trades,"largest counterparty, shares",only 0.02,Sports & esports,1444,1439,0.20021311408510695,75,0.24911273
+marked_trades,"largest counterparty, shares",only 0.02,Sports & esports,1444,1439,0.20021311408510695,90,0.48642173
+marked_trades,"largest counterparty, shares",without 0.02,5/15-min crypto,21546905,21325164,0.18394909770130957,10,0.06743453
+marked_trades,"largest counterparty, shares",without 0.02,5/15-min crypto,21546905,21325164,0.18394909770130957,25,0.092877366
+marked_trades,"largest counterparty, shares",without 0.02,5/15-min crypto,21546905,21325164,0.18394909770130957,50,0.13851452
+marked_trades,"largest counterparty, shares",without 0.02,5/15-min crypto,21546905,21325164,0.18394909770130957,75,0.21813224
+marked_trades,"largest counterparty, shares",without 0.02,5/15-min crypto,21546905,21325164,0.18394909770130957,90,0.3430924
+marked_trades,"largest counterparty, shares",without 0.02,All,39511483,38805028,0.20681064525044318,10,0.06720949
+marked_trades,"largest counterparty, shares",without 0.02,All,39511483,38805028,0.20681064525044318,25,0.096664235
+marked_trades,"largest counterparty, shares",without 0.02,All,39511483,38805028,0.20681064525044318,50,0.15024962
+marked_trades,"largest counterparty, shares",without 0.02,All,39511483,38805028,0.20681064525044318,75,0.24969041
+marked_trades,"largest counterparty, shares",without 0.02,All,39511483,38805028,0.20681064525044318,90,0.41372928
+marked_trades,"largest counterparty, shares",without 0.02,Crypto (excl. 5/15 min),4070698,3997311,0.27962143281486396,10,0.09879052
+marked_trades,"largest counterparty, shares",without 0.02,Crypto (excl. 5/15 min),4070698,3997311,0.27962143281486396,25,0.14162801
+marked_trades,"largest counterparty, shares",without 0.02,Crypto (excl. 5/15 min),4070698,3997311,0.27962143281486396,50,0.21940272
+marked_trades,"largest counterparty, shares",without 0.02,Crypto (excl. 5/15 min),4070698,3997311,0.27962143281486396,75,0.3522505
+marked_trades,"largest counterparty, shares",without 0.02,Crypto (excl. 5/15 min),4070698,3997311,0.27962143281486396,90,0.5417938
+marked_trades,"largest counterparty, shares",without 0.02,"Non-sports, non-crypto",3589410,3382308,0.21716730623264938,10,0.05052821
+marked_trades,"largest counterparty, shares",without 0.02,"Non-sports, non-crypto",3589410,3382308,0.21716730623264938,25,0.080946125
+marked_trades,"largest counterparty, shares",without 0.02,"Non-sports, non-crypto",3589410,3382308,0.21716730623264938,50,0.13014928
+marked_trades,"largest counterparty, shares",without 0.02,"Non-sports, non-crypto",3589410,3382308,0.21716730623264938,75,0.25
+marked_trades,"largest counterparty, shares",without 0.02,"Non-sports, non-crypto",3589410,3382308,0.21716730623264938,90,0.50287354
+marked_trades,"largest counterparty, shares",without 0.02,Sports & esports,10304470,10100245,0.2227953536843297,10,0.0654457
+marked_trades,"largest counterparty, shares",without 0.02,Sports & esports,10304470,10100245,0.2227953536843297,25,0.10014521
+marked_trades,"largest counterparty, shares",without 0.02,Sports & esports,10304470,10100245,0.2227953536843297,50,0.16303168
+marked_trades,"largest counterparty, shares",without 0.02,Sports & esports,10304470,10100245,0.2227953536843297,75,0.27675018
+marked_trades,"largest counterparty, shares",without 0.02,Sports & esports,10304470,10100245,0.2227953536843297,90,0.46133974
+marked_trades,"largest counterparty, trades",all,5/15-min crypto,25710364,25008520,0.18382188388595677,10,0.051078014
+marked_trades,"largest counterparty, trades",all,5/15-min crypto,25710364,25008520,0.18382188388595677,25,0.074074075
+marked_trades,"largest counterparty, trades",all,5/15-min crypto,25710364,25008520,0.18382188388595677,50,0.12025317
+marked_trades,"largest counterparty, trades",all,5/15-min crypto,25710364,25008520,0.18382188388595677,75,0.21428572
+marked_trades,"largest counterparty, trades",all,5/15-min crypto,25710364,25008520,0.18382188388595677,90,0.37931034
+marked_trades,"largest counterparty, trades",all,All,43730726,42492439,0.18654804610612183,10,0.05172414
+marked_trades,"largest counterparty, trades",all,All,43730726,42492439,0.18654804610612183,25,0.07692308
+marked_trades,"largest counterparty, trades",all,All,43730726,42492439,0.18654804610612183,50,0.12560387
+marked_trades,"largest counterparty, trades",all,All,43730726,42492439,0.18654804610612183,75,0.22222222
+marked_trades,"largest counterparty, trades",all,All,43730726,42492439,0.18654804610612183,90,0.38428876
+marked_trades,"largest counterparty, trades",all,Crypto (excl. 5/15 min),4070962,3997573,0.23718397585421128,10,0.08186196
+marked_trades,"largest counterparty, trades",all,Crypto (excl. 5/15 min),4070962,3997573,0.23718397585421128,25,0.11764706
+marked_trades,"largest counterparty, trades",all,Crypto (excl. 5/15 min),4070962,3997573,0.23718397585421128,50,0.18181819
+marked_trades,"largest counterparty, trades",all,Crypto (excl. 5/15 min),4070962,3997573,0.23718397585421128,75,0.29411766
+marked_trades,"largest counterparty, trades",all,Crypto (excl. 5/15 min),4070962,3997573,0.23718397585421128,90,0.46153846
+marked_trades,"largest counterparty, trades",all,"Non-sports, non-crypto",3643486,3384662,0.18629849629952475,10,0.039709814
+marked_trades,"largest counterparty, trades",all,"Non-sports, non-crypto",3643486,3384662,0.18629849629952475,25,0.06753927
+marked_trades,"largest counterparty, trades",all,"Non-sports, non-crypto",3643486,3384662,0.18629849629952475,50,0.11111111
+marked_trades,"largest counterparty, trades",all,"Non-sports, non-crypto",3643486,3384662,0.18629849629952475,75,0.2
+marked_trades,"largest counterparty, trades",all,"Non-sports, non-crypto",3643486,3384662,0.18629849629952475,90,0.4375
+marked_trades,"largest counterparty, trades",all,Sports & esports,10305914,10101684,0.1733424358893419,10,0.0513347
+marked_trades,"largest counterparty, trades",all,Sports & esports,10305914,10101684,0.1733424358893419,25,0.078947365
+marked_trades,"largest counterparty, trades",all,Sports & esports,10305914,10101684,0.1733424358893419,50,0.12592593
+marked_trades,"largest counterparty, trades",all,Sports & esports,10305914,10101684,0.1733424358893419,75,0.20895523
+marked_trades,"largest counterparty, trades",all,Sports & esports,10305914,10101684,0.1733424358893419,90,0.33333334
+marked_trades,"largest counterparty, trades",only 0.02,5/15-min crypto,4163459,3683356,0.3814548336687489,10,0.11176471
+marked_trades,"largest counterparty, trades",only 0.02,5/15-min crypto,4163459,3683356,0.3814548336687489,25,0.1724138
+marked_trades,"largest counterparty, trades",only 0.02,5/15-min crypto,4163459,3683356,0.3814548336687489,50,0.2857143
+marked_trades,"largest counterparty, trades",only 0.02,5/15-min crypto,4163459,3683356,0.3814548336687489,75,0.5
+marked_trades,"largest counterparty, trades",only 0.02,5/15-min crypto,4163459,3683356,0.3814548336687489,90,1.0
+marked_trades,"largest counterparty, trades",only 0.02,All,4219243,3687411,0.3812656464806077,10,0.11111111
+marked_trades,"largest counterparty, trades",only 0.02,All,4219243,3687411,0.3812656464806077,25,0.1724138
+marked_trades,"largest counterparty, trades",only 0.02,All,4219243,3687411,0.3812656464806077,50,0.2857143
+marked_trades,"largest counterparty, trades",only 0.02,All,4219243,3687411,0.3812656464806077,75,0.5
+marked_trades,"largest counterparty, trades",only 0.02,All,4219243,3687411,0.3812656464806077,90,1.0
+marked_trades,"largest counterparty, trades",only 0.02,Crypto (excl. 5/15 min),264,262,0.22979978100176304,10,0.08888889
+marked_trades,"largest counterparty, trades",only 0.02,Crypto (excl. 5/15 min),264,262,0.22979978100176304,25,0.113267004
+marked_trades,"largest counterparty, trades",only 0.02,Crypto (excl. 5/15 min),264,262,0.22979978100176304,50,0.19171676
+marked_trades,"largest counterparty, trades",only 0.02,Crypto (excl. 5/15 min),264,262,0.22979978100176304,75,0.3
+marked_trades,"largest counterparty, trades",only 0.02,Crypto (excl. 5/15 min),264,262,0.22979978100176304,90,0.4
+marked_trades,"largest counterparty, trades",only 0.02,"Non-sports, non-crypto",54076,2354,0.23022573891894207,10,0.036556605
+marked_trades,"largest counterparty, trades",only 0.02,"Non-sports, non-crypto",54076,2354,0.23022573891894207,25,0.05571934
+marked_trades,"largest counterparty, trades",only 0.02,"Non-sports, non-crypto",54076,2354,0.23022573891894207,50,0.10144927
+marked_trades,"largest counterparty, trades",only 0.02,"Non-sports, non-crypto",54076,2354,0.23022573891894207,75,0.22727273
+marked_trades,"largest counterparty, trades",only 0.02,"Non-sports, non-crypto",54076,2354,0.23022573891894207,90,1.0
+marked_trades,"largest counterparty, trades",only 0.02,Sports & esports,1444,1439,0.17166747733021234,10,0.031105047
+marked_trades,"largest counterparty, trades",only 0.02,Sports & esports,1444,1439,0.17166747733021234,25,0.05602241
+marked_trades,"largest counterparty, trades",only 0.02,Sports & esports,1444,1439,0.17166747733021234,50,0.111303814
+marked_trades,"largest counterparty, trades",only 0.02,Sports & esports,1444,1439,0.17166747733021234,75,0.19274476
+marked_trades,"largest counterparty, trades",only 0.02,Sports & esports,1444,1439,0.17166747733021234,90,0.4
+marked_trades,"largest counterparty, trades",without 0.02,5/15-min crypto,21546905,21325164,0.14968603801953598,10,0.048780486
+marked_trades,"largest counterparty, trades",without 0.02,5/15-min crypto,21546905,21325164,0.14968603801953598,25,0.06896552
+marked_trades,"largest counterparty, trades",without 0.02,5/15-min crypto,21546905,21325164,0.14968603801953598,50,0.10714286
+marked_trades,"largest counterparty, trades",without 0.02,5/15-min crypto,21546905,21325164,0.14968603801953598,75,0.1764706
+marked_trades,"largest counterparty, trades",without 0.02,5/15-min crypto,21546905,21325164,0.14968603801953598,90,0.2857143
+marked_trades,"largest counterparty, trades",without 0.02,All,39511483,38805028,0.1680451907154626,10,0.050113894
+marked_trades,"largest counterparty, trades",without 0.02,All,39511483,38805028,0.1680451907154626,25,0.074074075
+marked_trades,"largest counterparty, trades",without 0.02,All,39511483,38805028,0.1680451907154626,50,0.118421055
+marked_trades,"largest counterparty, trades",without 0.02,All,39511483,38805028,0.1680451907154626,75,0.2
+marked_trades,"largest counterparty, trades",without 0.02,All,39511483,38805028,0.1680451907154626,90,0.33333334
+marked_trades,"largest counterparty, trades",without 0.02,Crypto (excl. 5/15 min),4070698,3997311,0.23718445984433648,10,0.08186196
+marked_trades,"largest counterparty, trades",without 0.02,Crypto (excl. 5/15 min),4070698,3997311,0.23718445984433648,25,0.11764706
+marked_trades,"largest counterparty, trades",without 0.02,Crypto (excl. 5/15 min),4070698,3997311,0.23718445984433648,50,0.18181819
+marked_trades,"largest counterparty, trades",without 0.02,Crypto (excl. 5/15 min),4070698,3997311,0.23718445984433648,75,0.29411766
+marked_trades,"largest counterparty, trades",without 0.02,Crypto (excl. 5/15 min),4070698,3997311,0.23718445984433648,90,0.46153846
+marked_trades,"largest counterparty, trades",without 0.02,"Non-sports, non-crypto",3589410,3382308,0.18626792406035372,10,0.03972366
+marked_trades,"largest counterparty, trades",without 0.02,"Non-sports, non-crypto",3589410,3382308,0.18626792406035372,25,0.067567565
+marked_trades,"largest counterparty, trades",without 0.02,"Non-sports, non-crypto",3589410,3382308,0.18626792406035372,50,0.11111111
+marked_trades,"largest counterparty, trades",without 0.02,"Non-sports, non-crypto",3589410,3382308,0.18626792406035372,75,0.2
+marked_trades,"largest counterparty, trades",without 0.02,"Non-sports, non-crypto",3589410,3382308,0.18626792406035372,90,0.4375
+marked_trades,"largest counterparty, trades",without 0.02,Sports & esports,10304470,10100245,0.17334267452368854,10,0.0513403
+marked_trades,"largest counterparty, trades",without 0.02,Sports & esports,10304470,10100245,0.17334267452368854,25,0.078947365
+marked_trades,"largest counterparty, trades",without 0.02,Sports & esports,10304470,10100245,0.17334267452368854,50,0.12592593
+marked_trades,"largest counterparty, trades",without 0.02,Sports & esports,10304470,10100245,0.17334267452368854,75,0.20895523
+marked_trades,"largest counterparty, trades",without 0.02,Sports & esports,10304470,10100245,0.17334267452368854,90,0.33333334
+marked_trades,"maker fraction, shares",all,5/15-min crypto,25710364,25086943,0.9169468511920891,10,0.6709518
+marked_trades,"maker fraction, shares",all,5/15-min crypto,25710364,25086943,0.9169468511920891,25,0.94044125
+marked_trades,"maker fraction, shares",all,5/15-min crypto,25710364,25086943,0.9169468511920891,50,1.0
+marked_trades,"maker fraction, shares",all,5/15-min crypto,25710364,25086943,0.9169468511920891,75,1.0
+marked_trades,"maker fraction, shares",all,5/15-min crypto,25710364,25086943,0.9169468511920891,90,1.0
+marked_trades,"maker fraction, shares",all,All,43730726,42638010,0.8969054764428851,10,0.583059
+marked_trades,"maker fraction, shares",all,All,43730726,42638010,0.8969054764428851,25,0.88710254
+marked_trades,"maker fraction, shares",all,All,43730726,42638010,0.8969054764428851,50,1.0
+marked_trades,"maker fraction, shares",all,All,43730726,42638010,0.8969054764428851,75,1.0
+marked_trades,"maker fraction, shares",all,All,43730726,42638010,0.8969054764428851,90,1.0
+marked_trades,"maker fraction, shares",all,Crypto (excl. 5/15 min),4070962,4012400,0.8615663866875768,10,0.478312
+marked_trades,"maker fraction, shares",all,Crypto (excl. 5/15 min),4070962,4012400,0.8615663866875768,25,0.7992629
+marked_trades,"maker fraction, shares",all,Crypto (excl. 5/15 min),4070962,4012400,0.8615663866875768,50,1.0
+marked_trades,"maker fraction, shares",all,Crypto (excl. 5/15 min),4070962,4012400,0.8615663866875768,75,1.0
+marked_trades,"maker fraction, shares",all,Crypto (excl. 5/15 min),4070962,4012400,0.8615663866875768,90,1.0
+marked_trades,"maker fraction, shares",all,"Non-sports, non-crypto",3643486,3416128,0.8295694312642333,10,0.5
+marked_trades,"maker fraction, shares",all,"Non-sports, non-crypto",3643486,3416128,0.8295694312642333,25,0.6355235
+marked_trades,"maker fraction, shares",all,"Non-sports, non-crypto",3643486,3416128,0.8295694312642333,50,0.9838363
+marked_trades,"maker fraction, shares",all,"Non-sports, non-crypto",3643486,3416128,0.8295694312642333,75,1.0
+marked_trades,"maker fraction, shares",all,"Non-sports, non-crypto",3643486,3416128,0.8295694312642333,90,1.0
+marked_trades,"maker fraction, shares",all,Sports & esports,10305914,10122539,0.8839686319519131,10,0.5623194
+marked_trades,"maker fraction, shares",all,Sports & esports,10305914,10122539,0.8839686319519131,25,0.8510756
+marked_trades,"maker fraction, shares",all,Sports & esports,10305914,10122539,0.8839686319519131,50,1.0
+marked_trades,"maker fraction, shares",all,Sports & esports,10305914,10122539,0.8839686319519131,75,1.0
+marked_trades,"maker fraction, shares",all,Sports & esports,10305914,10122539,0.8839686319519131,90,1.0
+marked_trades,"maker fraction, shares",only 0.02,5/15-min crypto,4163459,3737695,0.8922214364549212,10,0.5485327
+marked_trades,"maker fraction, shares",only 0.02,5/15-min crypto,4163459,3737695,0.8922214364549212,25,0.9277395
+marked_trades,"maker fraction, shares",only 0.02,5/15-min crypto,4163459,3737695,0.8922214364549212,50,1.0
+marked_trades,"maker fraction, shares",only 0.02,5/15-min crypto,4163459,3737695,0.8922214364549212,75,1.0
+marked_trades,"maker fraction, shares",only 0.02,5/15-min crypto,4163459,3737695,0.8922214364549212,90,1.0
+marked_trades,"maker fraction, shares",only 0.02,All,4219243,3741756,0.8922008752851673,10,0.5485969
+marked_trades,"maker fraction, shares",only 0.02,All,4219243,3741756,0.8922008752851673,25,0.9274653
+marked_trades,"maker fraction, shares",only 0.02,All,4219243,3741756,0.8922008752851673,50,1.0
+marked_trades,"maker fraction, shares",only 0.02,All,4219243,3741756,0.8922008752851673,75,1.0
+marked_trades,"maker fraction, shares",only 0.02,All,4219243,3741756,0.8922008752851673,90,1.0
+marked_trades,"maker fraction, shares",only 0.02,Crypto (excl. 5/15 min),264,262,0.8683010708853489,10,0.53060216
+marked_trades,"maker fraction, shares",only 0.02,Crypto (excl. 5/15 min),264,262,0.8683010708853489,25,0.8030197
+marked_trades,"maker fraction, shares",only 0.02,Crypto (excl. 5/15 min),264,262,0.8683010708853489,50,0.9946534
+marked_trades,"maker fraction, shares",only 0.02,Crypto (excl. 5/15 min),264,262,0.8683010708853489,75,1.0
+marked_trades,"maker fraction, shares",only 0.02,Crypto (excl. 5/15 min),264,262,0.8683010708853489,90,1.0
+marked_trades,"maker fraction, shares",only 0.02,"Non-sports, non-crypto",54076,2360,0.8786751830224263,10,0.6751886
+marked_trades,"maker fraction, shares",only 0.02,"Non-sports, non-crypto",54076,2360,0.8786751830224263,25,0.762109
+marked_trades,"maker fraction, shares",only 0.02,"Non-sports, non-crypto",54076,2360,0.8786751830224263,50,0.99893564
+marked_trades,"maker fraction, shares",only 0.02,"Non-sports, non-crypto",54076,2360,0.8786751830224263,75,1.0
+marked_trades,"maker fraction, shares",only 0.02,"Non-sports, non-crypto",54076,2360,0.8786751830224263,90,1.0
+marked_trades,"maker fraction, shares",only 0.02,Sports & esports,1444,1439,0.8653287426299979,10,0.56858724
+marked_trades,"maker fraction, shares",only 0.02,Sports & esports,1444,1439,0.8653287426299979,25,0.8001854
+marked_trades,"maker fraction, shares",only 0.02,Sports & esports,1444,1439,0.8653287426299979,50,0.97518224
+marked_trades,"maker fraction, shares",only 0.02,Sports & esports,1444,1439,0.8653287426299979,75,1.0
+marked_trades,"maker fraction, shares",only 0.02,Sports & esports,1444,1439,0.8653287426299979,90,1.0
+marked_trades,"maker fraction, shares",without 0.02,5/15-min crypto,21546905,21349248,0.9212756246943694,10,0.6896552
+marked_trades,"maker fraction, shares",without 0.02,5/15-min crypto,21546905,21349248,0.9212756246943694,25,0.94186205
+marked_trades,"maker fraction, shares",without 0.02,5/15-min crypto,21546905,21349248,0.9212756246943694,50,1.0
+marked_trades,"maker fraction, shares",without 0.02,5/15-min crypto,21546905,21349248,0.9212756246943694,75,1.0
+marked_trades,"maker fraction, shares",without 0.02,5/15-min crypto,21546905,21349248,0.9212756246943694,90,1.0
+marked_trades,"maker fraction, shares",without 0.02,All,39511483,38896254,0.8973580513774693,10,0.5856223
+marked_trades,"maker fraction, shares",without 0.02,All,39511483,38896254,0.8973580513774693,25,0.88433045
+marked_trades,"maker fraction, shares",without 0.02,All,39511483,38896254,0.8973580513774693,50,1.0
+marked_trades,"maker fraction, shares",without 0.02,All,39511483,38896254,0.8973580513774693,75,1.0
+marked_trades,"maker fraction, shares",without 0.02,All,39511483,38896254,0.8973580513774693,90,1.0
+marked_trades,"maker fraction, shares",without 0.02,Crypto (excl. 5/15 min),4070698,4012138,0.8615659469002966,10,0.47830898
+marked_trades,"maker fraction, shares",without 0.02,Crypto (excl. 5/15 min),4070698,4012138,0.8615659469002966,25,0.7992547
+marked_trades,"maker fraction, shares",without 0.02,Crypto (excl. 5/15 min),4070698,4012138,0.8615659469002966,50,1.0
+marked_trades,"maker fraction, shares",without 0.02,Crypto (excl. 5/15 min),4070698,4012138,0.8615659469002966,75,1.0
+marked_trades,"maker fraction, shares",without 0.02,Crypto (excl. 5/15 min),4070698,4012138,0.8615659469002966,90,1.0
+marked_trades,"maker fraction, shares",without 0.02,"Non-sports, non-crypto",3589410,3413768,0.8295354835635843,10,0.5
+marked_trades,"maker fraction, shares",without 0.02,"Non-sports, non-crypto",3589410,3413768,0.8295354835635843,25,0.63522816
+marked_trades,"maker fraction, shares",without 0.02,"Non-sports, non-crypto",3589410,3413768,0.8295354835635843,50,0.9838362
+marked_trades,"maker fraction, shares",without 0.02,"Non-sports, non-crypto",3589410,3413768,0.8295354835635843,75,1.0
+marked_trades,"maker fraction, shares",without 0.02,"Non-sports, non-crypto",3589410,3413768,0.8295354835635843,90,1.0
+marked_trades,"maker fraction, shares",without 0.02,Sports & esports,10304470,10121100,0.8839712821382301,10,0.5623194
+marked_trades,"maker fraction, shares",without 0.02,Sports & esports,10304470,10121100,0.8839712821382301,25,0.8510867
+marked_trades,"maker fraction, shares",without 0.02,Sports & esports,10304470,10121100,0.8839712821382301,50,1.0
+marked_trades,"maker fraction, shares",without 0.02,Sports & esports,10304470,10121100,0.8839712821382301,75,1.0
+marked_trades,"maker fraction, shares",without 0.02,Sports & esports,10304470,10121100,0.8839712821382301,90,1.0
+marked_trades,"maker fraction, trades",all,5/15-min crypto,25710364,25086943,0.9217037208275408,10,0.6925926
+marked_trades,"maker fraction, trades",all,5/15-min crypto,25710364,25086943,0.9217037208275408,25,0.943128
+marked_trades,"maker fraction, trades",all,5/15-min crypto,25710364,25086943,0.9217037208275408,50,1.0
+marked_trades,"maker fraction, trades",all,5/15-min crypto,25710364,25086943,0.9217037208275408,75,1.0
+marked_trades,"maker fraction, trades",all,5/15-min crypto,25710364,25086943,0.9217037208275408,90,1.0
+marked_trades,"maker fraction, trades",all,All,43730726,42638010,0.9037327959278347,10,0.60294116
+marked_trades,"maker fraction, trades",all,All,43730726,42638010,0.9037327959278347,25,0.9035306
+marked_trades,"maker fraction, trades",all,All,43730726,42638010,0.9037327959278347,50,1.0
+marked_trades,"maker fraction, trades",all,All,43730726,42638010,0.9037327959278347,75,1.0
+marked_trades,"maker fraction, trades",all,All,43730726,42638010,0.9037327959278347,90,1.0
+marked_trades,"maker fraction, trades",all,Crypto (excl. 5/15 min),4070962,4012400,0.855344786868068,10,0.4516129
+marked_trades,"maker fraction, trades",all,Crypto (excl. 5/15 min),4070962,4012400,0.855344786868068,25,0.7826087
+marked_trades,"maker fraction, trades",all,Crypto (excl. 5/15 min),4070962,4012400,0.855344786868068,50,1.0
+marked_trades,"maker fraction, trades",all,Crypto (excl. 5/15 min),4070962,4012400,0.855344786868068,75,1.0
+marked_trades,"maker fraction, trades",all,Crypto (excl. 5/15 min),4070962,4012400,0.855344786868068,90,1.0
+marked_trades,"maker fraction, trades",all,"Non-sports, non-crypto",3643486,3416128,0.8382495879953705,10,0.5
+marked_trades,"maker fraction, trades",all,"Non-sports, non-crypto",3643486,3416128,0.8382495879953705,25,0.64935064
+marked_trades,"maker fraction, trades",all,"Non-sports, non-crypto",3643486,3416128,0.8382495879953705,50,0.99124205
+marked_trades,"maker fraction, trades",all,"Non-sports, non-crypto",3643486,3416128,0.8382495879953705,75,1.0
+marked_trades,"maker fraction, trades",all,"Non-sports, non-crypto",3643486,3416128,0.8382495879953705,90,1.0
+marked_trades,"maker fraction, trades",all,Sports & esports,10305914,10122539,0.9004742754205924,10,0.6036036
+marked_trades,"maker fraction, trades",all,Sports & esports,10305914,10122539,0.9004742754205924,25,0.8876405
+marked_trades,"maker fraction, trades",all,Sports & esports,10305914,10122539,0.9004742754205924,50,1.0
+marked_trades,"maker fraction, trades",all,Sports & esports,10305914,10122539,0.9004742754205924,75,1.0
+marked_trades,"maker fraction, trades",all,Sports & esports,10305914,10122539,0.9004742754205924,90,1.0
+marked_trades,"maker fraction, trades",only 0.02,5/15-min crypto,4163459,3737695,0.8990426766406406,10,0.6
+marked_trades,"maker fraction, trades",only 0.02,5/15-min crypto,4163459,3737695,0.8990426766406406,25,0.91588783
+marked_trades,"maker fraction, trades",only 0.02,5/15-min crypto,4163459,3737695,0.8990426766406406,50,1.0
+marked_trades,"maker fraction, trades",only 0.02,5/15-min crypto,4163459,3737695,0.8990426766406406,75,1.0
+marked_trades,"maker fraction, trades",only 0.02,5/15-min crypto,4163459,3737695,0.8990426766406406,90,1.0
+marked_trades,"maker fraction, trades",only 0.02,All,4219243,3741756,0.8990527881405487,10,0.6
+marked_trades,"maker fraction, trades",only 0.02,All,4219243,3741756,0.8990527881405487,25,0.91549295
+marked_trades,"maker fraction, trades",only 0.02,All,4219243,3741756,0.8990527881405487,50,1.0
+marked_trades,"maker fraction, trades",only 0.02,All,4219243,3741756,0.8990527881405487,75,1.0
+marked_trades,"maker fraction, trades",only 0.02,All,4219243,3741756,0.8990527881405487,90,1.0
+marked_trades,"maker fraction, trades",only 0.02,Crypto (excl. 5/15 min),264,262,0.8691290525420932,10,0.51166666
+marked_trades,"maker fraction, trades",only 0.02,Crypto (excl. 5/15 min),264,262,0.8691290525420932,25,0.8160407
+marked_trades,"maker fraction, trades",only 0.02,Crypto (excl. 5/15 min),264,262,0.8691290525420932,50,0.9910626
+marked_trades,"maker fraction, trades",only 0.02,Crypto (excl. 5/15 min),264,262,0.8691290525420932,75,1.0
+marked_trades,"maker fraction, trades",only 0.02,Crypto (excl. 5/15 min),264,262,0.8691290525420932,90,1.0
+marked_trades,"maker fraction, trades",only 0.02,"Non-sports, non-crypto",54076,2360,0.904175020463891,10,0.69127125
+marked_trades,"maker fraction, trades",only 0.02,"Non-sports, non-crypto",54076,2360,0.904175020463891,25,0.81961346
+marked_trades,"maker fraction, trades",only 0.02,"Non-sports, non-crypto",54076,2360,0.904175020463891,50,0.99649125
+marked_trades,"maker fraction, trades",only 0.02,"Non-sports, non-crypto",54076,2360,0.904175020463891,75,1.0
+marked_trades,"maker fraction, trades",only 0.02,"Non-sports, non-crypto",54076,2360,0.904175020463891,90,1.0
+marked_trades,"maker fraction, trades",only 0.02,Sports & esports,1444,1439,0.9223642913317871,10,0.72402745
+marked_trades,"maker fraction, trades",only 0.02,Sports & esports,1444,1439,0.9223642913317871,25,0.9246763
+marked_trades,"maker fraction, trades",only 0.02,Sports & esports,1444,1439,0.9223642913317871,50,0.9971671
+marked_trades,"maker fraction, trades",only 0.02,Sports & esports,1444,1439,0.9223642913317871,75,1.0
+marked_trades,"maker fraction, trades",only 0.02,Sports & esports,1444,1439,0.9223642913317871,90,1.0
+marked_trades,"maker fraction, trades",without 0.02,5/15-min crypto,21546905,21349248,0.9256710770338183,10,0.71014494
+marked_trades,"maker fraction, trades",without 0.02,5/15-min crypto,21546905,21349248,0.9256710770338183,25,0.94666666
+marked_trades,"maker fraction, trades",without 0.02,5/15-min crypto,21546905,21349248,0.9256710770338183,50,1.0
+marked_trades,"maker fraction, trades",without 0.02,5/15-min crypto,21546905,21349248,0.9256710770338183,75,1.0
+marked_trades,"maker fraction, trades",without 0.02,5/15-min crypto,21546905,21349248,0.9256710770338183,90,1.0
+marked_trades,"maker fraction, trades",without 0.02,All,39511483,38896254,0.9041830050204156,10,0.60465115
+marked_trades,"maker fraction, trades",without 0.02,All,39511483,38896254,0.9041830050204156,25,0.9027778
+marked_trades,"maker fraction, trades",without 0.02,All,39511483,38896254,0.9041830050204156,50,1.0
+marked_trades,"maker fraction, trades",without 0.02,All,39511483,38896254,0.9041830050204156,75,1.0
+marked_trades,"maker fraction, trades",without 0.02,All,39511483,38896254,0.9041830050204156,90,1.0
+marked_trades,"maker fraction, trades",without 0.02,Crypto (excl. 5/15 min),4070698,4012138,0.855343886730135,10,0.4516129
+marked_trades,"maker fraction, trades",without 0.02,Crypto (excl. 5/15 min),4070698,4012138,0.855343886730135,25,0.7826087
+marked_trades,"maker fraction, trades",without 0.02,Crypto (excl. 5/15 min),4070698,4012138,0.855343886730135,50,1.0
+marked_trades,"maker fraction, trades",without 0.02,Crypto (excl. 5/15 min),4070698,4012138,0.855343886730135,75,1.0
+marked_trades,"maker fraction, trades",without 0.02,Crypto (excl. 5/15 min),4070698,4012138,0.855343886730135,90,1.0
+marked_trades,"maker fraction, trades",without 0.02,"Non-sports, non-crypto",3589410,3413768,0.8382040125430769,10,0.5
+marked_trades,"maker fraction, trades",without 0.02,"Non-sports, non-crypto",3589410,3413768,0.8382040125430769,25,0.6486486
+marked_trades,"maker fraction, trades",without 0.02,"Non-sports, non-crypto",3589410,3413768,0.8382040125430769,50,0.99124146
+marked_trades,"maker fraction, trades",without 0.02,"Non-sports, non-crypto",3589410,3413768,0.8382040125430769,75,1.0
+marked_trades,"maker fraction, trades",without 0.02,"Non-sports, non-crypto",3589410,3413768,0.8382040125430769,90,1.0
+marked_trades,"maker fraction, trades",without 0.02,Sports & esports,10304470,10121100,0.9004711631370564,10,0.6035503
+marked_trades,"maker fraction, trades",without 0.02,Sports & esports,10304470,10121100,0.9004711631370564,25,0.8876405
+marked_trades,"maker fraction, trades",without 0.02,Sports & esports,10304470,10121100,0.9004711631370564,50,1.0
+marked_trades,"maker fraction, trades",without 0.02,Sports & esports,10304470,10121100,0.9004711631370564,75,1.0
+marked_trades,"maker fraction, trades",without 0.02,Sports & esports,10304470,10121100,0.9004711631370564,90,1.0
+reversals,"Herfindahl, shares",all,5/15-min crypto,7724341,7510963,0.13725462119260498,10,0.025171364
+reversals,"Herfindahl, shares",all,5/15-min crypto,7724341,7510963,0.13725462119260498,25,0.03758743
+reversals,"Herfindahl, shares",all,5/15-min crypto,7724341,7510963,0.13725462119260498,50,0.06641187
+reversals,"Herfindahl, shares",all,5/15-min crypto,7724341,7510963,0.13725462119260498,75,0.13978238
+reversals,"Herfindahl, shares",all,5/15-min crypto,7724341,7510963,0.13725462119260498,90,0.32886088
+reversals,"Herfindahl, shares",all,All,11788291,11420919,0.13892945316692124,10,0.023645226
+reversals,"Herfindahl, shares",all,All,11788291,11420919,0.13892945316692124,25,0.03717502
+reversals,"Herfindahl, shares",all,All,11788291,11420919,0.13892945316692124,50,0.06829039
+reversals,"Herfindahl, shares",all,All,11788291,11420919,0.13892945316692124,75,0.14558706
+reversals,"Herfindahl, shares",all,All,11788291,11420919,0.13892945316692124,90,0.33333334
+reversals,"Herfindahl, shares",all,Crypto (excl. 5/15 min),838941,817697,0.16287218858613564,10,0.035801385
+reversals,"Herfindahl, shares",all,Crypto (excl. 5/15 min),838941,817697,0.16287218858613564,25,0.056493495
+reversals,"Herfindahl, shares",all,Crypto (excl. 5/15 min),838941,817697,0.16287218858613564,50,0.09838141
+reversals,"Herfindahl, shares",all,Crypto (excl. 5/15 min),838941,817697,0.16287218858613564,75,0.18367347
+reversals,"Herfindahl, shares",all,Crypto (excl. 5/15 min),838941,817697,0.16287218858613564,90,0.35742953
+reversals,"Herfindahl, shares",all,"Non-sports, non-crypto",746941,682618,0.15510178076140313,10,0.01226976
+reversals,"Herfindahl, shares",all,"Non-sports, non-crypto",746941,682618,0.15510178076140313,25,0.02472058
+reversals,"Herfindahl, shares",all,"Non-sports, non-crypto",746941,682618,0.15510178076140313,50,0.054462083
+reversals,"Herfindahl, shares",all,"Non-sports, non-crypto",746941,682618,0.15510178076140313,75,0.1532063
+reversals,"Herfindahl, shares",all,"Non-sports, non-crypto",746941,682618,0.15510178076140313,90,0.4677541
+reversals,"Herfindahl, shares",all,Sports & esports,2478068,2409641,0.13144376386645248,10,0.019795895
+reversals,"Herfindahl, shares",all,Sports & esports,2478068,2409641,0.13144376386645248,25,0.034665804
+reversals,"Herfindahl, shares",all,Sports & esports,2478068,2409641,0.13144376386645248,50,0.06767773
+reversals,"Herfindahl, shares",all,Sports & esports,2478068,2409641,0.13144376386645248,75,0.14666666
+reversals,"Herfindahl, shares",all,Sports & esports,2478068,2409641,0.13144376386645248,90,0.3115888
+reversals,"Herfindahl, shares",only 0.02,5/15-min crypto,1148898,1017894,0.3655046510707394,10,0.074651
+reversals,"Herfindahl, shares",only 0.02,5/15-min crypto,1148898,1017894,0.3655046510707394,25,0.13087057
+reversals,"Herfindahl, shares",only 0.02,5/15-min crypto,1148898,1017894,0.3655046510707394,50,0.25615174
+reversals,"Herfindahl, shares",only 0.02,5/15-min crypto,1148898,1017894,0.3655046510707394,75,0.5041322
+reversals,"Herfindahl, shares",only 0.02,5/15-min crypto,1148898,1017894,0.3655046510707394,90,1.0
+reversals,"Herfindahl, shares",only 0.02,All,1149384,1018319,0.3654727366832814,10,0.0746148
+reversals,"Herfindahl, shares",only 0.02,All,1149384,1018319,0.3654727366832814,25,0.13082772
+reversals,"Herfindahl, shares",only 0.02,All,1149384,1018319,0.3654727366832814,50,0.25612277
+reversals,"Herfindahl, shares",only 0.02,All,1149384,1018319,0.3654727366832814,75,0.5041322
+reversals,"Herfindahl, shares",only 0.02,All,1149384,1018319,0.3654727366832814,90,1.0
+reversals,"Herfindahl, shares",only 0.02,Crypto (excl. 5/15 min),35,35,0.06473291526947703,10,0.037002843
+reversals,"Herfindahl, shares",only 0.02,Crypto (excl. 5/15 min),35,35,0.06473291526947703,25,0.03869463
+reversals,"Herfindahl, shares",only 0.02,Crypto (excl. 5/15 min),35,35,0.06473291526947703,50,0.03869463
+reversals,"Herfindahl, shares",only 0.02,Crypto (excl. 5/15 min),35,35,0.06473291526947703,75,0.08608942
+reversals,"Herfindahl, shares",only 0.02,Crypto (excl. 5/15 min),35,35,0.06473291526947703,90,0.12563428
+reversals,"Herfindahl, shares",only 0.02,"Non-sports, non-crypto",309,248,0.3867564830880222,10,0.01202925
+reversals,"Herfindahl, shares",only 0.02,"Non-sports, non-crypto",309,248,0.3867564830880222,25,0.033661064
+reversals,"Herfindahl, shares",only 0.02,"Non-sports, non-crypto",309,248,0.3867564830880222,50,0.23032895
+reversals,"Herfindahl, shares",only 0.02,"Non-sports, non-crypto",309,248,0.3867564830880222,75,0.62786615
+reversals,"Herfindahl, shares",only 0.02,"Non-sports, non-crypto",309,248,0.3867564830880222,90,1.0
+reversals,"Herfindahl, shares",only 0.02,Sports & esports,142,142,0.1736562657957031,10,0.022418343
+reversals,"Herfindahl, shares",only 0.02,Sports & esports,142,142,0.1736562657957031,25,0.0339007
+reversals,"Herfindahl, shares",only 0.02,Sports & esports,142,142,0.1736562657957031,50,0.07652724
+reversals,"Herfindahl, shares",only 0.02,Sports & esports,142,142,0.1736562657957031,75,0.23497167
+reversals,"Herfindahl, shares",only 0.02,Sports & esports,142,142,0.1736562657957031,90,0.4189551
+reversals,"Herfindahl, shares",without 0.02,5/15-min crypto,6575443,6493069,0.10147272269240828,10,0.024012726
+reversals,"Herfindahl, shares",without 0.02,5/15-min crypto,6575443,6493069,0.10147272269240828,25,0.034890987
+reversals,"Herfindahl, shares",without 0.02,5/15-min crypto,6575443,6493069,0.10147272269240828,50,0.057669483
+reversals,"Herfindahl, shares",without 0.02,5/15-min crypto,6575443,6493069,0.10147272269240828,75,0.106706165
+reversals,"Herfindahl, shares",without 0.02,5/15-min crypto,6575443,6493069,0.10147272269240828,90,0.20736013
+reversals,"Herfindahl, shares",without 0.02,All,10638907,10402600,0.11675294633909966,10,0.022789448
+reversals,"Herfindahl, shares",without 0.02,All,10638907,10402600,0.11675294633909966,25,0.0352638
+reversals,"Herfindahl, shares",without 0.02,All,10638907,10402600,0.11675294633909966,50,0.062058806
+reversals,"Herfindahl, shares",without 0.02,All,10638907,10402600,0.11675294633909966,75,0.122793354
+reversals,"Herfindahl, shares",without 0.02,All,10638907,10402600,0.11675294633909966,90,0.2530377
+reversals,"Herfindahl, shares",without 0.02,Crypto (excl. 5/15 min),838906,817662,0.16287638943510024,10,0.035801385
+reversals,"Herfindahl, shares",without 0.02,Crypto (excl. 5/15 min),838906,817662,0.16287638943510024,25,0.056494534
+reversals,"Herfindahl, shares",without 0.02,Crypto (excl. 5/15 min),838906,817662,0.16287638943510024,50,0.09838226
+reversals,"Herfindahl, shares",without 0.02,Crypto (excl. 5/15 min),838906,817662,0.16287638943510024,75,0.18367347
+reversals,"Herfindahl, shares",without 0.02,Crypto (excl. 5/15 min),838906,817662,0.16287638943510024,90,0.35744312
+reversals,"Herfindahl, shares",without 0.02,"Non-sports, non-crypto",746632,682370,0.15501758836405713,10,0.01226976
+reversals,"Herfindahl, shares",without 0.02,"Non-sports, non-crypto",746632,682370,0.15501758836405713,25,0.024719002
+reversals,"Herfindahl, shares",without 0.02,"Non-sports, non-crypto",746632,682370,0.15501758836405713,50,0.054448515
+reversals,"Herfindahl, shares",without 0.02,"Non-sports, non-crypto",746632,682370,0.15501758836405713,75,0.15310797
+reversals,"Herfindahl, shares",without 0.02,"Non-sports, non-crypto",746632,682370,0.15501758836405713,90,0.46720272
+reversals,"Herfindahl, shares",without 0.02,Sports & esports,2477926,2409499,0.1314412761396371,10,0.01979588
+reversals,"Herfindahl, shares",without 0.02,Sports & esports,2477926,2409499,0.1314412761396371,25,0.034665804
+reversals,"Herfindahl, shares",without 0.02,Sports & esports,2477926,2409499,0.1314412761396371,50,0.0676777
+reversals,"Herfindahl, shares",without 0.02,Sports & esports,2477926,2409499,0.1314412761396371,75,0.14666252
+reversals,"Herfindahl, shares",without 0.02,Sports & esports,2477926,2409499,0.1314412761396371,90,0.31158066
+reversals,"Herfindahl, trades",all,5/15-min crypto,7724341,7510963,0.1118018486999034,10,0.016653819
+reversals,"Herfindahl, trades",all,5/15-min crypto,7724341,7510963,0.1118018486999034,25,0.02588621
+reversals,"Herfindahl, trades",all,5/15-min crypto,7724341,7510963,0.1118018486999034,50,0.049556214
+reversals,"Herfindahl, trades",all,5/15-min crypto,7724341,7510963,0.1118018486999034,75,0.10909549
+reversals,"Herfindahl, trades",all,5/15-min crypto,7724341,7510963,0.1118018486999034,90,0.25
+reversals,"Herfindahl, trades",all,All,11788291,11420919,0.11316079866339243,10,0.016201513
+reversals,"Herfindahl, trades",all,All,11788291,11420919,0.11316079866339243,25,0.026629936
+reversals,"Herfindahl, trades",all,All,11788291,11420919,0.11316079866339243,50,0.051643334
+reversals,"Herfindahl, trades",all,All,11788291,11420919,0.11316079866339243,75,0.11111111
+reversals,"Herfindahl, trades",all,All,11788291,11420919,0.11316079866339243,90,0.25
+reversals,"Herfindahl, trades",all,Crypto (excl. 5/15 min),838941,817697,0.13584857296629801,10,0.028421288
+reversals,"Herfindahl, trades",all,Crypto (excl. 5/15 min),838941,817697,0.13584857296629801,25,0.0446163
+reversals,"Herfindahl, trades",all,Crypto (excl. 5/15 min),838941,817697,0.13584857296629801,50,0.07763672
+reversals,"Herfindahl, trades",all,Crypto (excl. 5/15 min),838941,817697,0.13584857296629801,75,0.14787737
+reversals,"Herfindahl, trades",all,Crypto (excl. 5/15 min),838941,817697,0.13584857296629801,90,0.28889835
+reversals,"Herfindahl, trades",all,"Non-sports, non-crypto",746941,682618,0.13502019381063513,10,0.008586629
+reversals,"Herfindahl, trades",all,"Non-sports, non-crypto",746941,682618,0.13502019381063513,25,0.019314652
+reversals,"Herfindahl, trades",all,"Non-sports, non-crypto",746941,682618,0.13502019381063513,50,0.043995243
+reversals,"Herfindahl, trades",all,"Non-sports, non-crypto",746941,682618,0.13502019381063513,75,0.114583336
+reversals,"Herfindahl, trades",all,"Non-sports, non-crypto",746941,682618,0.13502019381063513,90,0.3580247
+reversals,"Herfindahl, trades",all,Sports & esports,2478068,2409641,0.10350528620897932,10,0.014684316
+reversals,"Herfindahl, trades",all,Sports & esports,2478068,2409641,0.10350528620897932,25,0.026958141
+reversals,"Herfindahl, trades",all,Sports & esports,2478068,2409641,0.10350528620897932,50,0.051282052
+reversals,"Herfindahl, trades",all,Sports & esports,2478068,2409641,0.10350528620897932,75,0.10899654
+reversals,"Herfindahl, trades",all,Sports & esports,2478068,2409641,0.10350528620897932,90,0.2244898
+reversals,"Herfindahl, trades",only 0.02,5/15-min crypto,1148898,1017894,0.3009057096913613,10,0.050478514
+reversals,"Herfindahl, trades",only 0.02,5/15-min crypto,1148898,1017894,0.3009057096913613,25,0.09104938
+reversals,"Herfindahl, trades",only 0.02,5/15-min crypto,1148898,1017894,0.3009057096913613,50,0.18367347
+reversals,"Herfindahl, trades",only 0.02,5/15-min crypto,1148898,1017894,0.3009057096913613,75,0.375
+reversals,"Herfindahl, trades",only 0.02,5/15-min crypto,1148898,1017894,0.3009057096913613,90,1.0
+reversals,"Herfindahl, trades",only 0.02,All,1149384,1018319,0.3008877645889123,10,0.050401755
+reversals,"Herfindahl, trades",only 0.02,All,1149384,1018319,0.3008877645889123,25,0.09097633
+reversals,"Herfindahl, trades",only 0.02,All,1149384,1018319,0.3008877645889123,50,0.18367347
+reversals,"Herfindahl, trades",only 0.02,All,1149384,1018319,0.3008877645889123,75,0.375
+reversals,"Herfindahl, trades",only 0.02,All,1149384,1018319,0.3008877645889123,90,1.0
+reversals,"Herfindahl, trades",only 0.02,Crypto (excl. 5/15 min),35,35,0.052579032815992834,10,0.029257251
+reversals,"Herfindahl, trades",only 0.02,Crypto (excl. 5/15 min),35,35,0.052579032815992834,25,0.03230072
+reversals,"Herfindahl, trades",only 0.02,Crypto (excl. 5/15 min),35,35,0.052579032815992834,50,0.038399134
+reversals,"Herfindahl, trades",only 0.02,Crypto (excl. 5/15 min),35,35,0.052579032815992834,75,0.052899018
+reversals,"Herfindahl, trades",only 0.02,Crypto (excl. 5/15 min),35,35,0.052579032815992834,90,0.0961387
+reversals,"Herfindahl, trades",only 0.02,"Non-sports, non-crypto",309,248,0.34328640709141073,10,0.009716486
+reversals,"Herfindahl, trades",only 0.02,"Non-sports, non-crypto",309,248,0.34328640709141073,25,0.026248205
+reversals,"Herfindahl, trades",only 0.02,"Non-sports, non-crypto",309,248,0.34328640709141073,50,0.17935385
+reversals,"Herfindahl, trades",only 0.02,"Non-sports, non-crypto",309,248,0.34328640709141073,75,0.5002123
+reversals,"Herfindahl, trades",only 0.02,"Non-sports, non-crypto",309,248,0.34328640709141073,90,1.0
+reversals,"Herfindahl, trades",only 0.02,Sports & esports,142,142,0.1594069910622661,10,0.012800778
+reversals,"Herfindahl, trades",only 0.02,Sports & esports,142,142,0.1594069910622661,25,0.021126516
+reversals,"Herfindahl, trades",only 0.02,Sports & esports,142,142,0.1594069910622661,50,0.05031351
+reversals,"Herfindahl, trades",only 0.02,Sports & esports,142,142,0.1594069910622661,75,0.16972667
+reversals,"Herfindahl, trades",only 0.02,Sports & esports,142,142,0.1594069910622661,90,0.496875
+reversals,"Herfindahl, trades",without 0.02,5/15-min crypto,6575443,6493069,0.08215674782695116,10,0.015857339
+reversals,"Herfindahl, trades",without 0.02,5/15-min crypto,6575443,6493069,0.08215674782695116,25,0.023889873
+reversals,"Herfindahl, trades",without 0.02,5/15-min crypto,6575443,6493069,0.08215674782695116,50,0.042355374
+reversals,"Herfindahl, trades",without 0.02,5/15-min crypto,6575443,6493069,0.08215674782695116,75,0.08390023
+reversals,"Herfindahl, trades",without 0.02,5/15-min crypto,6575443,6493069,0.08215674782695116,90,0.16666667
+reversals,"Herfindahl, trades",without 0.02,All,10638907,10402600,0.09478405282924443,10,0.01560718
+reversals,"Herfindahl, trades",without 0.02,All,10638907,10402600,0.09478405282924443,25,0.02518648
+reversals,"Herfindahl, trades",without 0.02,All,10638907,10402600,0.09478405282924443,50,0.046760123
+reversals,"Herfindahl, trades",without 0.02,All,10638907,10402600,0.09478405282924443,75,0.095820084
+reversals,"Herfindahl, trades",without 0.02,All,10638907,10402600,0.09478405282924443,90,0.2
+reversals,"Herfindahl, trades",without 0.02,Crypto (excl. 5/15 min),838906,817662,0.13585213731673287,10,0.02842125
+reversals,"Herfindahl, trades",without 0.02,Crypto (excl. 5/15 min),838906,817662,0.13585213731673287,25,0.0446163
+reversals,"Herfindahl, trades",without 0.02,Crypto (excl. 5/15 min),838906,817662,0.13585213731673287,50,0.077639274
+reversals,"Herfindahl, trades",without 0.02,Crypto (excl. 5/15 min),838906,817662,0.13585213731673287,75,0.14787737
+reversals,"Herfindahl, trades",without 0.02,Crypto (excl. 5/15 min),838906,817662,0.13585213731673287,90,0.28892735
+reversals,"Herfindahl, trades",without 0.02,"Non-sports, non-crypto",746632,682370,0.1349445017068005,10,0.008586629
+reversals,"Herfindahl, trades",without 0.02,"Non-sports, non-crypto",746632,682370,0.1349445017068005,25,0.019314237
+reversals,"Herfindahl, trades",without 0.02,"Non-sports, non-crypto",746632,682370,0.1349445017068005,50,0.043995243
+reversals,"Herfindahl, trades",without 0.02,"Non-sports, non-crypto",746632,682370,0.1349445017068005,75,0.11432507
+reversals,"Herfindahl, trades",without 0.02,"Non-sports, non-crypto",746632,682370,0.1349445017068005,90,0.35714287
+reversals,"Herfindahl, trades",without 0.02,Sports & esports,2477926,2409499,0.10350199173071262,10,0.014684316
+reversals,"Herfindahl, trades",without 0.02,Sports & esports,2477926,2409499,0.10350199173071262,25,0.026958141
+reversals,"Herfindahl, trades",without 0.02,Sports & esports,2477926,2409499,0.10350199173071262,50,0.051285863
+reversals,"Herfindahl, trades",without 0.02,Sports & esports,2477926,2409499,0.10350199173071262,75,0.10899654
+reversals,"Herfindahl, trades",without 0.02,Sports & esports,2477926,2409499,0.10350199173071262,90,0.2244898
+reversals,inventory imbalance,all,5/15-min crypto,7724341,7532726,0.17798976968929486,10,0.0065154945
+reversals,inventory imbalance,all,5/15-min crypto,7724341,7532726,0.17798976968929486,25,0.024670575
+reversals,inventory imbalance,all,5/15-min crypto,7724341,7532726,0.17798976968929486,50,0.07883893
+reversals,inventory imbalance,all,5/15-min crypto,7724341,7532726,0.17798976968929486,75,0.21204394
+reversals,inventory imbalance,all,5/15-min crypto,7724341,7532726,0.17798976968929486,90,0.49987498
+reversals,inventory imbalance,all,All,11788291,11454768,0.1675128506037008,10,0.004479858
+reversals,inventory imbalance,all,All,11788291,11454768,0.1675128506037008,25,0.01979657
+reversals,inventory imbalance,all,All,11788291,11454768,0.1675128506037008,50,0.06861682
+reversals,inventory imbalance,all,All,11788291,11454768,0.1675128506037008,75,0.2
+reversals,inventory imbalance,all,All,11788291,11454768,0.1675128506037008,90,0.47628167
+reversals,inventory imbalance,all,Crypto (excl. 5/15 min),838941,819885,0.13894215502996565,10,0.004269188
+reversals,inventory imbalance,all,Crypto (excl. 5/15 min),838941,819885,0.13894215502996565,25,0.01607028
+reversals,inventory imbalance,all,Crypto (excl. 5/15 min),838941,819885,0.13894215502996565,50,0.052739736
+reversals,inventory imbalance,all,Crypto (excl. 5/15 min),838941,819885,0.13894215502996565,75,0.15252265
+reversals,inventory imbalance,all,Crypto (excl. 5/15 min),838941,819885,0.13894215502996565,90,0.36981466
+reversals,inventory imbalance,all,"Non-sports, non-crypto",746941,688370,0.13631330286385593,10,2.716011e-05
+reversals,inventory imbalance,all,"Non-sports, non-crypto",746941,688370,0.13631330286385593,25,0.0047582644
+reversals,inventory imbalance,all,"Non-sports, non-crypto",746941,688370,0.13631330286385593,50,0.035638988
+reversals,inventory imbalance,all,"Non-sports, non-crypto",746941,688370,0.13631330286385593,75,0.1436924
+reversals,inventory imbalance,all,"Non-sports, non-crypto",746941,688370,0.13631330286385593,90,0.42223036
+reversals,inventory imbalance,all,Sports & esports,2478068,2413787,0.15341954271137462,10,0.0028490028
+reversals,inventory imbalance,all,Sports & esports,2478068,2413787,0.15341954271137462,25,0.014508928
+reversals,inventory imbalance,all,Sports & esports,2478068,2413787,0.15341954271137462,50,0.05263158
+reversals,inventory imbalance,all,Sports & esports,2478068,2413787,0.15341954271137462,75,0.18598348
+reversals,inventory imbalance,all,Sports & esports,2478068,2413787,0.15341954271137462,90,0.45150778
+reversals,inventory imbalance,only 0.02,5/15-min crypto,1148898,1032485,0.38971750338985134,10,0.020370983
+reversals,inventory imbalance,only 0.02,5/15-min crypto,1148898,1032485,0.38971750338985134,25,0.07544226
+reversals,inventory imbalance,only 0.02,5/15-min crypto,1148898,1032485,0.38971750338985134,50,0.24155474
+reversals,inventory imbalance,only 0.02,5/15-min crypto,1148898,1032485,0.38971750338985134,75,0.69753087
+reversals,inventory imbalance,only 0.02,5/15-min crypto,1148898,1032485,0.38971750338985134,90,1.0
+reversals,inventory imbalance,only 0.02,All,1149384,1032912,0.3896701231471607,10,0.02033674
+reversals,inventory imbalance,only 0.02,All,1149384,1032912,0.3896701231471607,25,0.07540173
+reversals,inventory imbalance,only 0.02,All,1149384,1032912,0.3896701231471607,50,0.24143335
+reversals,inventory imbalance,only 0.02,All,1149384,1032912,0.3896701231471607,75,0.69753087
+reversals,inventory imbalance,only 0.02,All,1149384,1032912,0.3896701231471607,90,1.0
+reversals,inventory imbalance,only 0.02,Crypto (excl. 5/15 min),35,35,0.048076306945378226,10,0.0035246047
+reversals,inventory imbalance,only 0.02,Crypto (excl. 5/15 min),35,35,0.048076306945378226,25,0.008561191
+reversals,inventory imbalance,only 0.02,Crypto (excl. 5/15 min),35,35,0.048076306945378226,50,0.03318795
+reversals,inventory imbalance,only 0.02,Crypto (excl. 5/15 min),35,35,0.048076306945378226,75,0.091005884
+reversals,inventory imbalance,only 0.02,Crypto (excl. 5/15 min),35,35,0.048076306945378226,90,0.091005884
+reversals,inventory imbalance,only 0.02,"Non-sports, non-crypto",309,250,0.3812544173381716,10,0.00045254448
+reversals,inventory imbalance,only 0.02,"Non-sports, non-crypto",309,250,0.3812544173381716,25,0.014285283
+reversals,inventory imbalance,only 0.02,"Non-sports, non-crypto",309,250,0.3812544173381716,50,0.13626365
+reversals,inventory imbalance,only 0.02,"Non-sports, non-crypto",309,250,0.3812544173381716,75,1.0
+reversals,inventory imbalance,only 0.02,"Non-sports, non-crypto",309,250,0.3812544173381716,90,1.0
+reversals,inventory imbalance,only 0.02,Sports & esports,142,142,0.14417941994158778,10,0.0020811744
+reversals,inventory imbalance,only 0.02,Sports & esports,142,142,0.14417941994158778,25,0.0073659997
+reversals,inventory imbalance,only 0.02,Sports & esports,142,142,0.14417941994158778,50,0.034519337
+reversals,inventory imbalance,only 0.02,Sports & esports,142,142,0.14417941994158778,75,0.19350183
+reversals,inventory imbalance,only 0.02,Sports & esports,142,142,0.14417941994158778,90,0.43994695
+reversals,inventory imbalance,without 0.02,5/15-min crypto,6575443,6500241,0.14435936904263946,10,0.005759547
+reversals,inventory imbalance,without 0.02,5/15-min crypto,6575443,6500241,0.14435936904263946,25,0.02181388
+reversals,inventory imbalance,without 0.02,5/15-min crypto,6575443,6500241,0.14435936904263946,50,0.06818081
+reversals,inventory imbalance,without 0.02,5/15-min crypto,6575443,6500241,0.14435936904263946,75,0.176403
+reversals,inventory imbalance,without 0.02,5/15-min crypto,6575443,6500241,0.14435936904263946,90,0.37339208
+reversals,inventory imbalance,without 0.02,All,10638907,10421856,0.14549480384721178,10,0.0040108366
+reversals,inventory imbalance,without 0.02,All,10638907,10421856,0.14549480384721178,25,0.018003274
+reversals,inventory imbalance,without 0.02,All,10638907,10421856,0.14549480384721178,50,0.06158577
+reversals,inventory imbalance,without 0.02,All,10638907,10421856,0.14549480384721178,75,0.17439812
+reversals,inventory imbalance,without 0.02,All,10638907,10421856,0.14549480384721178,90,0.39246657
+reversals,inventory imbalance,without 0.02,Crypto (excl. 5/15 min),838906,819850,0.13894603415990772,10,0.004269188
+reversals,inventory imbalance,without 0.02,Crypto (excl. 5/15 min),838906,819850,0.13894603415990772,25,0.016070498
+reversals,inventory imbalance,without 0.02,Crypto (excl. 5/15 min),838906,819850,0.13894603415990772,50,0.052739736
+reversals,inventory imbalance,without 0.02,Crypto (excl. 5/15 min),838906,819850,0.13894603415990772,75,0.15253249
+reversals,inventory imbalance,without 0.02,Crypto (excl. 5/15 min),838906,819850,0.13894603415990772,90,0.36983874
+reversals,inventory imbalance,without 0.02,"Non-sports, non-crypto",746632,688120,0.1362243136198016,10,2.716011e-05
+reversals,inventory imbalance,without 0.02,"Non-sports, non-crypto",746632,688120,0.1362243136198016,25,0.0047564786
+reversals,inventory imbalance,without 0.02,"Non-sports, non-crypto",746632,688120,0.1362243136198016,50,0.035632454
+reversals,inventory imbalance,without 0.02,"Non-sports, non-crypto",746632,688120,0.1362243136198016,75,0.14361964
+reversals,inventory imbalance,without 0.02,"Non-sports, non-crypto",746632,688120,0.1362243136198016,90,0.4222223
+reversals,inventory imbalance,without 0.02,Sports & esports,2477926,2413645,0.15342008632795193,10,0.0028490028
+reversals,inventory imbalance,without 0.02,Sports & esports,2477926,2413645,0.15342008632795193,25,0.014509455
+reversals,inventory imbalance,without 0.02,Sports & esports,2477926,2413645,0.15342008632795193,50,0.05263158
+reversals,inventory imbalance,without 0.02,Sports & esports,2477926,2413645,0.15342008632795193,75,0.18598339
+reversals,inventory imbalance,without 0.02,Sports & esports,2477926,2413645,0.15342008632795193,90,0.45150805
+reversals,"largest counterparty, shares",all,5/15-min crypto,7724341,7510963,0.2204949656974376,10,0.06981047
+reversals,"largest counterparty, shares",all,5/15-min crypto,7724341,7510963,0.2204949656974376,25,0.097923666
+reversals,"largest counterparty, shares",all,5/15-min crypto,7724341,7510963,0.2204949656974376,50,0.15162066
+reversals,"largest counterparty, shares",all,5/15-min crypto,7724341,7510963,0.2204949656974376,75,0.2564406
+reversals,"largest counterparty, shares",all,5/15-min crypto,7724341,7510963,0.2204949656974376,90,0.46539783
+reversals,"largest counterparty, shares",all,All,11788291,11420919,0.22485780208321704,10,0.06862995
+reversals,"largest counterparty, shares",all,All,11788291,11420919,0.22485780208321704,25,0.099109665
+reversals,"largest counterparty, shares",all,All,11788291,11420919,0.22485780208321704,50,0.15661304
+reversals,"largest counterparty, shares",all,All,11788291,11420919,0.22485780208321704,75,0.2675824
+reversals,"largest counterparty, shares",all,All,11788291,11420919,0.22485780208321704,90,0.47663552
+reversals,"largest counterparty, shares",all,Crypto (excl. 5/15 min),838941,817697,0.269751805189648,10,0.096975334
+reversals,"largest counterparty, shares",all,Crypto (excl. 5/15 min),838941,817697,0.269751805189648,25,0.13743843
+reversals,"largest counterparty, shares",all,Crypto (excl. 5/15 min),838941,817697,0.269751805189648,50,0.21016556
+reversals,"largest counterparty, shares",all,Crypto (excl. 5/15 min),838941,817697,0.269751805189648,75,0.33333334
+reversals,"largest counterparty, shares",all,Crypto (excl. 5/15 min),838941,817697,0.269751805189648,90,0.5104656
+reversals,"largest counterparty, shares",all,"Non-sports, non-crypto",746941,682618,0.232116742473794,10,0.04975765
+reversals,"largest counterparty, shares",all,"Non-sports, non-crypto",746941,682618,0.232116742473794,25,0.07977293
+reversals,"largest counterparty, shares",all,"Non-sports, non-crypto",746941,682618,0.232116742473794,50,0.13782401
+reversals,"largest counterparty, shares",all,"Non-sports, non-crypto",746941,682618,0.232116742473794,75,0.27372622
+reversals,"largest counterparty, shares",all,"Non-sports, non-crypto",746941,682618,0.232116742473794,90,0.5448682
+reversals,"largest counterparty, shares",all,Sports & esports,2478068,2409641,0.22116610180047336,10,0.06499659
+reversals,"largest counterparty, shares",all,Sports & esports,2478068,2409641,0.22116610180047336,25,0.0985921
+reversals,"largest counterparty, shares",all,Sports & esports,2478068,2409641,0.22116610180047336,50,0.1600128
+reversals,"largest counterparty, shares",all,Sports & esports,2478068,2409641,0.22116610180047336,75,0.27183762
+reversals,"largest counterparty, shares",all,Sports & esports,2478068,2409641,0.22116610180047336,90,0.45914677
+reversals,"largest counterparty, shares",only 0.02,5/15-min crypto,1148898,1017894,0.4619703319051245,10,0.15351932
+reversals,"largest counterparty, shares",only 0.02,5/15-min crypto,1148898,1017894,0.4619703319051245,25,0.23427618
+reversals,"largest counterparty, shares",only 0.02,5/15-min crypto,1148898,1017894,0.4619703319051245,50,0.38637915
+reversals,"largest counterparty, shares",only 0.02,5/15-min crypto,1148898,1017894,0.4619703319051245,75,0.6322619
+reversals,"largest counterparty, shares",only 0.02,5/15-min crypto,1148898,1017894,0.4619703319051245,90,1.0
+reversals,"largest counterparty, shares",only 0.02,All,1149384,1018319,0.4619356337198688,10,0.15345083
+reversals,"largest counterparty, shares",only 0.02,All,1149384,1018319,0.4619356337198688,25,0.23421672
+reversals,"largest counterparty, shares",only 0.02,All,1149384,1018319,0.4619356337198688,50,0.38636804
+reversals,"largest counterparty, shares",only 0.02,All,1149384,1018319,0.4619356337198688,75,0.6322354
+reversals,"largest counterparty, shares",only 0.02,All,1149384,1018319,0.4619356337198688,90,1.0
+reversals,"largest counterparty, shares",only 0.02,Crypto (excl. 5/15 min),35,35,0.14600104764103888,10,0.07798549
+reversals,"largest counterparty, shares",only 0.02,Crypto (excl. 5/15 min),35,35,0.14600104764103888,25,0.07798549
+reversals,"largest counterparty, shares",only 0.02,Crypto (excl. 5/15 min),35,35,0.14600104764103888,50,0.108689815
+reversals,"largest counterparty, shares",only 0.02,Crypto (excl. 5/15 min),35,35,0.14600104764103888,75,0.16980174
+reversals,"largest counterparty, shares",only 0.02,Crypto (excl. 5/15 min),35,35,0.14600104764103888,90,0.29547197
+reversals,"largest counterparty, shares",only 0.02,"Non-sports, non-crypto",309,248,0.46540775050919864,10,0.06111669
+reversals,"largest counterparty, shares",only 0.02,"Non-sports, non-crypto",309,248,0.46540775050919864,25,0.1094363
+reversals,"largest counterparty, shares",only 0.02,"Non-sports, non-crypto",309,248,0.46540775050919864,50,0.4265214
+reversals,"largest counterparty, shares",only 0.02,"Non-sports, non-crypto",309,248,0.46540775050919864,75,0.75276166
+reversals,"largest counterparty, shares",only 0.02,"Non-sports, non-crypto",309,248,0.46540775050919864,90,1.0
+reversals,"largest counterparty, shares",only 0.02,Sports & esports,142,142,0.28501697855306346,10,0.07716213
+reversals,"largest counterparty, shares",only 0.02,Sports & esports,142,142,0.28501697855306346,25,0.11018413
+reversals,"largest counterparty, shares",only 0.02,Sports & esports,142,142,0.28501697855306346,50,0.2005834
+reversals,"largest counterparty, shares",only 0.02,Sports & esports,142,142,0.28501697855306346,75,0.41856155
+reversals,"largest counterparty, shares",only 0.02,Sports & esports,142,142,0.28501697855306346,90,0.5833701
+reversals,"largest counterparty, shares",without 0.02,5/15-min crypto,6575443,6493069,0.18263978097498856,10,0.06705183
+reversals,"largest counterparty, shares",without 0.02,5/15-min crypto,6575443,6493069,0.18263978097498856,25,0.09216535
+reversals,"largest counterparty, shares",without 0.02,5/15-min crypto,6575443,6493069,0.18263978097498856,50,0.13702917
+reversals,"largest counterparty, shares",without 0.02,5/15-min crypto,6575443,6493069,0.18263978097498856,75,0.21511823
+reversals,"largest counterparty, shares",without 0.02,5/15-min crypto,6575443,6493069,0.18263978097498856,90,0.33753607
+reversals,"largest counterparty, shares",without 0.02,All,10638907,10402600,0.20165005974626246,10,0.066739336
+reversals,"largest counterparty, shares",without 0.02,All,10638907,10402600,0.20165005974626246,25,0.09506248
+reversals,"largest counterparty, shares",without 0.02,All,10638907,10402600,0.20165005974626246,50,0.14626192
+reversals,"largest counterparty, shares",without 0.02,All,10638907,10402600,0.20165005974626246,75,0.24041672
+reversals,"largest counterparty, shares",without 0.02,All,10638907,10402600,0.20165005974626246,90,0.39844
+reversals,"largest counterparty, shares",without 0.02,Crypto (excl. 5/15 min),838906,817662,0.2697571023375088,10,0.09698029
+reversals,"largest counterparty, shares",without 0.02,Crypto (excl. 5/15 min),838906,817662,0.2697571023375088,25,0.13744038
+reversals,"largest counterparty, shares",without 0.02,Crypto (excl. 5/15 min),838906,817662,0.2697571023375088,50,0.21017328
+reversals,"largest counterparty, shares",without 0.02,Crypto (excl. 5/15 min),838906,817662,0.2697571023375088,75,0.33333334
+reversals,"largest counterparty, shares",without 0.02,Crypto (excl. 5/15 min),838906,817662,0.2697571023375088,90,0.5104863
+reversals,"largest counterparty, shares",without 0.02,"Non-sports, non-crypto",746632,682370,0.2320319553788268,10,0.049756676
+reversals,"largest counterparty, shares",without 0.02,"Non-sports, non-crypto",746632,682370,0.2320319553788268,25,0.07976695
+reversals,"largest counterparty, shares",without 0.02,"Non-sports, non-crypto",746632,682370,0.2320319553788268,50,0.13780053
+reversals,"largest counterparty, shares",without 0.02,"Non-sports, non-crypto",746632,682370,0.2320319553788268,75,0.2736246
+reversals,"largest counterparty, shares",without 0.02,"Non-sports, non-crypto",746632,682370,0.2320319553788268,90,0.5439192
+reversals,"largest counterparty, shares",without 0.02,Sports & esports,2477926,2409499,0.22116233885037506,10,0.064996466
+reversals,"largest counterparty, shares",without 0.02,Sports & esports,2477926,2409499,0.22116233885037506,25,0.09859158
+reversals,"largest counterparty, shares",without 0.02,Sports & esports,2477926,2409499,0.22116233885037506,50,0.1600128
+reversals,"largest counterparty, shares",without 0.02,Sports & esports,2477926,2409499,0.22116233885037506,75,0.2718285
+reversals,"largest counterparty, shares",without 0.02,Sports & esports,2477926,2409499,0.22116233885037506,90,0.45914677
+reversals,"largest counterparty, trades",all,5/15-min crypto,7724341,7510963,0.17860104483181657,10,0.050632913
+reversals,"largest counterparty, trades",all,5/15-min crypto,7724341,7510963,0.17860104483181657,25,0.072916664
+reversals,"largest counterparty, trades",all,5/15-min crypto,7724341,7510963,0.17860104483181657,50,0.11764706
+reversals,"largest counterparty, trades",all,5/15-min crypto,7724341,7510963,0.17860104483181657,75,0.2
+reversals,"largest counterparty, trades",all,5/15-min crypto,7724341,7510963,0.17860104483181657,90,0.35714287
+reversals,"largest counterparty, trades",all,All,11788291,11420919,0.18457327200262075,10,0.051627386
+reversals,"largest counterparty, trades",all,All,11788291,11420919,0.18457327200262075,25,0.07692308
+reversals,"largest counterparty, trades",all,All,11788291,11420919,0.18457327200262075,50,0.125
+reversals,"largest counterparty, trades",all,All,11788291,11420919,0.18457327200262075,75,0.2160804
+reversals,"largest counterparty, trades",all,All,11788291,11420919,0.18457327200262075,90,0.375
+reversals,"largest counterparty, trades",all,Crypto (excl. 5/15 min),838941,817697,0.23356647794427218,10,0.08130081
+reversals,"largest counterparty, trades",all,Crypto (excl. 5/15 min),838941,817697,0.23356647794427218,25,0.11666667
+reversals,"largest counterparty, trades",all,Crypto (excl. 5/15 min),838941,817697,0.23356647794427218,50,0.17857143
+reversals,"largest counterparty, trades",all,Crypto (excl. 5/15 min),838941,817697,0.23356647794427218,75,0.2857143
+reversals,"largest counterparty, trades",all,Crypto (excl. 5/15 min),838941,817697,0.23356647794427218,90,0.453125
+reversals,"largest counterparty, trades",all,"Non-sports, non-crypto",746941,682618,0.1998241171341529,10,0.038772214
+reversals,"largest counterparty, trades",all,"Non-sports, non-crypto",746941,682618,0.1998241171341529,25,0.0659176
+reversals,"largest counterparty, trades",all,"Non-sports, non-crypto",746941,682618,0.1998241171341529,50,0.11666667
+reversals,"largest counterparty, trades",all,"Non-sports, non-crypto",746941,682618,0.1998241171341529,75,0.22222222
+reversals,"largest counterparty, trades",all,"Non-sports, non-crypto",746941,682618,0.1998241171341529,90,0.5
+reversals,"largest counterparty, trades",all,Sports & esports,2478068,2409641,0.1822430818982187,10,0.05409836
+reversals,"largest counterparty, trades",all,Sports & esports,2478068,2409641,0.1822430818982187,25,0.083333336
+reversals,"largest counterparty, trades",all,Sports & esports,2478068,2409641,0.1822430818982187,50,0.13333334
+reversals,"largest counterparty, trades",all,Sports & esports,2478068,2409641,0.1822430818982187,75,0.22222222
+reversals,"largest counterparty, trades",all,Sports & esports,2478068,2409641,0.1822430818982187,90,0.3469388
+reversals,"largest counterparty, trades",only 0.02,5/15-min crypto,1148898,1017894,0.37010910535163083,10,0.10714286
+reversals,"largest counterparty, trades",only 0.02,5/15-min crypto,1148898,1017894,0.37010910535163083,25,0.16666667
+reversals,"largest counterparty, trades",only 0.02,5/15-min crypto,1148898,1017894,0.37010910535163083,50,0.27272728
+reversals,"largest counterparty, trades",only 0.02,5/15-min crypto,1148898,1017894,0.37010910535163083,75,0.5
+reversals,"largest counterparty, trades",only 0.02,5/15-min crypto,1148898,1017894,0.37010910535163083,90,1.0
+reversals,"largest counterparty, trades",only 0.02,All,1149384,1018319,0.370093367794913,10,0.10714286
+reversals,"largest counterparty, trades",only 0.02,All,1149384,1018319,0.370093367794913,25,0.16666667
+reversals,"largest counterparty, trades",only 0.02,All,1149384,1018319,0.370093367794913,50,0.27272728
+reversals,"largest counterparty, trades",only 0.02,All,1149384,1018319,0.370093367794913,75,0.5
+reversals,"largest counterparty, trades",only 0.02,All,1149384,1018319,0.370093367794913,90,1.0
+reversals,"largest counterparty, trades",only 0.02,Crypto (excl. 5/15 min),35,35,0.12487599988068854,10,0.069767445
+reversals,"largest counterparty, trades",only 0.02,Crypto (excl. 5/15 min),35,35,0.12487599988068854,25,0.069767445
+reversals,"largest counterparty, trades",only 0.02,Crypto (excl. 5/15 min),35,35,0.12487599988068854,50,0.09670782
+reversals,"largest counterparty, trades",only 0.02,Crypto (excl. 5/15 min),35,35,0.12487599988068854,75,0.15833333
+reversals,"largest counterparty, trades",only 0.02,Crypto (excl. 5/15 min),35,35,0.12487599988068854,90,0.23693267
+reversals,"largest counterparty, trades",only 0.02,"Non-sports, non-crypto",309,248,0.40456529684935605,10,0.055447333
+reversals,"largest counterparty, trades",only 0.02,"Non-sports, non-crypto",309,248,0.40456529684935605,25,0.093494065
+reversals,"largest counterparty, trades",only 0.02,"Non-sports, non-crypto",309,248,0.40456529684935605,50,0.29285717
+reversals,"largest counterparty, trades",only 0.02,"Non-sports, non-crypto",309,248,0.40456529684935605,75,0.6666667
+reversals,"largest counterparty, trades",only 0.02,"Non-sports, non-crypto",309,248,0.40456529684935605,90,1.0
+reversals,"largest counterparty, trades",only 0.02,Sports & esports,142,142,0.25751875451123213,10,0.05287004
+reversals,"largest counterparty, trades",only 0.02,Sports & esports,142,142,0.25751875451123213,25,0.08192679
+reversals,"largest counterparty, trades",only 0.02,Sports & esports,142,142,0.25751875451123213,50,0.15442379
+reversals,"largest counterparty, trades",only 0.02,Sports & esports,142,142,0.25751875451123213,75,0.3419448
+reversals,"largest counterparty, trades",only 0.02,Sports & esports,142,142,0.25751875451123213,90,0.64267397
+reversals,"largest counterparty, trades",without 0.02,5/15-min crypto,6575443,6493069,0.14857904664347824,10,0.048543688
+reversals,"largest counterparty, trades",without 0.02,5/15-min crypto,6575443,6493069,0.14857904664347824,25,0.06849315
+reversals,"largest counterparty, trades",without 0.02,5/15-min crypto,6575443,6493069,0.14857904664347824,50,0.10576923
+reversals,"largest counterparty, trades",without 0.02,5/15-min crypto,6575443,6493069,0.14857904664347824,75,0.17391305
+reversals,"largest counterparty, trades",without 0.02,5/15-min crypto,6575443,6493069,0.14857904664347824,90,0.2857143
+reversals,"largest counterparty, trades",without 0.02,All,10638907,10402600,0.16641255848608538,10,0.05
+reversals,"largest counterparty, trades",without 0.02,All,10638907,10402600,0.16641255848608538,25,0.07339449
+reversals,"largest counterparty, trades",without 0.02,All,10638907,10402600,0.16641255848608538,50,0.11764706
+reversals,"largest counterparty, trades",without 0.02,All,10638907,10402600,0.16641255848608538,75,0.2
+reversals,"largest counterparty, trades",without 0.02,All,10638907,10402600,0.16641255848608538,90,0.33333334
+reversals,"largest counterparty, trades",without 0.02,Crypto (excl. 5/15 min),838906,817662,0.23357113043727323,10,0.08130081
+reversals,"largest counterparty, trades",without 0.02,Crypto (excl. 5/15 min),838906,817662,0.23357113043727323,25,0.11666667
+reversals,"largest counterparty, trades",without 0.02,Crypto (excl. 5/15 min),838906,817662,0.23357113043727323,50,0.17857143
+reversals,"largest counterparty, trades",without 0.02,Crypto (excl. 5/15 min),838906,817662,0.23357113043727323,75,0.2857143
+reversals,"largest counterparty, trades",without 0.02,Crypto (excl. 5/15 min),838906,817662,0.23357113043727323,90,0.453125
+reversals,"largest counterparty, trades",without 0.02,"Non-sports, non-crypto",746632,682370,0.19974970616566165,10,0.038772214
+reversals,"largest counterparty, trades",without 0.02,"Non-sports, non-crypto",746632,682370,0.19974970616566165,25,0.065912634
+reversals,"largest counterparty, trades",without 0.02,"Non-sports, non-crypto",746632,682370,0.19974970616566165,50,0.11659808
+reversals,"largest counterparty, trades",without 0.02,"Non-sports, non-crypto",746632,682370,0.19974970616566165,75,0.22200392
+reversals,"largest counterparty, trades",without 0.02,"Non-sports, non-crypto",746632,682370,0.19974970616566165,90,0.5
+reversals,"largest counterparty, trades",without 0.02,Sports & esports,2477926,2409499,0.18223864564590606,10,0.05409836
+reversals,"largest counterparty, trades",without 0.02,Sports & esports,2477926,2409499,0.18223864564590606,25,0.083333336
+reversals,"largest counterparty, trades",without 0.02,Sports & esports,2477926,2409499,0.18223864564590606,50,0.13333334
+reversals,"largest counterparty, trades",without 0.02,Sports & esports,2477926,2409499,0.18223864564590606,75,0.22222222
+reversals,"largest counterparty, trades",without 0.02,Sports & esports,2477926,2409499,0.18223864564590606,90,0.3469388
+reversals,"maker fraction, shares",all,5/15-min crypto,7724341,7532726,0.9253053044652175,10,0.7043079
+reversals,"maker fraction, shares",all,5/15-min crypto,7724341,7532726,0.9253053044652175,25,0.9630223
+reversals,"maker fraction, shares",all,5/15-min crypto,7724341,7532726,0.9253053044652175,50,1.0
+reversals,"maker fraction, shares",all,5/15-min crypto,7724341,7532726,0.9253053044652175,75,1.0
+reversals,"maker fraction, shares",all,5/15-min crypto,7724341,7532726,0.9253053044652175,90,1.0
+reversals,"maker fraction, shares",all,All,11788291,11454768,0.9215504412124877,10,0.6988572
+reversals,"maker fraction, shares",all,All,11788291,11454768,0.9215504412124877,25,0.9435382
+reversals,"maker fraction, shares",all,All,11788291,11454768,0.9215504412124877,50,1.0
+reversals,"maker fraction, shares",all,All,11788291,11454768,0.9215504412124877,75,1.0
+reversals,"maker fraction, shares",all,All,11788291,11454768,0.9215504412124877,90,1.0
+reversals,"maker fraction, shares",all,Crypto (excl. 5/15 min),838941,819885,0.9054934339395265,10,0.60966706
+reversals,"maker fraction, shares",all,Crypto (excl. 5/15 min),838941,819885,0.9054934339395265,25,0.92742246
+reversals,"maker fraction, shares",all,Crypto (excl. 5/15 min),838941,819885,0.9054934339395265,50,1.0
+reversals,"maker fraction, shares",all,Crypto (excl. 5/15 min),838941,819885,0.9054934339395265,75,1.0
+reversals,"maker fraction, shares",all,Crypto (excl. 5/15 min),838941,819885,0.9054934339395265,90,1.0
+reversals,"maker fraction, shares",all,"Non-sports, non-crypto",746941,688370,0.9115041652348272,10,0.66000664
+reversals,"maker fraction, shares",all,"Non-sports, non-crypto",746941,688370,0.9115041652348272,25,0.92554474
+reversals,"maker fraction, shares",all,"Non-sports, non-crypto",746941,688370,0.9115041652348272,50,1.0
+reversals,"maker fraction, shares",all,"Non-sports, non-crypto",746941,688370,0.9115041652348272,75,1.0
+reversals,"maker fraction, shares",all,"Non-sports, non-crypto",746941,688370,0.9115041652348272,90,1.0
+reversals,"maker fraction, shares",all,Sports & esports,2478068,2413787,0.9181516733644773,10,0.7207552
+reversals,"maker fraction, shares",all,Sports & esports,2478068,2413787,0.9181516733644773,25,0.91004443
+reversals,"maker fraction, shares",all,Sports & esports,2478068,2413787,0.9181516733644773,50,1.0
+reversals,"maker fraction, shares",all,Sports & esports,2478068,2413787,0.9181516733644773,75,1.0
+reversals,"maker fraction, shares",all,Sports & esports,2478068,2413787,0.9181516733644773,90,1.0
+reversals,"maker fraction, shares",only 0.02,5/15-min crypto,1148898,1032485,0.8902839645273611,10,0.5437471
+reversals,"maker fraction, shares",only 0.02,5/15-min crypto,1148898,1032485,0.8902839645273611,25,0.9159168
+reversals,"maker fraction, shares",only 0.02,5/15-min crypto,1148898,1032485,0.8902839645273611,50,1.0
+reversals,"maker fraction, shares",only 0.02,5/15-min crypto,1148898,1032485,0.8902839645273611,75,1.0
+reversals,"maker fraction, shares",only 0.02,5/15-min crypto,1148898,1032485,0.8902839645273611,90,1.0
+reversals,"maker fraction, shares",only 0.02,All,1149384,1032912,0.8902828800616213,10,0.54374766
+reversals,"maker fraction, shares",only 0.02,All,1149384,1032912,0.8902828800616213,25,0.9158453
+reversals,"maker fraction, shares",only 0.02,All,1149384,1032912,0.8902828800616213,50,1.0
+reversals,"maker fraction, shares",only 0.02,All,1149384,1032912,0.8902828800616213,75,1.0
+reversals,"maker fraction, shares",only 0.02,All,1149384,1032912,0.8902828800616213,90,1.0
+reversals,"maker fraction, shares",only 0.02,Crypto (excl. 5/15 min),35,35,0.9530872396060399,10,0.8302998
+reversals,"maker fraction, shares",only 0.02,Crypto (excl. 5/15 min),35,35,0.9530872396060399,25,1.0
+reversals,"maker fraction, shares",only 0.02,Crypto (excl. 5/15 min),35,35,0.9530872396060399,50,1.0
+reversals,"maker fraction, shares",only 0.02,Crypto (excl. 5/15 min),35,35,0.9530872396060399,75,1.0
+reversals,"maker fraction, shares",only 0.02,Crypto (excl. 5/15 min),35,35,0.9530872396060399,90,1.0
+reversals,"maker fraction, shares",only 0.02,"Non-sports, non-crypto",309,250,0.895241320490837,10,0.6631348
+reversals,"maker fraction, shares",only 0.02,"Non-sports, non-crypto",309,250,0.895241320490837,25,0.7863962
+reversals,"maker fraction, shares",only 0.02,"Non-sports, non-crypto",309,250,0.895241320490837,50,1.0
+reversals,"maker fraction, shares",only 0.02,"Non-sports, non-crypto",309,250,0.895241320490837,75,1.0
+reversals,"maker fraction, shares",only 0.02,"Non-sports, non-crypto",309,250,0.895241320490837,90,1.0
+reversals,"maker fraction, shares",only 0.02,Sports & esports,142,142,0.8581881103381305,10,0.44095194
+reversals,"maker fraction, shares",only 0.02,Sports & esports,142,142,0.8581881103381305,25,0.7852911
+reversals,"maker fraction, shares",only 0.02,Sports & esports,142,142,0.8581881103381305,50,1.0
+reversals,"maker fraction, shares",only 0.02,Sports & esports,142,142,0.8581881103381305,75,1.0
+reversals,"maker fraction, shares",only 0.02,Sports & esports,142,142,0.8581881103381305,90,1.0
+reversals,"maker fraction, shares",without 0.02,5/15-min crypto,6575443,6500241,0.9308680225499374,10,0.7264949
+reversals,"maker fraction, shares",without 0.02,5/15-min crypto,6575443,6500241,0.9308680225499374,25,0.9683113
+reversals,"maker fraction, shares",without 0.02,5/15-min crypto,6575443,6500241,0.9308680225499374,50,1.0
+reversals,"maker fraction, shares",without 0.02,5/15-min crypto,6575443,6500241,0.9308680225499374,75,1.0
+reversals,"maker fraction, shares",without 0.02,5/15-min crypto,6575443,6500241,0.9308680225499374,90,1.0
+reversals,"maker fraction, shares",without 0.02,All,10638907,10421856,0.9246493747540244,10,0.7130036
+reversals,"maker fraction, shares",without 0.02,All,10638907,10421856,0.9246493747540244,25,0.9452362
+reversals,"maker fraction, shares",without 0.02,All,10638907,10421856,0.9246493747540244,50,1.0
+reversals,"maker fraction, shares",without 0.02,All,10638907,10421856,0.9246493747540244,75,1.0
+reversals,"maker fraction, shares",without 0.02,All,10638907,10421856,0.9246493747540244,90,1.0
+reversals,"maker fraction, shares",without 0.02,Crypto (excl. 5/15 min),838906,819850,0.9054914021249284,10,0.6096458
+reversals,"maker fraction, shares",without 0.02,Crypto (excl. 5/15 min),838906,819850,0.9054914021249284,25,0.9274163
+reversals,"maker fraction, shares",without 0.02,Crypto (excl. 5/15 min),838906,819850,0.9054914021249284,50,1.0
+reversals,"maker fraction, shares",without 0.02,Crypto (excl. 5/15 min),838906,819850,0.9054914021249284,75,1.0
+reversals,"maker fraction, shares",without 0.02,Crypto (excl. 5/15 min),838906,819850,0.9054914021249284,90,1.0
+reversals,"maker fraction, shares",without 0.02,"Non-sports, non-crypto",746632,688120,0.9115100736682197,10,0.66000664
+reversals,"maker fraction, shares",without 0.02,"Non-sports, non-crypto",746632,688120,0.9115100736682197,25,0.92554474
+reversals,"maker fraction, shares",without 0.02,"Non-sports, non-crypto",746632,688120,0.9115100736682197,50,1.0
+reversals,"maker fraction, shares",without 0.02,"Non-sports, non-crypto",746632,688120,0.9115100736682197,75,1.0
+reversals,"maker fraction, shares",without 0.02,"Non-sports, non-crypto",746632,688120,0.9115100736682197,90,1.0
+reversals,"maker fraction, shares",without 0.02,Sports & esports,2477926,2413645,0.918155201151683,10,0.72077245
+reversals,"maker fraction, shares",without 0.02,Sports & esports,2477926,2413645,0.918155201151683,25,0.91004777
+reversals,"maker fraction, shares",without 0.02,Sports & esports,2477926,2413645,0.918155201151683,50,1.0
+reversals,"maker fraction, shares",without 0.02,Sports & esports,2477926,2413645,0.918155201151683,75,1.0
+reversals,"maker fraction, shares",without 0.02,Sports & esports,2477926,2413645,0.918155201151683,90,1.0
+reversals,"maker fraction, trades",all,5/15-min crypto,7724341,7532726,0.9297045804805198,10,0.7235023
+reversals,"maker fraction, trades",all,5/15-min crypto,7724341,7532726,0.9297045804805198,25,0.96330273
+reversals,"maker fraction, trades",all,5/15-min crypto,7724341,7532726,0.9297045804805198,50,1.0
+reversals,"maker fraction, trades",all,5/15-min crypto,7724341,7532726,0.9297045804805198,75,1.0
+reversals,"maker fraction, trades",all,5/15-min crypto,7724341,7532726,0.9297045804805198,90,1.0
+reversals,"maker fraction, trades",all,All,11788291,11454768,0.927737098905199,10,0.7257307
+reversals,"maker fraction, trades",all,All,11788291,11454768,0.927737098905199,25,0.95454544
+reversals,"maker fraction, trades",all,All,11788291,11454768,0.927737098905199,50,1.0
+reversals,"maker fraction, trades",all,All,11788291,11454768,0.927737098905199,75,1.0
+reversals,"maker fraction, trades",all,All,11788291,11454768,0.927737098905199,90,1.0
+reversals,"maker fraction, trades",all,Crypto (excl. 5/15 min),838941,819885,0.9015057559093774,10,0.5923077
+reversals,"maker fraction, trades",all,Crypto (excl. 5/15 min),838941,819885,0.9015057559093774,25,0.92105263
+reversals,"maker fraction, trades",all,Crypto (excl. 5/15 min),838941,819885,0.9015057559093774,50,1.0
+reversals,"maker fraction, trades",all,Crypto (excl. 5/15 min),838941,819885,0.9015057559093774,75,1.0
+reversals,"maker fraction, trades",all,Crypto (excl. 5/15 min),838941,819885,0.9015057559093774,90,1.0
+reversals,"maker fraction, trades",all,"Non-sports, non-crypto",746941,688370,0.9206206566588352,10,0.6896552
+reversals,"maker fraction, trades",all,"Non-sports, non-crypto",746941,688370,0.9206206566588352,25,0.9587684
+reversals,"maker fraction, trades",all,"Non-sports, non-crypto",746941,688370,0.9206206566588352,50,1.0
+reversals,"maker fraction, trades",all,"Non-sports, non-crypto",746941,688370,0.9206206566588352,75,1.0
+reversals,"maker fraction, trades",all,"Non-sports, non-crypto",746941,688370,0.9206206566588352,90,1.0
+reversals,"maker fraction, trades",all,Sports & esports,2478068,2413787,0.9325365822002533,10,0.7777778
+reversals,"maker fraction, trades",all,Sports & esports,2478068,2413787,0.9325365822002533,25,0.93877554
+reversals,"maker fraction, trades",all,Sports & esports,2478068,2413787,0.9325365822002533,50,1.0
+reversals,"maker fraction, trades",all,Sports & esports,2478068,2413787,0.9325365822002533,75,1.0
+reversals,"maker fraction, trades",all,Sports & esports,2478068,2413787,0.9325365822002533,90,1.0
+reversals,"maker fraction, trades",only 0.02,5/15-min crypto,1148898,1032485,0.8968390277334019,10,0.5882353
+reversals,"maker fraction, trades",only 0.02,5/15-min crypto,1148898,1032485,0.8968390277334019,25,0.9054054
+reversals,"maker fraction, trades",only 0.02,5/15-min crypto,1148898,1032485,0.8968390277334019,50,1.0
+reversals,"maker fraction, trades",only 0.02,5/15-min crypto,1148898,1032485,0.8968390277334019,75,1.0
+reversals,"maker fraction, trades",only 0.02,5/15-min crypto,1148898,1032485,0.8968390277334019,90,1.0
+reversals,"maker fraction, trades",only 0.02,All,1149384,1032912,0.8968425323099294,10,0.5882353
+reversals,"maker fraction, trades",only 0.02,All,1149384,1032912,0.8968425323099294,25,0.9054054
+reversals,"maker fraction, trades",only 0.02,All,1149384,1032912,0.8968425323099294,50,1.0
+reversals,"maker fraction, trades",only 0.02,All,1149384,1032912,0.8968425323099294,75,1.0
+reversals,"maker fraction, trades",only 0.02,All,1149384,1032912,0.8968425323099294,90,1.0
+reversals,"maker fraction, trades",only 0.02,Crypto (excl. 5/15 min),35,35,0.9500646795545306,10,0.7831351
+reversals,"maker fraction, trades",only 0.02,Crypto (excl. 5/15 min),35,35,0.9500646795545306,25,1.0
+reversals,"maker fraction, trades",only 0.02,Crypto (excl. 5/15 min),35,35,0.9500646795545306,50,1.0
+reversals,"maker fraction, trades",only 0.02,Crypto (excl. 5/15 min),35,35,0.9500646795545306,75,1.0
+reversals,"maker fraction, trades",only 0.02,Crypto (excl. 5/15 min),35,35,0.9500646795545306,90,1.0
+reversals,"maker fraction, trades",only 0.02,"Non-sports, non-crypto",309,250,0.9156044136285781,10,0.6988298
+reversals,"maker fraction, trades",only 0.02,"Non-sports, non-crypto",309,250,0.9156044136285781,25,0.907489
+reversals,"maker fraction, trades",only 0.02,"Non-sports, non-crypto",309,250,0.9156044136285781,50,1.0
+reversals,"maker fraction, trades",only 0.02,"Non-sports, non-crypto",309,250,0.9156044136285781,75,1.0
+reversals,"maker fraction, trades",only 0.02,"Non-sports, non-crypto",309,250,0.9156044136285781,90,1.0
+reversals,"maker fraction, trades",only 0.02,Sports & esports,142,142,0.8761747662030476,10,0.55281186
+reversals,"maker fraction, trades",only 0.02,Sports & esports,142,142,0.8761747662030476,25,0.76834273
+reversals,"maker fraction, trades",only 0.02,Sports & esports,142,142,0.8761747662030476,50,1.0
+reversals,"maker fraction, trades",only 0.02,Sports & esports,142,142,0.8761747662030476,75,1.0
+reversals,"maker fraction, trades",only 0.02,Sports & esports,142,142,0.8761747662030476,90,1.0
+reversals,"maker fraction, trades",without 0.02,5/15-min crypto,6575443,6500241,0.9349248777322846,10,0.7443609
+reversals,"maker fraction, trades",without 0.02,5/15-min crypto,6575443,6500241,0.9349248777322846,25,0.9698795
+reversals,"maker fraction, trades",without 0.02,5/15-min crypto,6575443,6500241,0.9349248777322846,50,1.0
+reversals,"maker fraction, trades",without 0.02,5/15-min crypto,6575443,6500241,0.9349248777322846,75,1.0
+reversals,"maker fraction, trades",without 0.02,5/15-min crypto,6575443,6500241,0.9349248777322846,90,1.0
+reversals,"maker fraction, trades",without 0.02,All,10638907,10421856,0.9307990648900537,10,0.73913044
+reversals,"maker fraction, trades",without 0.02,All,10638907,10421856,0.9307990648900537,25,0.9576271
+reversals,"maker fraction, trades",without 0.02,All,10638907,10421856,0.9307990648900537,50,1.0
+reversals,"maker fraction, trades",without 0.02,All,10638907,10421856,0.9307990648900537,75,1.0
+reversals,"maker fraction, trades",without 0.02,All,10638907,10421856,0.9307990648900537,90,1.0
+reversals,"maker fraction, trades",without 0.02,Crypto (excl. 5/15 min),838906,819850,0.9015036828931823,10,0.5923077
+reversals,"maker fraction, trades",without 0.02,Crypto (excl. 5/15 min),838906,819850,0.9015036828931823,25,0.92105263
+reversals,"maker fraction, trades",without 0.02,Crypto (excl. 5/15 min),838906,819850,0.9015036828931823,50,1.0
+reversals,"maker fraction, trades",without 0.02,Crypto (excl. 5/15 min),838906,819850,0.9015036828931823,75,1.0
+reversals,"maker fraction, trades",without 0.02,Crypto (excl. 5/15 min),838906,819850,0.9015036828931823,90,1.0
+reversals,"maker fraction, trades",without 0.02,"Non-sports, non-crypto",746632,688120,0.920622479103696,10,0.6896552
+reversals,"maker fraction, trades",without 0.02,"Non-sports, non-crypto",746632,688120,0.920622479103696,25,0.9587684
+reversals,"maker fraction, trades",without 0.02,"Non-sports, non-crypto",746632,688120,0.920622479103696,50,1.0
+reversals,"maker fraction, trades",without 0.02,"Non-sports, non-crypto",746632,688120,0.920622479103696,75,1.0
+reversals,"maker fraction, trades",without 0.02,"Non-sports, non-crypto",746632,688120,0.920622479103696,90,1.0
+reversals,"maker fraction, trades",without 0.02,Sports & esports,2477926,2413645,0.932539898088825,10,0.7777778
+reversals,"maker fraction, trades",without 0.02,Sports & esports,2477926,2413645,0.932539898088825,25,0.93877554
+reversals,"maker fraction, trades",without 0.02,Sports & esports,2477926,2413645,0.932539898088825,50,1.0
+reversals,"maker fraction, trades",without 0.02,Sports & esports,2477926,2413645,0.932539898088825,75,1.0
+reversals,"maker fraction, trades",without 0.02,Sports & esports,2477926,2413645,0.932539898088825,90,1.0

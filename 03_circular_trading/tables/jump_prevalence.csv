@@ -1,0 +1,21 @@
+category,participants,rule,total,classifiable,flagged,pct_classifiable
+5/15-min crypto,all_market_participants,exact,1285859,1285857,492362,38.290571968733694
+5/15-min crypto,all_market_participants,tol1pct,1285859,1285857,509161,39.59701584235261
+5/15-min crypto,slot_participants,exact,1285859,1285857,492345,38.28924989326185
+5/15-min crypto,slot_participants,tol1pct,1285859,1285857,509142,39.59553822858996
+All,all_market_participants,exact,2720052,2720047,783282,28.79663476403165
+All,all_market_participants,tol1pct,2720052,2720047,837206,30.77910050818975
+All,slot_participants,exact,2720052,2720047,782735,28.776524817402052
+All,slot_participants,tol1pct,2720052,2720047,836497,30.753034782119574
+Crypto (excl. 5/15 min),all_market_participants,exact,163872,163871,71906,43.87963703156751
+Crypto (excl. 5/15 min),all_market_participants,tol1pct,163872,163871,76227,46.51646722116787
+Crypto (excl. 5/15 min),slot_participants,exact,163872,163871,71873,43.859499240256056
+Crypto (excl. 5/15 min),slot_participants,tol1pct,163872,163871,76183,46.48961683275259
+"Non-sports, non-crypto",all_market_participants,exact,347310,347309,50538,14.55130733727027
+"Non-sports, non-crypto",all_market_participants,tol1pct,347310,347309,57603,16.585518947104738
+"Non-sports, non-crypto",slot_participants,exact,347310,347309,50198,14.453411803322114
+"Non-sports, non-crypto",slot_participants,tol1pct,347310,347309,57176,16.462573673587496
+Sports & esports,all_market_participants,exact,923011,923010,168476,18.25289000119175
+Sports & esports,all_market_participants,tol1pct,923011,923010,194215,21.0414838409118
+Sports & esports,slot_participants,exact,923011,923010,168319,18.235880434664846
+Sports & esports,slot_participants,tol1pct,923011,923010,193996,21.017757120724585

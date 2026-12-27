@@ -1,0 +1,89 @@
+\documentclass{llncs}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,booktabs,graphicx}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\newcommand{\panel}[2]{\begin{figure}[!ht]\centering\includegraphics[width=\linewidth]{results/#1.pdf}\caption{#2}\end{figure}}
+\begin{document}
+\section*{Supplementary material for \emph{A Raise or a Bluff? Reading Price Jumps on Polymarket}}
+\input{category-wallet-table}
+\noindent Table S1 uses the paper's sample. Tables S2 through S11 use the execution archive from 28 April 2026 at 11:00 UTC through 27 November 2026. The order hash checks cover 5 October through 27 November 2026.
+\clearpage
+\section*{When does a taker meet the same maker again?}
+A taker who buys and later sells can encounter the same liquidity provider on both sides. To measure this recurrence, we select trades without conditioning on the maker. Within each market and taker wallet, we compare consecutive fills of equal size in native millionths of a share. A reversal changes the sign of exposure to the first outcome. Other sizes may intervene. We order fills by block and log index.
+
+Of 621,903,979 fills, we identify 29,941,891 reversal pairs across 888,628 markets. The maker repeats in 5,330,041 pairs (17.80\%, market-clustered 95\% interval 17.68 to 17.93\%). Requiring the second fill to be the taker's next trade in the market leaves 10,550,399 pairs and reduces recurrence to 10.33\%.
+\begin{table}[!ht]\centering\small
+\caption{Recurrence by the opening maker's prior passive activity in the same market. We exclude every trade against the focal taker.}
+\begin{tabular}{@{}lrrr@{}}\toprule
+Prior activity & Reversals & Repeats & Rate (\%)\\\midrule
+Both directions &17,991,563&4,124,018&22.92\\
+One or neither &11,950,328&1,206,023&10.09\\\bottomrule
+\end{tabular}\end{table}
+
+The difference is 12.83 percentage points (95\% interval 12.62 to 13.04). Excluding 0.02-share reversals gives 23.02\% versus 9.58\%. Among 0.02-share reversals alone, the rates are 20.55\% and 14.46\%. Of all repeat encounters, 77.37\% involve a maker with prior passive activity in both directions. Allowing subsequent fills raises this share to 93.17\%. The same outside wallet can supply evidence on both sides.
+
+\subsection*{A benchmark from other takers}
+For each reversal, we measure the opening maker's share of up to 50 earlier fills by other takers in the closing direction, within one percentage point of the closing price in that market. We find eligible fills for 27,169,384 reversals. The remaining 2,772,507 have no comparison. On supported reversals, the repeat rate is 17.15\% against a mean maker share of 4.27\%, a ratio of 4.02 (95\% interval 3.93 to 4.11). This comparison conditions on the realized closing price and omits quantity. We next examine how much size and price constrain the assignment of makers.
+\clearpage
+\section*{Recent maker shares by market and elapsed time}
+\panel{observed-vs-expected-by-category}{Observed recurrence and the benchmark from other takers. Politics and elections are a subset of the non-sports, non-crypto category. Blue intervals cluster by market.}
+\panel{observed-vs-expected-by-time}{The same comparison by elapsed settlement time. The same-block category excludes fills in the same transaction. The archive reports these separately where observed.}
+\noindent The accompanying grid varies the number of preceding fills (5, 10, 25 or 50), price tolerance (exact, 1, 2, 5, 10 or 20 percentage points, or unrestricted) and weighting by count or shares. Same-slot estimates include subsequent trades.
+\clearpage
+\section*{Reassigning makers within a market}
+We hold takers, timestamps, sides, prices, quantities and jump labels fixed. Within each market, slot and direction, we reassign makers while preserving their fill counts within each group. We successively relax the restrictions on quantity and price. Original self-matches remain fixed and we forbid new self-matches. We use 99 draws per rule with seed 20261225. The repair step for forbidden assignments does not ensure uniform sampling.
+
+\panel{repeat-makers-shuffled}{Repeat encounters among all taker reversals and among those where each leg can change maker. Feasibility depends on the rule.}
+\begin{table}[!ht]\centering\small
+\caption{Reversals where each leg admits a different maker. The interval spans the central 95\% of the simulated rates.}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Also fixed& Reversals&Observed (\%)&Mean (\%)&Interval (\%)\\\midrule
+Size and price&4,860,124&8.65&7.16&7.14 to 7.18\\
+Size&15,033,513&12.28&10.03&10.02 to 10.05\\
+Neither&26,682,133&17.79&4.12&4.11 to 4.12\\\bottomrule
+\end{tabular}\end{table}
+
+Under the strictest rule neither maker can change in 16,915,121 reversals, including 3,990,227 repeats. Among reversals where each maker can change, the observed excess is 1.49 points. Excluding 0.02 shares leaves 8.65\% observed versus 7.16\% simulated. Excluding the dominant wallet in those trades gives 8.66\% versus 7.16\%. Order persistence, trading strategies and coordination can all contribute to this residual. The simulations can separate partial fills belonging to a single order.
+\clearpage
+\section*{Circular returns in observed and reassigned fills}
+We rerun the paper's detector over the same seven months for the observed data and each draw. A fill counts once if it belongs to any qualifying return. Exact closure requires zero residual exposure. The inclusive rule allows 1\% of mean leg size. The observed counts are 37,696,249 and 43,707,242, respectively.
+\panel{trades-observed-vs-shuffled}{Share of fills in circular returns under the inclusive rule. A fill can belong to more than one type of return.}
+\panel{slots-observed-vs-shuffled}{Share of occupied slots with at least one flagged fill. A gap separates a jump slot from the preceding occupied slot when one or more slots were empty.}
+\clearpage
+\section*{How much of the jump gap persists?}
+Under the inclusive criterion, 562,952 of 1,851,781 jump slots and 7,235,487 of 37,193,294 other occupied slots contain a circular return. We subtract the non-jump rate from the jump rate in each draw before computing intervals. Here every occupied slot counts once. The matched comparisons below use a different sample.
+
+\begin{table}[!ht]\centering\small
+\caption{Inclusive criterion. Each simulated row averages 99 draws. The last column gives the jump gap in percentage points.}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Also fixed & Fills (\%) & Jumps (\%) & Other (\%) & Gap\\\midrule
+Observed&7.03&30.40&19.45&10.95\\
+Size and price&6.94&30.39&19.41&10.98\\
+Size&6.77&30.30&19.34&10.97\\
+Neither&4.50&26.35&16.15&10.20\\\bottomrule
+\end{tabular}\end{table}
+
+The proportions of fills able to change maker are 20.62\%, 32.68\% and 92.84\%. The proportions that actually change average 12.47\%, 21.57\% and 77.75\%. Under the broadest rule, the simulated gap averages 93.17\% of the observed gap. This ratio describes aggregate rates. It cannot classify individual trades or establish that a circular return caused a jump.
+
+\begin{table}[!ht]\centering\small
+\caption{Observed and mean simulated jump gaps in percentage points under the broadest rule. Each row uses slots containing eligible fills.}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+&\multicolumn{2}{c}{Inclusive}&\multicolumn{2}{c}{Exact}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Fills&Observed&Simulated&Observed&Simulated\\\midrule
+All&10.95&10.20&10.95&10.21\\
+Exclude 0.02 shares&8.56&7.58&8.42&7.44\\
+Exclude dominant wallet&8.50&7.50&8.35&7.35\\
+Five shares&5.36&5.84&5.32&5.79\\
+Ten shares&8.60&8.23&8.47&8.04\\\bottomrule
+\end{tabular}\end{table}
+
+For all sizes the central 95\% of simulated gaps spans 10.17 to 10.23 points under the inclusive rule and 10.19 to 10.24 under exact closure. The simulated gap exceeds the observed gap for five-share fills.
+\clearpage
+\input{orders}
+\input{makers}
+\input{additional}
+\input{duration}
+\end{document}
+

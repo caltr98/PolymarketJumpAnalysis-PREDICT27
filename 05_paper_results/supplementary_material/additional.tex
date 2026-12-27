@@ -1,0 +1,109 @@
+\clearpage
+\setlength{\intextsep}{7pt plus 1pt minus 1pt}
+\section*{Accuracy relative to smaller price movements}
+Tables~S12--S18 cover November 2022 through 27 November 2026. A smaller movement exceeds $10^{-6}$ in absolute value and falls below the jump cutoff, allowing the same $10^{-6}$ tolerance at that cutoff. Of 56,944,978 smaller movements, 56.91\% improved forecasts.
+
+We group movements by market category, slot width, ten-cent starting-price band of the rising token and timing relative to the scheduled end (before, at or after). Starting prices must leave room for a jump. We weight smaller moves by the ratio of jumps to smaller moves in each group. This matches all 2,720,052 jumps to 41,614,597 smaller moves.
+
+\begin{table}[!ht]\centering\small
+\caption{Share of price movements that lowered the Brier score (\%). Differences are in percentage points with market-clustered 95\% intervals.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}\toprule
+Market category& Jumps& Smaller& Difference & 95\% CI\\\midrule
+Non-sports, non-crypto&65.07&42.29&22.78&[22.65, 22.92]\\
+Sports and esports&83.37&52.89&30.48&[30.37, 30.59]\\
+Other crypto&83.68&57.75&25.92&[24.50, 27.34]\\
+5/15-min markets&71.68&50.03&21.65&[21.57, 21.72]\\
+All&75.53&50.48&25.05&[24.95, 25.15]\\\bottomrule
+\end{tabular*}
+\end{table}
+
+The mean change in Brier score was $-0.1067$ for jumps and $-0.0059$ for weighted smaller movements. The difference was $-0.1007$ (95\% CI $-0.1010$ to $-0.1005$). We compute differences before rounding throughout.
+
+\section*{Threshold sensitivity}
+\begin{table}[!ht]\centering\small
+\caption{Shifting all thresholds together. Gaps in percentage points compare improvement rates (Table~S12) and circular returns within trade-count bands (Table~S14).}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrr@{}}\toprule
+Shift (pp)&Jumps&Accuracy gap (pp)&Matched jumps&Circular gap (pp)\\\midrule
+$-5$&4,633,539&19.70&3,945,721&4.82\\
+$-3$&3,693,646&21.91&3,102,251&4.13\\
+0&2,720,052&25.05&2,238,701&3.12\\
+$+3$&2,069,193&27.96&1,670,972&2.27\\
+$+5$&1,748,758&29.77&1,393,956&1.72\\
+$+10$&1,198,367&33.95&922,671&0.59\\\bottomrule
+\end{tabular*}
+\end{table}
+
+Varying the threshold, minimum move size, treatment of gaps, price bins, matching and weights gave a positive improvement gap in all 1,800 cases (11.04 to 39.57~pp). Varying the threshold, activity matching, closure rule, comparison period, slot eligibility and weights gave a positive circular-return gap in 397 of 432 cases ($-1.26$ to 5.32~pp).
+
+\clearpage
+\section*{Circular returns and trading activity}
+Figure~7c pools classifiable slots across markets, including markets without jumps. Here each eligible jump receives equal weight. Its control is the fraction of non-jump slots with a circular return in the same market. We use all eligible slots, the nearest slot or slots in the same trade-count band.
+
+\begin{table}[!ht]\centering\small
+\caption{Circular returns by comparison set. Rates are percentages. Gaps are in percentage points with 95\% intervals clustered by market.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}\toprule
+Comparison & Jumps & Jump & Control & Gap & 95\% CI\\\midrule
+All in market &2,598,032&31.87&18.78&13.09&[13.04, 13.15]\\
+Nearest in time &2,598,032&31.87&30.20&1.67&[1.61, 1.73]\\
+Same trade band &2,238,701&33.36&30.23&3.12&[3.07, 3.18]\\\midrule
+\multicolumn{6}{@{}l}{Same trade band, by number of pricing observations per slot}\\
+1 &581,213&8.45&6.98&1.47&[1.40, 1.55]\\
+2--4 &579,796&16.70&14.83&1.87&[1.78, 1.96]\\
+5--12 &365,805&28.17&25.22&2.95&[2.81, 3.09]\\
+13--49 &332,189&49.05&44.33&4.72&[4.54, 4.90]\\
+50 or more &379,698&88.17&81.83&6.34&[6.21, 6.47]\\\bottomrule
+\end{tabular*}
+\end{table}
+
+Of the 2,720,047 classified jumps, 481,346 had no control in their band. Among retained jumps the gap was 13.39~pp before matching on activity. Even within bands, jump slots averaged 57.1 trades and controls 37.7. In the top band the means were 300.7 and 189.8. Trading intensity may explain part of the remaining gap.
+
+\section*{Timing relative to the scheduled end}
+Timing refers to the jump slot's close. Among 600 sports and esports markets with late jumps sampled by a seeded hash of market ID, the scheduled end matched the recorded game start in 575 markets, preceded it in 15 and followed it in seven. Three lacked a recorded start.
+
+\begin{table}[!ht]\centering\small
+\caption{Forecast accuracy and mean gross gains in cents per share. Entries use the rising token. Parentheses give the number of qualifying jumps for each comparison. The last row uses adjacent jumps only.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}\toprule
+&Before&At end&After\\\midrule
+Improved (\%)&70.69 (1,877,142)&89.67 (121,621)&85.74 (721,289)\\
+During, adjacent&$+4.81$ (451,088)&$+8.95$ (66,881)&$+5.60$ (203,327)\\
+During, after gap&$-4.83$ (119,860)&$-1.24$ (1,601)&$-4.92$ (36,947)\\
+First in next slot&$+0.10$ (323,678)&$+0.37$ (16,950)&$-0.31$ (91,420)\\\bottomrule
+\end{tabular*}
+\end{table}
+
+\clearpage
+\section*{Buyer gains on common sets of jumps}
+During the jump we use the average price per share paid by taker buyers of the rising token. From the close, we price one share at the first qualifying purchase of at least one share. A purchase at the close belongs to the next slot. Gains assume settlement and exclude fees.
+
+\begin{table}[!ht]\centering\small
+\caption{Gross cents per share for adjacent jumps. Each panel holds its set of jumps fixed. Intervals are clustered by market.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}\toprule
+Entry & Jumps & Mean & 95\% CI\\\midrule
+\multicolumn{4}{@{}l}{\textbf{A. Purchases during the jump and in the next slot}}\\
+During the jump, in hindsight&340,190&$+6.20$&[6.07, 6.33]\\
+First in the next slot&340,190&$+0.01$&[$-0.11$, 0.13]\\
+Paired change&340,190&$-6.19$&[$-6.24$, $-6.14$]\\\midrule
+\multicolumn{4}{@{}l}{\textbf{B. Purchases available at all four minimum delays}}\\
+From the close&55,853&$-2.84$&[$-3.17$, $-2.51$]\\
+From one minute&55,853&$-2.81$&[$-3.14$, $-2.48$]\\
+From one hour&55,853&$-2.17$&[$-2.50$, $-1.85$]\\
+From one day&55,853&$-0.83$&[$-1.12$, $-0.55$]\\\bottomrule
+\end{tabular*}
+\end{table}
+
+Panel~B selects 3.4\% of adjacent jumps. One purchase can qualify at several delays. Even at zero minimum delay, the median wait in this subset was 4.5 hours. For all 749,929 adjacent jumps with later purchases, mean gain at zero delay was $-0.15$ cents.
+
+\section*{Price changes and settlement}
+For the first token, we regress $y-v^+$ on $v^+-v^-$ with an intercept, separately by slot spacing. Table~S17 reports $-100$ times the slope. Positive values indicate reversal and negative values continuation. Each jump receives equal weight.
+
+\begin{table}[!ht]\centering\small
+\caption{Estimated reversal at settlement as a percentage of the jump, with market-clustered 95\% intervals.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}\toprule
+Category & Adjacent & After a gap\\\midrule
+Non-sports, non-crypto &8.1 [7.5, 8.6]&26.6 [26.2, 26.9]\\
+Sports and esports &$-6.6$ [$-6.8$, $-6.4$]&10.6 [10.4, 10.9]\\
+Other crypto &$-12.8$ [$-13.2$, $-12.3$]&18.0 [16.9, 19.1]\\
+5/15-min markets &$-8.8$ [$-9.1$, $-8.6$]&4.6 [4.3, 4.9]\\
+All &$-6.6$ [$-6.7$, $-6.4$]&12.0 [11.8, 12.1]\\\bottomrule
+\end{tabular*}
+\end{table}

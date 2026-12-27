@@ -1,0 +1,3 @@
+contract,unrestricted,in_window,open_before_start,close_after_end,open_equals_start,close_equals_end,close_equals_start_excluded,open_equals_end_excluded,previous_opens_before_start,previous_closes_by_start,fractional_end_jumps
+5-min only,978434,922518,6456,49460,4387,26693,1138,30072,28671,28671,0
+15-min only,307425,286024,938,20463,4516,32212,49,19116,7645,7645,0

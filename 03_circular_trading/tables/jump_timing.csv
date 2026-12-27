@@ -1,0 +1,11 @@
+category,rule,flagged,by_slot_end,only_later,missing_witness_union
+5/15-min crypto,exact,492362,424458,67904,0
+5/15-min crypto,tol1pct,509161,437935,71226,0
+All,exact,783282,679111,104171,0
+All,tol1pct,837206,723322,113884,0
+Crypto (excl. 5/15 min),exact,71906,66780,5126,0
+Crypto (excl. 5/15 min),tol1pct,76227,70415,5812,0
+"Non-sports, non-crypto",exact,50538,37851,12687,0
+"Non-sports, non-crypto",tol1pct,57603,42801,14802,0
+Sports & esports,exact,168476,150022,18454,0
+Sports & esports,tol1pct,194215,172171,22044,0

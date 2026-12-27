@@ -1,0 +1,141 @@
+rule,endpoint_group,reference,replay_status,category,jumps,both_features,mean_price_change_pp,mean_abs_jump_change_pp,mean_gain_change
+exact,both,earlier_slot,below_threshold,5/15-min crypto,24984,14574,0.05747710452562237,-12.988413164902155,-0.02579573309843979
+exact,both,earlier_slot,below_threshold,All,27513,16054,0.40219974547202775,-14.531815035938259,-0.030416601825529094
+exact,both,earlier_slot,below_threshold,Crypto (excl. 5/15 min),386,240,-0.8087432608540668,-16.135553563841476,-0.05216897745317357
+exact,both,earlier_slot,below_threshold,"Non-sports, non-crypto",1191,648,2.226574516160368,-20.934992020182822,-0.023703234844930893
+exact,both,earlier_slot,below_threshold,Sports & esports,952,592,7.657603222317701,-46.375434243879496,-0.15126427762302788
+exact,both,earlier_slot,reversed,5/15-min crypto,365,159,0.17777188976827585,0.294019744126245,0.03779128014958198
+exact,both,earlier_slot,reversed,All,533,243,1.4126757777785877,0.08241862753490183,0.027849758043793315
+exact,both,earlier_slot,reversed,Crypto (excl. 5/15 min),9,3,23.695535270818556,1.1695567050432538,0.22450349950684922
+exact,both,earlier_slot,reversed,"Non-sports, non-crypto",59,25,11.870969620654959,0.8688570956909095,0.12355136328393287
+exact,both,earlier_slot,reversed,Sports & esports,100,56,-2.255775752654433,-1.2517665712112978,-0.08259958146569252
+exact,both,earlier_slot,survives,5/15-min crypto,25261,5907,0.013322533945509005,2.5325734082676763,0.014624354427548534
+exact,both,earlier_slot,survives,All,28466,6737,-0.017489629450586783,2.189062488743731,0.012565074237139108
+exact,both,earlier_slot,survives,Crypto (excl. 5/15 min),707,217,-0.15089312944513994,1.6745213941638133,0.007375187836580038
+exact,both,earlier_slot,survives,"Non-sports, non-crypto",1277,282,0.6948331218087176,0.7290909336616979,0.004240296200854874
+exact,both,earlier_slot,survives,Sports & esports,1221,331,-1.3227033382227082,-3.092890916978387,-0.018327215404467707
+exact,both,same_slot,below_threshold,5/15-min crypto,12648,9120,0.008794869295437206,-4.655455936615948,-0.015391575322250318
+exact,both,same_slot,below_threshold,All,16525,11999,-0.060446294503101704,-4.936540311531242,-0.016058077420580637
+exact,both,same_slot,below_threshold,Crypto (excl. 5/15 min),1673,1321,-0.12312495426267833,-4.853991700636027,-0.021944171589611355
+exact,both,same_slot,below_threshold,"Non-sports, non-crypto",645,409,-0.9593541260336388,-7.171744730318108,-0.010910140600438352
+exact,both,same_slot,below_threshold,Sports & esports,1559,1149,-0.18302826410473566,-6.380768759151039,-0.017278668981764896
+exact,both,same_slot,reversed,5/15-min crypto,76,51,3.3886088379367547,3.9802656309439604,-0.024918158334796832
+exact,both,same_slot,reversed,All,97,60,-0.5748535596857103,3.8499266301206267,0.03156449025070148
+exact,both,same_slot,reversed,Crypto (excl. 5/15 min),2,1,46.809452927887534,8.679812461369655,0.10975606827662694
+exact,both,same_slot,reversed,"Non-sports, non-crypto",5,2,-5.699272065177593,3.811576955652819,0.30149497656244045
+exact,both,same_slot,reversed,Sports & esports,14,6,-27.029829464471028,2.4660846763540283,0.23061061202836777
+exact,both,same_slot,survives,5/15-min crypto,288399,95622,0.003174570516281842,0.11872409434291302,0.0006166692949644183
+exact,both,same_slot,survives,All,475009,171570,0.00803233215507158,0.08828076195792463,0.00048756069879785053
+exact,both,same_slot,survives,Crypto (excl. 5/15 min),47387,21731,0.018602047362552627,-0.00022656209916140557,9.26030686403011e-05
+exact,both,same_slot,survives,"Non-sports, non-crypto",22083,7675,0.044908753916652486,0.10947455156704403,0.000506775986993731
+exact,both,same_slot,survives,Sports & esports,117140,46542,0.008764485839273424,0.045137919996645674,0.00032584596416578303
+exact,both,unavailable,no_comparison,5/15-min crypto,1310,0,,,
+exact,both,unavailable,no_comparison,All,4254,0,,,
+exact,both,unavailable,no_comparison,Crypto (excl. 5/15 min),319,0,,,
+exact,both,unavailable,no_comparison,"Non-sports, non-crypto",490,0,,,
+exact,both,unavailable,no_comparison,Sports & esports,2135,0,,,
+exact,preceding_only,earlier_slot,below_threshold,5/15-min crypto,7775,5393,0.36697138061585294,-14.219182317241767,-0.04352058608361831
+exact,preceding_only,earlier_slot,below_threshold,All,11002,7509,-0.8108920168926974,-17.94061624075088,-0.060304386702796725
+exact,preceding_only,earlier_slot,below_threshold,Crypto (excl. 5/15 min),342,229,-3.629060231513138,-15.772690511526003,-0.045754383300199424
+exact,preceding_only,earlier_slot,below_threshold,"Non-sports, non-crypto",1787,1134,-4.574533391283518,-22.080598208318545,-0.0699760363430903
+exact,preceding_only,earlier_slot,below_threshold,Sports & esports,1098,753,-2.1482756691626688,-38.22971603914329,-0.1679427410476016
+exact,preceding_only,earlier_slot,reversed,5/15-min crypto,140,75,-0.32016716396085537,3.5730774666519984,-0.044871532113854785
+exact,preceding_only,earlier_slot,reversed,All,546,280,-6.1645353598884,-0.15377378304632888,-0.014397773235064868
+exact,preceding_only,earlier_slot,reversed,Crypto (excl. 5/15 min),16,8,-3.656129615823857,-1.7512267556829961,-0.0024898588335068306
+exact,preceding_only,earlier_slot,reversed,"Non-sports, non-crypto",158,73,-0.6364395294967585,2.675601159280747,0.07889428085600798
+exact,preceding_only,earlier_slot,reversed,Sports & esports,232,124,-13.629126655305493,-4.219468473922439,-0.06036477725999525
+exact,preceding_only,earlier_slot,survives,5/15-min crypto,11797,2973,-0.08731281013353458,3.4260055699795995,0.021548567671710282
+exact,preceding_only,earlier_slot,survives,All,17976,4590,-0.10653624522825342,3.061622803301335,0.01996511287658371
+exact,preceding_only,earlier_slot,survives,Crypto (excl. 5/15 min),954,274,0.40049285813383334,3.1178570333928124,0.022778744506763156
+exact,preceding_only,earlier_slot,survives,"Non-sports, non-crypto",2601,653,-0.21118589896412734,2.191919004730864,0.012558895606867187
+exact,preceding_only,earlier_slot,survives,Sports & esports,2624,690,-0.27356783023313624,2.265063590675916,0.01916456040906562
+exact,preceding_only,same_slot,below_threshold,5/15-min crypto,7018,5766,0.1823145176754495,-8.108793195221716,-0.0263682850454564
+exact,preceding_only,same_slot,below_threshold,All,12843,10948,-0.4721245970806102,-8.684846117939601,-0.0301008033969062
+exact,preceding_only,same_slot,below_threshold,Crypto (excl. 5/15 min),2276,2181,-0.41365392657950056,-5.618879775109908,-0.023351466290140663
+exact,preceding_only,same_slot,below_threshold,"Non-sports, non-crypto",1109,815,-2.0826860454918776,-12.027343425090148,-0.041779639650736215
+exact,preceding_only,same_slot,below_threshold,Sports & esports,2440,2186,-1.6769689852488334,-11.682407304121911,-0.04182394915099326
+exact,preceding_only,same_slot,reversed,5/15-min crypto,7,6,-39.76521909053289,-4.800336147389082,-0.20716559129216408
+exact,preceding_only,same_slot,reversed,All,72,39,-35.6485336597447,1.4482334867159556,0.053389084983206964
+exact,preceding_only,same_slot,reversed,Crypto (excl. 5/15 min),6,2,-0.8624014832426781,-2.1007534272485264,0.26472358977190874
+exact,preceding_only,same_slot,reversed,"Non-sports, non-crypto",24,15,-57.048419631675365,4.272316246090015,-0.06156483453780973
+exact,preceding_only,same_slot,reversed,Sports & esports,35,16,-26.11432599452064,1.3698312780743764,0.14809679280320084
+exact,preceding_only,same_slot,survives,5/15-min crypto,94078,37897,-0.014527164270604173,0.04746955142174554,0.0002958148876152086
+exact,preceding_only,same_slot,survives,All,225332,108868,0.006049577649430081,-0.11017323046256404,-0.0003527872973953413
+exact,preceding_only,same_slot,survives,Crypto (excl. 5/15 min),26582,18208,-0.010031037800000038,-1.0910178692604706,-0.005994619403403443
+exact,preceding_only,same_slot,survives,"Non-sports, non-crypto",20893,7561,0.11083740622033376,0.22953297712515663,0.00198274986955676
+exact,preceding_only,same_slot,survives,Sports & esports,83779,45202,0.008125772685153281,-0.06070244710057836,0.00012651666483094127
+exact,preceding_only,unavailable,no_comparison,5/15-min crypto,601,0,,,
+exact,preceding_only,unavailable,no_comparison,All,3943,0,,,
+exact,preceding_only,unavailable,no_comparison,Crypto (excl. 5/15 min),196,0,,,
+exact,preceding_only,unavailable,no_comparison,"Non-sports, non-crypto",782,0,,,
+exact,preceding_only,unavailable,no_comparison,Sports & esports,2364,0,,,
+tol1pct,both,earlier_slot,below_threshold,5/15-min crypto,25605,14924,0.05866253964262485,-12.991567000122384,-0.02591507032169975
+tol1pct,both,earlier_slot,below_threshold,All,29096,16966,0.2274786136278638,-14.887475408917146,-0.03198424303057264
+tol1pct,both,earlier_slot,below_threshold,Crypto (excl. 5/15 min),555,336,-0.7335254400272057,-16.384933387469477,-0.05016664335192401
+tol1pct,both,earlier_slot,below_threshold,"Non-sports, non-crypto",1569,853,0.37635871298620416,-21.64897540857883,-0.02941347354349225
+tol1pct,both,earlier_slot,below_threshold,Sports & esports,1367,853,3.608824588958778,-42.03074690096085,-0.14123330839821796
+tol1pct,both,earlier_slot,reversed,5/15-min crypto,379,167,0.5975213652279698,0.3923792721599549,0.028618964295545335
+tol1pct,both,earlier_slot,reversed,All,634,293,3.2991258404877466,-0.2732067149411263,0.022811114472835948
+tol1pct,both,earlier_slot,reversed,Crypto (excl. 5/15 min),14,4,30.44145720755446,1.7088396839218876,0.3396848601415302
+tol1pct,both,earlier_slot,reversed,"Non-sports, non-crypto",94,40,11.597880668536188,-0.48996210842389587,0.11094798173375675
+tol1pct,both,earlier_slot,reversed,Sports & esports,147,82,2.3728163380929694,-2.039402168737123,-0.07870094705570237
+tol1pct,both,earlier_slot,survives,5/15-min crypto,26582,6250,-0.004269628389176747,2.5004809917615844,0.014445821386565166
+tol1pct,both,earlier_slot,survives,All,31377,7536,-0.10206070005738148,1.9673140816655565,0.011397244540139084
+tol1pct,both,earlier_slot,survives,Crypto (excl. 5/15 min),1063,323,-0.32166267223168044,1.4067951655600925,0.007357614212586927
+tol1pct,both,earlier_slot,survives,"Non-sports, non-crypto",1703,387,0.23950857364672587,0.008130970613131915,0.0025588317555318403
+tol1pct,both,earlier_slot,survives,Sports & esports,2029,576,-1.55486397446893,-3.0796658878909917,-0.019007548816846364
+tol1pct,both,same_slot,below_threshold,5/15-min crypto,14135,10212,0.005134950369206902,-4.682016526386782,-0.015556153674747315
+tol1pct,both,same_slot,below_threshold,All,19366,14123,-0.03494720693949108,-5.028888790298119,-0.01641942760837062
+tol1pct,both,same_slot,below_threshold,Crypto (excl. 5/15 min),2130,1695,-0.04678858037932435,-5.185951052548706,-0.02442683375423025
+tol1pct,both,same_slot,below_threshold,"Non-sports, non-crypto",781,493,-0.837185461141185,-7.53427424560543,-0.011745722695420333
+tol1pct,both,same_slot,below_threshold,Sports & esports,2320,1723,0.0017807708190955666,-6.1546606830558135,-0.015900792047206506
+tol1pct,both,same_slot,reversed,5/15-min crypto,79,51,2.886846818643228,4.288881529299701,-0.0014045578380863413
+tol1pct,both,same_slot,reversed,All,117,73,-3.7997408627765656,3.420155928216767,0.01694992522695255
+tol1pct,both,same_slot,reversed,Crypto (excl. 5/15 min),4,2,-26.272946616724916,-3.4793443710876906,0.09193302008264463
+tol1pct,both,same_slot,reversed,"Non-sports, non-crypto",10,4,19.152255106497545,1.6369423360795043,0.283438799749503
+tol1pct,both,same_slot,reversed,Sports & esports,24,16,-31.627556008989547,2.4535232045933797,-0.04616744821097241
+tol1pct,both,same_slot,survives,5/15-min crypto,298289,98877,0.0014412199980782592,0.1277130734305922,0.0006706413568807079
+tol1pct,both,same_slot,survives,All,505506,182883,0.00622290774379843,0.09449219042676547,0.0005264450077948181
+tol1pct,both,same_slot,survives,Crypto (excl. 5/15 min),49769,22749,0.01519826481937915,-0.006991725818077471,9.552608973550301e-05
+tol1pct,both,same_slot,survives,"Non-sports, non-crypto",24640,8497,0.041932242383011714,0.12889007521077975,0.0005374368342790054
+tol1pct,both,same_slot,survives,Sports & esports,132808,52760,0.006974009365525517,0.05152614302135529,0.0003620225351714904
+tol1pct,both,unavailable,no_comparison,5/15-min crypto,1517,0,,,
+tol1pct,both,unavailable,no_comparison,All,5565,0,,,
+tol1pct,both,unavailable,no_comparison,Crypto (excl. 5/15 min),496,0,,,
+tol1pct,both,unavailable,no_comparison,"Non-sports, non-crypto",696,0,,,
+tol1pct,both,unavailable,no_comparison,Sports & esports,2856,0,,,
+tol1pct,preceding_only,earlier_slot,below_threshold,5/15-min crypto,8446,5846,0.38009430290064167,-14.407525520320911,-0.04563809971835974
+tol1pct,preceding_only,earlier_slot,below_threshold,All,13319,9103,-0.688408085087029,-19.492897760959973,-0.07065036569631651
+tol1pct,preceding_only,earlier_slot,below_threshold,Crypto (excl. 5/15 min),520,345,-2.832545745023708,-18.461273912044206,-0.06254794861729536
+tol1pct,preceding_only,earlier_slot,below_threshold,"Non-sports, non-crypto",2545,1642,-3.774556661876344,-23.650073400461118,-0.07800658763380193
+tol1pct,preceding_only,earlier_slot,below_threshold,Sports & esports,1808,1270,-0.7190338914189015,-37.69394109245505,-0.17946965247730282
+tol1pct,preceding_only,earlier_slot,reversed,5/15-min crypto,165,87,1.17727955187566,3.033452551190974,-0.032368844234631565
+tol1pct,preceding_only,earlier_slot,reversed,All,833,438,3.840074861166461,-0.17518307987268314,-0.028920803379666307
+tol1pct,preceding_only,earlier_slot,reversed,Crypto (excl. 5/15 min),34,19,8.761421197195336,1.6982564994699898,-0.07011949200296715
+tol1pct,preceding_only,earlier_slot,reversed,"Non-sports, non-crypto",236,114,7.526132319131199,1.076094621472281,0.03830766319488337
+tol1pct,preceding_only,earlier_slot,reversed,Sports & esports,398,218,2.337878606212501,-2.407402583240938,-0.06383596910160659
+tol1pct,preceding_only,earlier_slot,survives,5/15-min crypto,13306,3384,-0.0616228254184545,3.44799395293105,0.021641952884738438
+tol1pct,preceding_only,earlier_slot,survives,All,21744,5661,-0.046472491260044206,2.9272146914878774,0.019991914468618855
+tol1pct,preceding_only,earlier_slot,survives,Crypto (excl. 5/15 min),1234,348,0.4468906826123899,2.893318941381002,0.022687906662683444
+tol1pct,preceding_only,earlier_slot,survives,"Non-sports, non-crypto",3276,822,0.017143028636887797,1.9345089615435818,0.013643900798420658
+tol1pct,preceding_only,earlier_slot,survives,Sports & esports,3928,1107,-0.20319964335503593,2.001665423200319,0.01884981346332519
+tol1pct,preceding_only,same_slot,below_threshold,5/15-min crypto,7488,6177,0.20401378737648612,-8.3086854322312,-0.027170811943219502
+tol1pct,preceding_only,same_slot,below_threshold,All,14956,12855,-0.4778725890317564,-9.4211137282284,-0.033810498919107944
+tol1pct,preceding_only,same_slot,below_threshold,Crypto (excl. 5/15 min),2681,2566,-0.4735128464645343,-6.384923296506769,-0.02514546348754244
+tol1pct,preceding_only,same_slot,below_threshold,"Non-sports, non-crypto",1302,962,-2.476091146141813,-13.289838595548733,-0.04680293293141372
+tol1pct,preceding_only,same_slot,below_threshold,Sports & esports,3485,3150,-1.199816088317376,-12.701690442897421,-0.049888773519812024
+tol1pct,preceding_only,same_slot,reversed,5/15-min crypto,8,7,-30.275149228488132,-4.2197116046936,-0.1985138833317228
+tol1pct,preceding_only,same_slot,reversed,All,90,52,-26.66049046959822,3.960309261809962,0.02426504554852692
+tol1pct,preceding_only,same_slot,reversed,Crypto (excl. 5/15 min),6,2,21.319347794339464,4.758980508688062,0.20238115162709533
+tol1pct,preceding_only,same_slot,reversed,"Non-sports, non-crypto",25,15,-41.315954143821465,7.077948199800548,0.037632939050901044
+tol1pct,preceding_only,same_slot,reversed,Sports & esports,51,28,-24.554121207969292,3.621234085358888,0.03170303490168837
+tol1pct,preceding_only,same_slot,survives,5/15-min crypto,94935,38119,-0.01116153206577201,0.057486676268268005,0.000390587729094432
+tol1pct,preceding_only,same_slot,survives,All,236535,113288,0.023419198108972843,-0.12134940410412208,-0.00032590460655228243
+tol1pct,preceding_only,same_slot,survives,Crypto (excl. 5/15 min),26584,18115,-0.002904169812264355,-1.2992341861299144,-0.0070677923427379455
+tol1pct,preceding_only,same_slot,survives,"Non-sports, non-crypto",22458,8011,0.11154004007788978,0.2612678759018021,0.002153368318377291
+tol1pct,preceding_only,same_slot,survives,Sports & esports,92558,49043,0.04506707471628595,-0.059309743773863215,0.0002740071498174774
+tol1pct,preceding_only,unavailable,no_comparison,5/15-min crypto,717,0,,,
+tol1pct,preceding_only,unavailable,no_comparison,All,4876,0,,,
+tol1pct,preceding_only,unavailable,no_comparison,Crypto (excl. 5/15 min),342,0,,,
+tol1pct,preceding_only,unavailable,no_comparison,"Non-sports, non-crypto",946,0,,,
+tol1pct,preceding_only,unavailable,no_comparison,Sports & esports,2871,0,,,

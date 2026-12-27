@@ -1,0 +1,5 @@
+criterion,side,timestamp_groups,positive_groups,hash_orders,positive_hash_orders,untimed_hash_orders,split_hash_orders,validation_groups,merged_groups,identical_groups,validation_positive,identical_positive,supported_positive,full_positive_pct,hash_positive_pct,identical_pct,supported_positive_pct
+1%,maker,36498761,689856,7107546,79219,124914,2,6724831,297844,6426984,93137,68884,75918,1.89,1.11,95.57,81.51
+1%,taker,29613706,400780,4719254,66860,37944,4,4557986,176718,4381264,70014,64821,66615,1.35,1.42,96.12,95.15
+exact,maker,32663780,626669,6318956,79430,116927,1,5970226,278882,5691342,94899,67229,75136,1.92,1.26,95.33,79.17
+exact,taker,25101719,424193,4126186,70768,34556,4,3980714,164701,3816009,74152,68620,70513,1.69,1.72,95.86,95.09

@@ -1,0 +1,61 @@
+category,rule,status,jumps,flagged,earlier_slot_fallback,removed_jump_rows,removed_original_pre_rows,pct_of_original_jumps
+5/15-min crypto,exact,disappears_threshold,21209,21209,2433,212413,47334,1.6494032393909441
+5/15-min crypto,exact,jump_slot_emptied,70896,70896,10279,154665,44640,5.513512756841925
+5/15-min crypto,exact,no_earlier_surviving_price,242,242,0,664,439,0.018820103914970458
+5/15-min crypto,exact,reverses,293,293,173,1099,562,0.02278632416151382
+5/15-min crypto,exact,survives,1193217,399722,2204,5533671,1109356,92.79532203764177
+5/15-min crypto,exact,unclassified_anchor,2,0,0,0,0,0.0001555380488840534
+5/15-min crypto,tol1pct,disappears_threshold,23010,23010,2523,273770,59826,1.7894652524110342
+5/15-min crypto,tol1pct,jump_slot_emptied,74228,74228,10573,160635,46118,5.772639146282757
+5/15-min crypto,tol1pct,no_earlier_surviving_price,284,284,0,753,496,0.02208640294153558
+5/15-min crypto,tol1pct,reverses,297,297,175,1109,573,0.023097400259281926
+5/15-min crypto,tol1pct,survives,1188038,411342,2379,6295001,1303718,92.39255626005651
+5/15-min crypto,tol1pct,unclassified_anchor,2,0,0,0,0,0.0001555380488840534
+All,exact,disappears_threshold,28589,28589,2872,416821,83107,1.0510460829425319
+All,exact,jump_slot_emptied,86665,86665,12441,180275,52686,3.1861523235585203
+All,exact,no_earlier_surviving_price,772,772,0,3059,1447,0.028381810347743352
+All,exact,reverses,464,464,239,1534,793,0.017058497411078906
+All,exact,survives,2603557,666792,2923,14830025,5059577,95.71717746572492
+All,exact,unclassified_anchor,5,0,0,0,0,0.00018382001520559165
+All,tol1pct,disappears_threshold,32814,32814,3132,559132,115875,1.206373995791257
+All,tol1pct,jump_slot_emptied,96728,96728,13742,195804,57499,3.556108486161294
+All,tol1pct,no_earlier_surviving_price,1036,1036,0,4096,1897,0.03808750715059859
+All,tol1pct,reverses,530,530,267,1773,941,0.019484921611792716
+All,tol1pct,survives,2588939,706098,3487,17216831,6006903,95.17976126926985
+All,tol1pct,unclassified_anchor,5,0,0,0,0,0.00018382001520559165
+Crypto (excl. 5/15 min),exact,disappears_threshold,2764,2764,105,160752,24146,1.6866822886155048
+Crypto (excl. 5/15 min),exact,jump_slot_emptied,2009,2009,195,3971,1145,1.2259568443663347
+Crypto (excl. 5/15 min),exact,no_earlier_surviving_price,172,172,0,1313,479,0.10495996875610232
+Crypto (excl. 5/15 min),exact,reverses,22,22,5,127,96,0.013425112282757274
+Crypto (excl. 5/15 min),exact,survives,158904,66939,175,6117312,2766874,96.96836555360281
+Crypto (excl. 5/15 min),exact,unclassified_anchor,1,0,0,0,0,0.000610232376488967
+Crypto (excl. 5/15 min),tol1pct,disappears_threshold,3320,3320,130,211722,34199,2.0259714899433705
+Crypto (excl. 5/15 min),tol1pct,jump_slot_emptied,2944,2944,320,5521,1677,1.7965241163835188
+Crypto (excl. 5/15 min),tol1pct,no_earlier_surviving_price,231,231,0,1748,615,0.14096367896895137
+Crypto (excl. 5/15 min),tol1pct,reverses,24,24,6,187,142,0.014645577035735208
+Crypto (excl. 5/15 min),tol1pct,survives,157352,69708,229,7012742,3230766,96.02128490529194
+Crypto (excl. 5/15 min),tol1pct,unclassified_anchor,1,0,0,0,0,0.000610232376488967
+"Non-sports, non-crypto",exact,disappears_threshold,1675,1675,182,6889,1488,0.48227808010135037
+"Non-sports, non-crypto",exact,jump_slot_emptied,6970,6970,1118,10723,3077,2.006852667645619
+"Non-sports, non-crypto",exact,no_earlier_surviving_price,95,95,0,184,110,0.02735308514007659
+"Non-sports, non-crypto",exact,reverses,46,46,22,90,40,0.013244651752037085
+"Non-sports, non-crypto",exact,survives,338523,41752,212,208500,38596,97.46998358814892
+"Non-sports, non-crypto",exact,unclassified_anchor,1,0,0,0,0,0.0002879272120008062
+"Non-sports, non-crypto",tol1pct,disappears_threshold,2009,2009,222,8886,1908,0.5784457689096196
+"Non-sports, non-crypto",tol1pct,jump_slot_emptied,9352,9352,1532,13940,4061,2.6926952866315395
+"Non-sports, non-crypto",tol1pct,no_earlier_surviving_price,116,116,0,348,141,0.03339955659209352
+"Non-sports, non-crypto",tol1pct,reverses,59,59,31,133,72,0.016987705508047565
+"Non-sports, non-crypto",tol1pct,survives,335773,46067,257,250290,46975,96.6781837551467
+"Non-sports, non-crypto",tol1pct,unclassified_anchor,1,0,0,0,0,0.0002879272120008062
+Sports & esports,exact,disappears_threshold,2941,2941,152,36767,10139,0.3186310889035992
+Sports & esports,exact,jump_slot_emptied,6790,6790,849,10916,3824,0.7356358699950488
+Sports & esports,exact,no_earlier_surviving_price,263,263,0,898,419,0.028493701591855353
+Sports & esports,exact,reverses,103,103,39,218,95,0.011159130281220918
+Sports & esports,exact,survives,912913,158379,332,2970542,1144751,98.90597186815758
+Sports & esports,exact,unclassified_anchor,1,0,0,0,0,0.00010834107069146521
+Sports & esports,tol1pct,disappears_threshold,4475,4475,257,64754,19942,0.4848262913443068
+Sports & esports,tol1pct,jump_slot_emptied,10204,10204,1317,15708,5643,1.105512285335711
+Sports & esports,tol1pct,no_earlier_surviving_price,405,405,0,1247,645,0.04387813363004341
+Sports & esports,tol1pct,reverses,150,150,55,344,154,0.016251160603719783
+Sports & esports,tol1pct,survives,907776,178981,622,3658798,1425444,98.34942378801553
+Sports & esports,tol1pct,unclassified_anchor,1,0,0,0,0,0.00010834107069146521

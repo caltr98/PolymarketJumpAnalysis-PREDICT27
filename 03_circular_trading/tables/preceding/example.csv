@@ -1,0 +1,2 @@
+jump_id,market,category,y,p,r,j,original_rows,removed_rows,effect_pp,retracement,original_pre_brier,repriced_pre_brier,closing_brier,preceding_timing
+100338,576042,Sports & esports,0,0.7129230769230771,0.11999999999999998,0.2,4,1.0,59.29230769230771,0.8650752464971457,0.5082593136094677,0.014399999999999996,0.04000000000000001,before_jump

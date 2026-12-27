@@ -1,0 +1,3 @@
+scope,orders,switch_role,conflicts,several,reversals,shared,same_single,different_single,several_pair,pair_switch,chronological_overlap,conflicting_pairs,unambiguous_pairs,unambiguous_shared,nonoverlap_consistent_pct,shared_pct
+both roles,64609819,1042362,144,18545818,3648575,347985,198713,2131061,1318801,107479,2512,7,3646056,347838,9.540116772753901,9.537559184065012
+taker fills,64609819,0,142,18098322,3627219,348953,204771,2164332,1258116,0,0,8,3627211,348950,9.620339153139975,9.620400643027068

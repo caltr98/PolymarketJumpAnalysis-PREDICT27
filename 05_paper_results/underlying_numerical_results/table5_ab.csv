@@ -1,0 +1,21 @@
+panel,category,gap,buyer_jumps,mean_gain_cents,all_jumps
+A,5/15-min crypto,One or more,37160,1.5705004305250614,505950
+A,5/15-min crypto,Zero,316717,5.35586737435964,779909
+A,All markets,One or more,158408,-4.816496417012057,1099367
+A,All markets,Zero,721296,5.417029050203059,1620685
+A,Crypto (excl. 5/15 min),One or more,7681,-4.522085964723526,36213
+A,Crypto (excl. 5/15 min),Zero,68556,8.112394522327236,127659
+A,"Non-sports, non-crypto",One or more,57994,-7.172239044283122,204859
+A,"Non-sports, non-crypto",Zero,85419,0.8361326886281852,142451
+A,Sports & esports,One or more,55573,-6.669612707522672,352345
+A,Sports & esports,Zero,250604,6.318383591593035,570666
+B,5/15-min crypto,One or more,28088,2.21178334334337,428528
+B,5/15-min crypto,Zero,80019,5.1054243247372,348170
+B,All markets,One or more,132743,-4.555561554209383,979067
+B,All markets,Zero,260679,3.5496962200481477,903779
+B,Crypto (excl. 5/15 min),One or more,5509,-5.801227826970764,29511
+B,Crypto (excl. 5/15 min),Zero,12130,2.0211401695950175,58134
+B,"Non-sports, non-crypto",One or more,50023,-7.0149016767516645,185829
+B,"Non-sports, non-crypto",Zero,53767,0.39205426588888403,103878
+B,Sports & esports,One or more,49123,-5.780959779803988,335199
+B,Sports & esports,Zero,114763,4.1058903996371265,393597

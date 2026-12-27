@@ -1,0 +1,209 @@
+adjacent,option,category,timing,moment,jumps,markets,mean,half_width
+false,1 next slot,5/15-min crypto,1,0,7596,7330,0.0,0.0
+false,1 next slot,5/15-min crypto,1,1,7596,7330,-3.2374554030829636,0.2691862791725216
+false,1 next slot,5/15-min crypto,2,0,150,150,0.0,0.0
+false,1 next slot,5/15-min crypto,2,1,150,150,-10.25633686276085,3.723303948041703
+false,1 next slot,5/15-min crypto,3,0,141,141,0.0,0.0
+false,1 next slot,5/15-min crypto,3,1,141,141,-10.056470150502308,3.921502954864095
+false,1 next slot,Crypto (excl. 5/15 min),1,0,1385,1330,0.0,0.0
+false,1 next slot,Crypto (excl. 5/15 min),1,1,1385,1330,-5.165567785552035,0.9615024363681216
+false,1 next slot,Crypto (excl. 5/15 min),2,0,10,10,0.0,0.0
+false,1 next slot,Crypto (excl. 5/15 min),2,1,10,10,-19.622749342504285,15.039122596506369
+false,1 next slot,Crypto (excl. 5/15 min),3,0,29,26,0.0,0.0
+false,1 next slot,Crypto (excl. 5/15 min),3,1,29,26,-1.794142947310583,5.209507386237284
+false,1 next slot,"Non-sports, non-crypto",1,0,5064,4735,0.0,0.0
+false,1 next slot,"Non-sports, non-crypto",1,1,5064,4735,-5.642974695184237,0.48895915511001176
+false,1 next slot,"Non-sports, non-crypto",2,0,58,58,0.0,0.0
+false,1 next slot,"Non-sports, non-crypto",2,1,58,58,-3.244359904078057,5.008177532626837
+false,1 next slot,"Non-sports, non-crypto",3,0,1616,1544,0.0,0.0
+false,1 next slot,"Non-sports, non-crypto",3,1,1616,1544,-5.615572938507688,1.0199966571378754
+false,1 next slot,Sports & esports,1,0,2935,2873,0.0,0.0
+false,1 next slot,Sports & esports,1,1,2935,2873,-2.583834846729222,0.6460350008387551
+false,1 next slot,Sports & esports,2,0,21,21,0.0,0.0
+false,1 next slot,Sports & esports,2,1,21,21,9.314424485121876,13.399546433368702
+false,1 next slot,Sports & esports,3,0,3084,3045,0.0,0.0
+false,1 next slot,Sports & esports,3,1,3084,3045,-3.9496307319600623,0.6661447441547572
+false,2 next purchases,5/15-min crypto,1,1,61281,46049,0.0,0.0
+false,2 next purchases,5/15-min crypto,1,2,61281,46049,-0.8509517403436652,0.11872273551060528
+false,2 next purchases,5/15-min crypto,1,3,61281,46049,-1.8706221553173068,0.16307722934827165
+false,2 next purchases,5/15-min crypto,2,1,80,80,0.0,0.0
+false,2 next purchases,5/15-min crypto,2,2,80,80,0.76249875,2.8218400953644176
+false,2 next purchases,5/15-min crypto,2,3,80,80,-0.4875024999999999,2.8537007147304965
+false,2 next purchases,5/15-min crypto,3,1,191,164,0.0,0.0
+false,2 next purchases,5/15-min crypto,3,2,191,164,-0.63874554973822,2.8594436956312466
+false,2 next purchases,5/15-min crypto,3,3,191,164,-2.091622513089005,3.135831861891159
+false,2 next purchases,Crypto (excl. 5/15 min),1,1,17805,8824,0.0,0.0
+false,2 next purchases,Crypto (excl. 5/15 min),1,2,17805,8824,0.37993843302443114,0.2090584483919589
+false,2 next purchases,Crypto (excl. 5/15 min),1,3,17805,8824,0.4078237012075268,0.2814971719977383
+false,2 next purchases,Crypto (excl. 5/15 min),2,1,11,11,0.0,0.0
+false,2 next purchases,Crypto (excl. 5/15 min),2,2,11,11,2.181809090909091,2.6927920716208655
+false,2 next purchases,Crypto (excl. 5/15 min),2,3,11,11,-5.1091000000000015,7.268706054913722
+false,2 next purchases,Crypto (excl. 5/15 min),3,1,244,89,0.0,0.0
+false,2 next purchases,Crypto (excl. 5/15 min),3,2,244,89,0.4803266393442621,2.1145823964391037
+false,2 next purchases,Crypto (excl. 5/15 min),3,3,244,89,-0.10655778688524609,2.4104264724559075
+false,2 next purchases,"Non-sports, non-crypto",1,1,107915,46891,0.0,0.0
+false,2 next purchases,"Non-sports, non-crypto",1,2,107915,46891,0.5846448955196165,0.09342461343077627
+false,2 next purchases,"Non-sports, non-crypto",1,3,107915,46891,0.623539312421804,0.11973106492762245
+false,2 next purchases,"Non-sports, non-crypto",2,1,197,197,0.0,0.0
+false,2 next purchases,"Non-sports, non-crypto",2,2,197,197,0.32994873096446675,2.3092809571643365
+false,2 next purchases,"Non-sports, non-crypto",2,3,197,197,0.43959340101522937,3.2290854335228802
+false,2 next purchases,"Non-sports, non-crypto",3,1,12356,5835,0.0,0.0
+false,2 next purchases,"Non-sports, non-crypto",3,2,12356,5835,0.279054855940433,0.3052722312514541
+false,2 next purchases,"Non-sports, non-crypto",3,3,12356,5835,0.17221581417934467,0.4099286442194921
+false,2 next purchases,Sports & esports,1,1,52283,26252,0.0,0.0
+false,2 next purchases,Sports & esports,1,2,52283,26252,0.5018323451217385,0.1274796190060442
+false,2 next purchases,Sports & esports,1,3,52283,26252,0.47365291012374744,0.16459923450897845
+false,2 next purchases,Sports & esports,2,1,64,64,0.0,0.0
+false,2 next purchases,Sports & esports,2,2,64,64,-2.7609328125000006,3.6517280945184702
+false,2 next purchases,Sports & esports,2,3,64,64,-3.554685937500001,4.696207106540526
+false,2 next purchases,Sports & esports,3,1,9790,5754,0.0,0.0
+false,2 next purchases,Sports & esports,3,2,9790,5754,0.08822295199182832,0.36096400031481024
+false,2 next purchases,Sports & esports,3,3,9790,5754,-0.09177726251276826,0.445213443899612
+false,3 fixed times,5/15-min crypto,3,0,14,1,0.0,-nan
+false,3 fixed times,5/15-min crypto,3,60,14,1,0.0,-nan
+false,3 fixed times,5/15-min crypto,3,3600,14,1,0.0,-nan
+false,3 fixed times,5/15-min crypto,3,86400,14,1,-0.007128571428571119,-nan
+false,3 fixed times,Crypto (excl. 5/15 min),1,0,15683,7170,0.0,0.0
+false,3 fixed times,Crypto (excl. 5/15 min),1,60,15683,7170,0.009666505132946503,0.0179506083997248
+false,3 fixed times,Crypto (excl. 5/15 min),1,3600,15683,7170,0.15780136453484653,0.06678944476023238
+false,3 fixed times,Crypto (excl. 5/15 min),1,86400,15683,7170,0.5180642032774351,0.21910312349421643
+false,3 fixed times,Crypto (excl. 5/15 min),2,0,1,1,0.0,-nan
+false,3 fixed times,Crypto (excl. 5/15 min),2,60,1,1,0.0,-nan
+false,3 fixed times,Crypto (excl. 5/15 min),2,3600,1,1,0.0,-nan
+false,3 fixed times,Crypto (excl. 5/15 min),2,86400,1,1,0.0,-nan
+false,3 fixed times,Crypto (excl. 5/15 min),3,0,192,45,0.0,0.0
+false,3 fixed times,Crypto (excl. 5/15 min),3,60,192,45,0.0,0.0
+false,3 fixed times,Crypto (excl. 5/15 min),3,3600,192,45,0.24947916666666667,0.3922533395318591
+false,3 fixed times,Crypto (excl. 5/15 min),3,86400,192,45,1.4984375000000003,2.3533212766051297
+false,3 fixed times,"Non-sports, non-crypto",1,0,104976,44453,0.0,0.0
+false,3 fixed times,"Non-sports, non-crypto",1,60,104976,44453,0.00969459781283341,0.0059120189219994766
+false,3 fixed times,"Non-sports, non-crypto",1,3600,104976,44453,0.18828207780826123,0.02787614506093644
+false,3 fixed times,"Non-sports, non-crypto",1,86400,104976,44453,0.6734429583904821,0.08915541160953447
+false,3 fixed times,"Non-sports, non-crypto",2,0,59,59,0.0,0.0
+false,3 fixed times,"Non-sports, non-crypto",2,60,59,59,0.01694915254237288,0.03321966101694915
+false,3 fixed times,"Non-sports, non-crypto",2,3600,59,59,0.2372881355932201,2.421598027735286
+false,3 fixed times,"Non-sports, non-crypto",2,86400,59,59,2.767798305084745,6.705783982149255
+false,3 fixed times,"Non-sports, non-crypto",3,0,8299,2810,0.0,0.0
+false,3 fixed times,"Non-sports, non-crypto",3,60,8299,2810,0.014073984817447885,0.02229207887158585
+false,3 fixed times,"Non-sports, non-crypto",3,3600,8299,2810,0.24408960115676598,0.13467316400299073
+false,3 fixed times,"Non-sports, non-crypto",3,86400,8299,2810,1.1368115917580448,0.43192220577744567
+false,3 fixed times,Sports & esports,1,0,50906,23250,0.0,0.0
+false,3 fixed times,Sports & esports,1,60,50906,23250,0.009356460927984913,0.006738936631335518
+false,3 fixed times,Sports & esports,1,3600,50906,23250,0.10033001217931092,0.03245142879570915
+false,3 fixed times,Sports & esports,1,86400,50906,23250,0.3634129729304998,0.09687374773769451
+false,3 fixed times,Sports & esports,2,0,22,22,0.0,0.0
+false,3 fixed times,Sports & esports,2,60,22,22,0.0,0.0
+false,3 fixed times,Sports & esports,2,3600,22,22,0.13636363636363635,0.26726727272727274
+false,3 fixed times,Sports & esports,2,86400,22,22,-2.7136363636363643,6.248991846013919
+false,3 fixed times,Sports & esports,3,0,5445,1242,0.0,0.0
+false,3 fixed times,Sports & esports,3,60,5445,1242,0.001193755739210286,0.017822788092785466
+false,3 fixed times,Sports & esports,3,3600,5445,1242,0.1525620385674931,0.09868143383791239
+false,3 fixed times,Sports & esports,3,86400,5445,1242,0.7284479338842974,0.2996682392737783
+true,1 next slot,5/15-min crypto,1,0,172039,113881,0.0,0.0
+true,1 next slot,5/15-min crypto,1,1,172039,113881,-6.5818316668725,0.0671592236359086
+true,1 next slot,5/15-min crypto,2,0,11357,11357,0.0,0.0
+true,1 next slot,5/15-min crypto,2,1,11357,11357,-13.461148046078257,0.38247495795566866
+true,1 next slot,5/15-min crypto,3,0,3344,3025,0.0,0.0
+true,1 next slot,5/15-min crypto,3,1,3344,3025,-9.846374026447984,0.7499076660090576
+true,1 next slot,Crypto (excl. 5/15 min),1,0,20385,17295,0.0,0.0
+true,1 next slot,Crypto (excl. 5/15 min),1,1,20385,17295,-8.332039813682737,0.2698763888327122
+true,1 next slot,Crypto (excl. 5/15 min),2,0,1983,1983,0.0,0.0
+true,1 next slot,Crypto (excl. 5/15 min),2,1,1983,1983,-14.420450471803282,0.9515417142195917
+true,1 next slot,Crypto (excl. 5/15 min),3,0,465,326,0.0,0.0
+true,1 next slot,Crypto (excl. 5/15 min),3,1,465,326,-5.291579119216853,1.6207305753771115
+true,1 next slot,"Non-sports, non-crypto",1,0,25692,16826,0.0,0.0
+true,1 next slot,"Non-sports, non-crypto",1,1,25692,16826,-5.3781117405544725,0.21639623269199615
+true,1 next slot,"Non-sports, non-crypto",2,0,765,765,0.0,0.0
+true,1 next slot,"Non-sports, non-crypto",2,1,765,765,-9.211249676093102,1.5354619104683087
+true,1 next slot,"Non-sports, non-crypto",3,0,19005,12571,0.0,0.0
+true,1 next slot,"Non-sports, non-crypto",3,1,19005,12571,-6.2512787237133125,0.26479795092080793
+true,1 next slot,Sports & esports,1,0,44336,34491,0.0,0.0
+true,1 next slot,Sports & esports,1,1,44336,34491,-5.761589057424251,0.1846080042170389
+true,1 next slot,Sports & esports,2,0,118,118,0.0,0.0
+true,1 next slot,Sports & esports,2,1,118,118,-6.0040639796797945,4.324651201562931
+true,1 next slot,Sports & esports,3,0,42800,36491,0.0,0.0
+true,1 next slot,Sports & esports,3,1,42800,36491,-6.895659076044949,0.20282572747050376
+true,2 next purchases,5/15-min crypto,1,1,306493,186635,0.0,0.0
+true,2 next purchases,5/15-min crypto,1,2,306493,186635,-0.5185496631244386,0.040621940641921817
+true,2 next purchases,5/15-min crypto,1,3,306493,186635,-1.0712497469762694,0.05551584079297494
+true,2 next purchases,5/15-min crypto,2,1,6999,6999,0.0,0.0
+true,2 next purchases,5/15-min crypto,2,2,6999,6999,-0.5207597942563221,0.2416201356771591
+true,2 next purchases,5/15-min crypto,2,3,6999,6999,-1.1776394770681524,0.29474170228098895
+true,2 next purchases,5/15-min crypto,3,1,1801,1512,0.0,0.0
+true,2 next purchases,5/15-min crypto,3,2,1801,1512,0.1253194336479732,0.949023224627315
+true,2 next purchases,5/15-min crypto,3,3,1801,1512,-0.9546915602443087,0.9925924759908112
+true,2 next purchases,Crypto (excl. 5/15 min),1,1,28656,21419,0.0,0.0
+true,2 next purchases,Crypto (excl. 5/15 min),1,2,28656,21419,0.09021854410943597,0.1157441694470677
+true,2 next purchases,Crypto (excl. 5/15 min),1,3,28656,21419,-0.009177781267448216,0.15211923097647284
+true,2 next purchases,Crypto (excl. 5/15 min),2,1,515,515,0.0,0.0
+true,2 next purchases,Crypto (excl. 5/15 min),2,2,515,515,-0.45223242718446616,0.5516091055749717
+true,2 next purchases,Crypto (excl. 5/15 min),2,3,515,515,-0.30970893203883504,0.876976498290448
+true,2 next purchases,Crypto (excl. 5/15 min),3,1,528,351,0.0,0.0
+true,2 next purchases,Crypto (excl. 5/15 min),3,2,528,351,1.2172348484848483,0.8857560991087078
+true,2 next purchases,Crypto (excl. 5/15 min),3,3,528,351,0.9672354166666672,1.3690319729541416
+true,2 next purchases,"Non-sports, non-crypto",1,1,68952,39295,0.0,0.0
+true,2 next purchases,"Non-sports, non-crypto",1,2,68952,39295,0.4331434621185755,0.08908624626531073
+true,2 next purchases,"Non-sports, non-crypto",1,3,68952,39295,0.5123028759136696,0.11650721036065634
+true,2 next purchases,"Non-sports, non-crypto",2,1,1042,1042,0.0,0.0
+true,2 next purchases,"Non-sports, non-crypto",2,2,1042,1042,0.19539385796545103,0.7279524630167401
+true,2 next purchases,"Non-sports, non-crypto",2,3,1042,1042,0.008253550863723742,0.97361582196995
+true,2 next purchases,"Non-sports, non-crypto",3,1,30239,16693,0.0,0.0
+true,2 next purchases,"Non-sports, non-crypto",3,2,30239,16693,0.32353252422368567,0.14030692780717907
+true,2 next purchases,"Non-sports, non-crypto",3,3,30239,16693,0.3641324084791243,0.18751638165457815
+true,2 next purchases,Sports & esports,1,1,57144,40921,0.0,0.0
+true,2 next purchases,Sports & esports,1,2,57144,40921,0.20699637057259035,0.08940856438991568
+true,2 next purchases,Sports & esports,1,3,57144,40921,0.0880583280834371,0.11655945398041984
+true,2 next purchases,Sports & esports,2,1,155,155,0.0,0.0
+true,2 next purchases,Sports & esports,2,2,155,155,1.575481935483871,2.5183232204753963
+true,2 next purchases,Sports & esports,2,3,155,155,0.9270974193548382,3.272978318843864
+true,2 next purchases,Sports & esports,3,1,51561,42263,0.0,0.0
+true,2 next purchases,Sports & esports,3,2,51561,42263,-0.3166345842788107,0.10689449153015979
+true,2 next purchases,Sports & esports,3,3,51561,42263,-0.8389325381587192,0.14559879228749023
+true,3 fixed times,5/15-min crypto,1,0,10,7,0.0,0.0
+true,3 fixed times,5/15-min crypto,1,60,10,7,-1.7900000000000005,2.270423676070079
+true,3 fixed times,5/15-min crypto,1,3600,10,7,-10.530000000000001,10.979850735456203
+true,3 fixed times,5/15-min crypto,1,86400,10,7,-10.500010000000001,10.98747472003814
+true,3 fixed times,5/15-min crypto,2,0,1,1,0.0,-nan
+true,3 fixed times,5/15-min crypto,2,60,1,1,0.0,-nan
+true,3 fixed times,5/15-min crypto,2,3600,1,1,0.0,-nan
+true,3 fixed times,5/15-min crypto,2,86400,1,1,0.0,-nan
+true,3 fixed times,5/15-min crypto,3,0,2,1,0.0,-nan
+true,3 fixed times,5/15-min crypto,3,60,2,1,0.0,-nan
+true,3 fixed times,5/15-min crypto,3,3600,2,1,0.0,-nan
+true,3 fixed times,5/15-min crypto,3,86400,2,1,0.1998999999999973,-nan
+true,3 fixed times,Crypto (excl. 5/15 min),1,0,4574,2727,0.0,0.0
+true,3 fixed times,Crypto (excl. 5/15 min),1,60,4574,2727,0.05596853957149102,0.04548382378004986
+true,3 fixed times,Crypto (excl. 5/15 min),1,3600,4574,2727,0.7052470048097943,0.25562812038252497
+true,3 fixed times,Crypto (excl. 5/15 min),1,86400,4574,2727,2.4678400306077872,0.6595704533461001
+true,3 fixed times,Crypto (excl. 5/15 min),2,0,9,9,0.0,0.0
+true,3 fixed times,Crypto (excl. 5/15 min),2,60,9,9,4.499999999999999,22.15963786539428
+true,3 fixed times,Crypto (excl. 5/15 min),2,3600,9,9,5.877777777777777,21.090571564807263
+true,3 fixed times,Crypto (excl. 5/15 min),2,86400,9,9,14.533333333333335,20.214025919675183
+true,3 fixed times,Crypto (excl. 5/15 min),3,0,65,32,0.0,0.0
+true,3 fixed times,Crypto (excl. 5/15 min),3,60,65,32,1.538461538505778e-06,2.9860929431298006e-06
+true,3 fixed times,Crypto (excl. 5/15 min),3,3600,65,32,0.35692307692307734,2.1582187096907655
+true,3 fixed times,Crypto (excl. 5/15 min),3,86400,65,32,2.6600015384615396,4.751094571044525
+true,3 fixed times,"Non-sports, non-crypto",1,0,35516,21861,0.0,0.0
+true,3 fixed times,"Non-sports, non-crypto",1,60,35516,21861,0.026258584863160253,0.014989627321078476
+true,3 fixed times,"Non-sports, non-crypto",1,3600,35516,21861,0.7102320728685674,0.08594107251939896
+true,3 fixed times,"Non-sports, non-crypto",1,86400,35516,21861,1.9835033928370207,0.21653758210034085
+true,3 fixed times,"Non-sports, non-crypto",2,0,56,56,0.0,0.0
+true,3 fixed times,"Non-sports, non-crypto",2,60,56,56,-0.11607142857142848,0.16373668235166514
+true,3 fixed times,"Non-sports, non-crypto",2,3600,56,56,1.6160714285714288,4.77513646103124
+true,3 fixed times,"Non-sports, non-crypto",2,86400,56,56,-2.803569642857142,7.790344142896399
+true,3 fixed times,"Non-sports, non-crypto",3,0,4505,1959,0.0,0.0
+true,3 fixed times,"Non-sports, non-crypto",3,60,4505,1959,0.025993340732519417,0.07906384191802976
+true,3 fixed times,"Non-sports, non-crypto",3,3600,4505,1959,0.9740291897891227,0.3941812858225254
+true,3 fixed times,"Non-sports, non-crypto",3,86400,4505,1959,3.6898115427303058,0.7959591702486907
+true,3 fixed times,Sports & esports,1,0,9958,6632,0.0,0.0
+true,3 fixed times,Sports & esports,1,60,9958,6632,0.04788110062261498,0.03031100411566496
+true,3 fixed times,Sports & esports,1,3600,9958,6632,0.40339416549507945,0.14588430501076752
+true,3 fixed times,Sports & esports,1,86400,9958,6632,1.1601326270335421,0.3374092912762774
+true,3 fixed times,Sports & esports,2,0,8,8,0.0,0.0
+true,3 fixed times,Sports & esports,2,60,8,8,0.0,0.0
+true,3 fixed times,Sports & esports,2,3600,8,8,5.5625,11.912527603183392
+true,3 fixed times,Sports & esports,2,86400,8,8,3.4374999999999996,14.348877806548337
+true,3 fixed times,Sports & esports,3,0,1149,552,0.0,0.0
+true,3 fixed times,Sports & esports,3,60,1149,552,-0.006353263707571801,0.040032667982303115
+true,3 fixed times,Sports & esports,3,3600,1149,552,0.24638825065274148,0.652850614105454
+true,3 fixed times,Sports & esports,3,86400,1149,552,1.7801564838990425,1.199957717774411

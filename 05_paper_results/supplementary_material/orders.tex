@@ -1,0 +1,53 @@
+\section*{What order hashes reveal}
+From 5 October through 27 November 2026, we checked maker and taker identifiers for 115,156,571 fills against settlement logs. Both identifiers agreed throughout. Separate token checks found 921 asset mismatches and 97 direction discrepancies. We retain the recorded market assignments. We group each wallet's fills by market and order hash. Total observed size excludes any unfilled quantity and executions outside the archive.
+
+\begin{table}[!ht]\centering\small
+\caption{Successive opposite orders of equal observed size. Each order took liquidity at least once. The last row excludes overlapping and mixed-direction pairs.}
+\begin{tabular}{@{}lrrr@{}}\toprule
+Fills included&Pairs&Shared counterparty&Rate (\%)\\\midrule
+Taker only&3,627,219&348,953&9.62\\
+Both roles&3,648,575&347,985&9.54\\
+Both roles, unambiguous&3,646,056&347,838&9.54\\\bottomrule
+\end{tabular}\end{table}
+
+Among 64,609,819 orders observed taking liquidity, 1,042,362 also supplied it. Using taker fills alone, 204,771 reversal pairs had the same sole maker and 1,258,116 had multiple makers on at least one order. Excluding eight mixed-direction pairs leaves 348,950 of 3,627,211 with a shared maker.
+
+\subsection*{Additional fills on the same order}
+We separately examine orders with a circular fill. A qualifying counterparty has no recorded participation in any circular return under the corresponding rule over the full paper history through 27 November. This retrospective test identifies wallets. It cannot establish independent ownership.
+
+\begin{table}[!ht]\centering\scriptsize
+\caption{Orders filled by a qualifying wallet. Timing columns can overlap. The last column requires a settlement distinct from every leg.}
+\begin{tabular}{@{}llrrrrrr@{}}\toprule
+Rule&Role&Orders&Any&Before&Between&After&Between, distinct\\\midrule
+1\%&Maker&7,107,546&79,219&19,584&42,016&21,656&42,016\\
+1\%&Taker&4,719,254&66,860&20,159&37,635&17,059&971\\
+Exact&Maker&6,318,956&79,430&18,624&40,709&22,242&40,709\\
+Exact&Taker&4,126,186&70,768&21,316&39,447&18,660&1,063\\\bottomrule
+\end{tabular}\end{table}
+
+Timing requires a linked fill whose position holds for every admissible reconstruction containing the selected circular fill. An order can qualify in both roles. Under the inclusive rule, timing remains unresolved for 686 maker and 322 taker orders. Timestamp groups matched the hash grouping exactly in 95.57\% of maker and 96.12\% of taker validation groups. Among positive timestamp groups, 81.51\% and 95.15\%, respectively, had supporting hash evidence.
+\clearpage
+\section*{Exposure after all observed fills}
+We link both order hashes from each leg to all their observed fills in that market, counting each physical fill once per combination. We sum signed changes in first-outcome shares for each participant and for the group. The tolerance is 1\% of the original mean leg size. This calculation omits cash, fees, initial inventory and unrelated orders.
+
+We reconstruct 33,208,294 combinations and exclude 13 involving ambiguous identifiers. Combinations can reuse fills. Within this window 14,094 of 7,502,215 flagged fills could not be placed in a reconstructed combination. The results describe reconstructed combinations and cannot estimate the success rate of attempted wash trades.
+
+\begin{table}[!ht]\centering\small
+\caption{Combinations restoring exposure within tolerance. The last three rows divide the sample with outside fills by intervening market activity.}
+\begin{tabular}{@{}lrrr@{}}\toprule
+Linked orders & Combinations & Every wallet & Group\\\midrule
+All &33,208,281&2,181,296&6,703,761\\
+Internal fills only&6,020,573&1,591,929&6,020,573\\
+Any outside fill&27,187,708&589,367&683,188\\\midrule
+No independent trade&7,325,675&30,649&33,280\\
+Price not reached&2,480,535&36,963&48,032\\
+Price reached&17,381,498&521,755&601,876\\\bottomrule
+\end{tabular}\end{table}
+
+Every wallet returned within tolerance in 6.57\% of combinations. Group exposure returned in 20.19\%, largely because internal transfers cancel mechanically. At zero tolerance the counts were 1,763,297 and 6,446,651, respectively. An outside wallet filled a linked order between legs in 22,812,342 combinations. This broader definition includes wallets that participated in circular returns elsewhere.
+
+\subsection*{Price and volume around the return}
+An independent execution involves none of the participants. We record whether such a trade reached the opening price in the relevant direction between legs. Of 683,188 group restorations with outside fills, 601,876 had this evidence. In that subset the median intervening independent volume was 6,542 shares. Low volume or an unreached price therefore cannot account for most of these restorations.
+
+In 24,478,485 combinations with independent trades on both sides and an opening price different from the preceding price, the first independent trade after closing returned to the preceding price in 4.34\% of cases. It was closer to that price than to the opening price in 42.32\%, including overshoots. Settlement records leave quote availability, cancellations and queue position unobserved.
+\clearpage

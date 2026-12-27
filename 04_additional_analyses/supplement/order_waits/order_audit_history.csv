@@ -1,0 +1,6 @@
+criterion,orders_of_885,additional_wallets_of_1047,order_wallet_pairs,executed_shares,total_order_pct,total_share_pct
+any,571,1047,1808,104895.202245,64.52,94.30
+pair_1pct,316,786,956,72259.289803,35.71,64.96
+global_1pct,91,126,130,13887.794464,10.28,12.49
+pair_exact,334,825,1019,72968.121758,37.74,65.60
+global_exact,123,170,183,14466.111637,13.90,13.01

@@ -1,0 +1,55 @@
+each_counts_once,criterion,size,n,pct
+trade,before: 1+ other wallets on each side,all,22540184,71.19457853582739
+trade,before: 1+ other wallets on each side,only 0.02,2001834,40.97892232822502
+trade,before: 1+ other wallets on each side,without 0.02,20538350,74.13964120778932
+trade,before: 10+ other wallets on each side,all,22540184,30.749624759052544
+trade,before: 10+ other wallets on each side,only 0.02,2001834,5.342750697610291
+trade,before: 10+ other wallets on each side,without 0.02,20538350,33.22598456059031
+trade,"rebate, same market, closing day",all,22540184,92.31784886937923
+trade,"rebate, same market, closing day",only 0.02,2001834,99.81332118447384
+trade,"rebate, same market, closing day",without 0.02,20538350,91.58727940657356
+trade,"rebate, same market, closing day + both sides",all,22540184,85.64545879483504
+trade,"rebate, same market, closing day + both sides",only 0.02,2001834,69.72511207222976
+trade,"rebate, same market, closing day + both sides",without 0.02,20538350,87.19718477871884
+trade,"rebate, same market, closing day + both sides before",all,22540184,68.3755021698137
+trade,"rebate, same market, closing day + both sides before",only 0.02,2001834,40.93391360122767
+trade,"rebate, same market, closing day + both sides before",without 0.02,20538350,71.05018173319668
+trade,same_maker,all,22540184,96.07705953065867
+trade,same_maker,only 0.02,2001834,99.98801099391858
+trade,same_maker,without 0.02,20538350,95.69586651313274
+trade,whole period: 1+ other wallets on each side,all,22540184,89.02756073331078
+trade,whole period: 1+ other wallets on each side,only 0.02,2001834,69.81592879329655
+trade,whole period: 1+ other wallets on each side,without 0.02,20538350,90.90008204164404
+trade,whole period: 10+ other wallets on each side,all,22540184,60.30791496644393
+trade,whole period: 10+ other wallets on each side,only 0.02,2001834,16.37523391050407
+trade,whole period: 10+ other wallets on each side,without 0.02,20538350,64.58995002032782
+trade,whole period: neither wallet on both sides,all,22540184,6.5088377273229
+trade,whole period: neither wallet on both sides,only 0.02,2001834,30.183571664783393
+trade,whole period: neither wallet on both sides,without 0.02,20538350,4.201306336682353
+wallet pair,before: 1+ other wallets on each side,all,1775661,66.46788600731547
+wallet pair,before: 1+ other wallets on each side,only 0.02,3770,38.80687694095388
+wallet pair,before: 1+ other wallets on each side,without 0.02,1773430,66.51677713801939
+wallet pair,before: 10+ other wallets on each side,all,1775661,29.433285934152075
+wallet pair,before: 10+ other wallets on each side,only 0.02,3770,11.479180949193703
+wallet pair,before: 10+ other wallets on each side,without 0.02,1773430,29.46379779548311
+wallet pair,"rebate, same market, closing day",all,1775661,88.67942132070318
+wallet pair,"rebate, same market, closing day",only 0.02,3770,97.69271822221589
+wallet pair,"rebate, same market, closing day",without 0.02,1773430,88.66680109085765
+wallet pair,"rebate, same market, closing day + both sides",all,1775661,81.02305787579465
+wallet pair,"rebate, same market, closing day + both sides",only 0.02,3770,84.7394652881629
+wallet pair,"rebate, same market, closing day + both sides",without 0.02,1773430,81.01838826488301
+wallet pair,"rebate, same market, closing day + both sides before",all,1775661,62.13728890828701
+wallet pair,"rebate, same market, closing day + both sides before",only 0.02,3770,37.04172838911466
+wallet pair,"rebate, same market, closing day + both sides before",without 0.02,1773430,62.181908853499635
+wallet pair,same_maker,all,1775661,94.72672260655305
+wallet pair,same_maker,only 0.02,3770,99.81432360742706
+wallet pair,same_maker,without 0.02,1773430,94.72018277520458
+wallet pair,whole period: 1+ other wallets on each side,all,1775661,86.41852429120507
+wallet pair,whole period: 1+ other wallets on each side,only 0.02,3770,86.79223930149014
+wallet pair,whole period: 1+ other wallets on each side,without 0.02,1773430,86.4192159687161
+wallet pair,whole period: 10+ other wallets on each side,all,1775661,57.66899527387267
+wallet pair,whole period: 10+ other wallets on each side,only 0.02,3770,28.871226148490493
+wallet pair,whole period: 10+ other wallets on each side,without 0.02,1773430,57.7183396903031
+wallet pair,whole period: neither wallet on both sides,all,1775661,7.699552304650749
+wallet pair,whole period: neither wallet on both sides,only 0.02,3770,13.075134703814872
+wallet pair,whole period: neither wallet on both sides,without 0.02,1773430,7.691497165300898

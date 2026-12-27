@@ -1,0 +1,5 @@
+reach,gt,n,usd,shares,seconds_open,prior_pp,distance_pp
+not reached,false,2432503,17.94,40.08772,1462.0,1.7485,1.0
+not reached,true,48032,154.43,349.21196,303.0,6.6694,2.0
+price reached,false,16779622,5512.9,11105.0137565,1455.0,4.9036,2.0
+price reached,true,601876,3209.575,6541.5619835,156.0,4.3632,2.0

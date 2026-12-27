@@ -1,0 +1,29 @@
+\begin{table}[t]\centering\scriptsize\renewcommand{\arraystretch}{0.882}
+\caption{Forecast accuracy at jumps and correction of earlier errors associated with circular trades.}
+\label{tab:wash-check}
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}\toprule
+& & & \multicolumn{3}{c}{Mean Brier score} \\
+\cmidrule(l){4-6}
+Circular trades & Jumps & Improved (\%) & Before jump & At jump & $\Delta B$ \\ \midrule
+\multicolumn{6}{@{}l}{\textbf{A. Did jumps improve forecasts less often with a circular return in the jump slot?}} \\
+Detected & 837,206 & 72.05 & 0.26971 & 0.17037 & $-0.09934$ \\
+None detected & 1,882,841 & 77.07 & 0.23880 & 0.12884 & $-0.10996$ \\
+\midrule
+\multicolumn{6}{@{}l}{\textbf{B. Did jumps correct pricing errors from circular trades in the preceding slot?}} \\
+Included & 251,581 & 86.78 & 0.19815 & 0.08454 & $-0.11361$ \\
+Removed & 251,581 & 86.49 & 0.19584 & 0.08454 & $-0.11131$ \\
+\midrule
+\multicolumn{3}{@{}l}{Effect of circular trades on preceding forecast} & Jumps & Improved & Improved (\%) \\ \midrule
+\multicolumn{3}{@{}l}{Worsened} & 142,408 & 126,195 & 88.62 \\
+\multicolumn{3}{@{}l}{Improved} & 100,974 & 86,225 & 85.39 \\
+\multicolumn{3}{@{}l}{Unchanged} & 8,199 & 5,908 & 72.06 \\
+\midrule
+\multicolumn{6}{@{}l}{\textbf{C. Did the jump still meet its threshold after removing the earlier circular trades?}} \\
+\multicolumn{3}{@{}l}{Recalculated price change} & Jumps & \multicolumn{2}{r@{}}{Share (\%)} \\ \midrule
+\multicolumn{3}{@{}l}{Met threshold in original direction} & 236,535 & \multicolumn{2}{r@{}}{94.02} \\
+\multicolumn{3}{@{}l}{Fell below threshold} & 14,956 & \multicolumn{2}{r@{}}{5.94} \\
+\multicolumn{3}{@{}l}{Met threshold in opposite direction} & 90 & \multicolumn{2}{r@{}}{0.04} \\
+\bottomrule
+\end{tabular*}
+\end{table}

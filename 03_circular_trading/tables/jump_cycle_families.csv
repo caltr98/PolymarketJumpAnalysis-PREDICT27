@@ -1,0 +1,41 @@
+category,rule,family,anchorable_jumps,jumps_with_family,anchored_cycle_occurrences,same_token_occurrences,complementary_occurrences,mixed_occurrences,unknown_token_occurrences
+5/15-min crypto,exact,self_match,1285857,0,0,0,0,0,0
+5/15-min crypto,exact,split_three_return,1285857,127747,11900933,68169,11030383,802381,0
+5/15-min crypto,exact,three_wallet_triangle,1285857,6564,57930,22192,35738,0,0
+5/15-min crypto,exact,two_execution_return,1285857,487475,26971210,241683,18610333,8119194,0
+5/15-min crypto,tol1pct,self_match,1285857,0,0,0,0,0,0
+5/15-min crypto,tol1pct,split_three_return,1285857,168671,18181337,86749,17102078,992510,0
+5/15-min crypto,tol1pct,three_wallet_triangle,1285857,7190,62735,24085,38650,0,0
+5/15-min crypto,tol1pct,two_execution_return,1285857,501286,27739954,249544,19307935,8182475,0
+All,exact,self_match,2720047,45,78,29,49,0,0
+All,exact,split_three_return,2720047,244939,559455331,4285341,512922830,42247160,0
+All,exact,three_wallet_triangle,2720047,20627,562982765,558168526,4814239,0,0
+All,exact,two_execution_return,2720047,769114,102775090,7023032,77818066,17933992,0
+All,tol1pct,self_match,2720047,45,78,29,49,0,0
+All,tol1pct,split_three_return,2720047,316866,820741100,7316966,761179901,52244233,0
+All,tol1pct,three_wallet_triangle,2720047,22659,563137511,558293932,4843579,0,0
+All,tol1pct,two_execution_return,2720047,814955,105821489,7109907,80496364,18215218,0
+Crypto (excl. 5/15 min),exact,self_match,163871,0,0,0,0,0,0
+Crypto (excl. 5/15 min),exact,split_three_return,163871,43967,535429325,3223620,491821083,40384622,0
+Crypto (excl. 5/15 min),exact,three_wallet_triangle,163871,7484,558314132,553639716,4674416,0,0
+Crypto (excl. 5/15 min),exact,two_execution_return,163871,70375,66499535,6384379,50983094,9132062,0
+Crypto (excl. 5/15 min),tol1pct,self_match,163871,0,0,0,0,0,0
+Crypto (excl. 5/15 min),tol1pct,split_three_return,163871,50307,782406631,5789125,726767109,49850397,0
+Crypto (excl. 5/15 min),tol1pct,three_wallet_triangle,163871,7942,558429008,553741090,4687918,0,0
+Crypto (excl. 5/15 min),tol1pct,two_execution_return,163871,74061,67941113,6437767,52192150,9311196,0
+"Non-sports, non-crypto",exact,self_match,347309,45,78,29,49,0,0
+"Non-sports, non-crypto",exact,split_three_return,347309,8957,4797727,314318,3909484,573925,0
+"Non-sports, non-crypto",exact,three_wallet_triangle,347309,2084,338417,287889,50528,0,0
+"Non-sports, non-crypto",exact,two_execution_return,347309,47956,1106583,191160,844658,70765,0
+"Non-sports, non-crypto",tol1pct,self_match,347309,45,78,29,49,0,0
+"Non-sports, non-crypto",tol1pct,split_three_return,347309,12615,6857392,622548,5519973,714871,0
+"Non-sports, non-crypto",tol1pct,three_wallet_triangle,347309,2550,370537,308380,62157,0,0
+"Non-sports, non-crypto",tol1pct,two_execution_return,347309,53887,1277690,201235,998848,77607,0
+Sports & esports,exact,self_match,923010,0,0,0,0,0,0
+Sports & esports,exact,split_three_return,923010,64268,7327346,679234,6161880,486232,0
+Sports & esports,exact,three_wallet_triangle,923010,4495,4272286,4218729,53557,0,0
+Sports & esports,exact,two_execution_return,923010,163308,8197762,205810,7379981,611971,0
+Sports & esports,tol1pct,self_match,923010,0,0,0,0,0,0
+Sports & esports,tol1pct,split_three_return,923010,85273,13295740,818544,11790741,686455,0
+Sports & esports,tol1pct,three_wallet_triangle,923010,4977,4275231,4220377,54854,0,0
+Sports & esports,tol1pct,two_execution_return,923010,185721,8862732,221361,7997431,643940,0

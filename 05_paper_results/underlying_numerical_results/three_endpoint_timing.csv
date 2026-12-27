@@ -1,0 +1,101 @@
+category,rule,pattern,jumps,preceding_flagged,jump_flagged,post_flagged,with_later_slot,with_classifiable_later_slot
+5/15-min crypto,exact,000,589360,0,0,0,589360,589360
+5/15-min crypto,exact,001,44986,0,0,44986,44986,44986
+5/15-min crypto,exact,010,70136,0,70136,0,70136,70136
+5/15-min crypto,exact,011,68247,0,68247,68247,68247,68247
+5/15-min crypto,exact,100,74577,74577,0,0,74577,74577
+5/15-min crypto,exact,101,33326,33326,0,33326,33326,33326
+5/15-min crypto,exact,110,90384,90384,90384,0,90384,90384
+5/15-min crypto,exact,111,257221,257221,257221,257221,257221,257221
+5/15-min crypto,exact,No later slot,57618,18951,6374,,0,0
+5/15-min crypto,exact,Unclassified,4,0,0,0,4,3
+5/15-min crypto,tol1pct,000,567545,0,0,0,567545,567545
+5/15-min crypto,tol1pct,001,47374,0,0,47374,47374,47374
+5/15-min crypto,tol1pct,010,71795,0,71795,0,71795,71795
+5/15-min crypto,tol1pct,011,69771,0,69771,69771,69771,69771
+5/15-min crypto,tol1pct,100,76790,76790,0,0,76790,76790
+5/15-min crypto,tol1pct,101,34240,34240,0,34240,34240,34240
+5/15-min crypto,tol1pct,110,92253,92253,92253,0,92253,92253
+5/15-min crypto,tol1pct,111,268469,268469,268469,268469,268469,268469
+5/15-min crypto,tol1pct,No later slot,57618,19899,6873,,0,0
+5/15-min crypto,tol1pct,Unclassified,4,0,0,0,4,3
+All,exact,000,1302594,0,0,0,1302594,1302594
+All,exact,001,75091,0,0,75091,75091,75091
+All,exact,010,114560,0,114560,0,114560,114560
+All,exact,011,111224,0,111224,111224,111224,111224
+All,exact,100,176123,176123,0,0,176123,176123
+All,exact,101,47061,47061,0,47061,47061,47061
+All,exact,110,204088,204088,204088,0,204088,204088
+All,exact,111,329817,329817,329817,329817,329817,329817
+All,exact,No later slot,359485,67022,23593,,0,0
+All,exact,Unclassified,9,0,0,0,9,8
+All,tol1pct,000,1231389,0,0,0,1231389,1231389
+All,tol1pct,001,81750,0,0,81750,81750,81750
+All,tol1pct,010,121828,0,121828,0,121828,121828
+All,tol1pct,011,117474,0,117474,117474,117474,117474
+All,tol1pct,100,187781,187781,0,0,187781,187781
+All,tol1pct,101,50313,50313,0,50313,50313,50313
+All,tol1pct,110,217432,217432,217432,0,217432,217432
+All,tol1pct,111,352591,352591,352591,352591,352591,352591
+All,tol1pct,No later slot,359485,75897,27881,,0,0
+All,tol1pct,Unclassified,9,0,0,0,9,8
+Crypto (excl. 5/15 min),exact,000,40511,0,0,0,40511,40511
+Crypto (excl. 5/15 min),exact,001,2978,0,0,2978,2978,2978
+Crypto (excl. 5/15 min),exact,010,5683,0,5683,0,5683,5683
+Crypto (excl. 5/15 min),exact,011,14986,0,14986,14986,14986,14986
+Crypto (excl. 5/15 min),exact,100,18148,18148,0,0,18148,18148
+Crypto (excl. 5/15 min),exact,101,1464,1464,0,1464,1464,1464
+Crypto (excl. 5/15 min),exact,110,33964,33964,33964,0,33964,33964
+Crypto (excl. 5/15 min),exact,111,12168,12168,12168,12168,12168,12168
+Crypto (excl. 5/15 min),exact,No later slot,33969,15111,5105,,0,0
+Crypto (excl. 5/15 min),exact,Unclassified,1,0,,0,1,1
+Crypto (excl. 5/15 min),tol1pct,000,35945,0,0,0,35945,35945
+Crypto (excl. 5/15 min),tol1pct,001,3356,0,0,3356,3356,3356
+Crypto (excl. 5/15 min),tol1pct,010,5898,0,5898,0,5898,5898
+Crypto (excl. 5/15 min),tol1pct,011,15410,0,15410,15410,15410,15410
+Crypto (excl. 5/15 min),tol1pct,100,18224,18224,0,0,18224,18224
+Crypto (excl. 5/15 min),tol1pct,101,1823,1823,0,1823,1823,1823
+Crypto (excl. 5/15 min),tol1pct,110,34988,34988,34988,0,34988,34988
+Crypto (excl. 5/15 min),tol1pct,111,14258,14258,14258,14258,14258,14258
+Crypto (excl. 5/15 min),tol1pct,No later slot,33969,16139,5673,,0,0
+Crypto (excl. 5/15 min),tol1pct,Unclassified,1,0,,0,1,1
+"Non-sports, non-crypto",exact,000,245624,0,0,0,245624,245624
+"Non-sports, non-crypto",exact,001,13126,0,0,13126,13126,13126
+"Non-sports, non-crypto",exact,010,15503,0,15503,0,15503,15503
+"Non-sports, non-crypto",exact,011,9093,0,9093,9093,9093,9093
+"Non-sports, non-crypto",exact,100,21264,21264,0,0,21264,21264
+"Non-sports, non-crypto",exact,101,5093,5093,0,5093,5093,5093
+"Non-sports, non-crypto",exact,110,12846,12846,12846,0,12846,12846
+"Non-sports, non-crypto",exact,111,12740,12740,12740,12740,12740,12740
+"Non-sports, non-crypto",exact,No later slot,12019,1161,356,,0,0
+"Non-sports, non-crypto",exact,Unclassified,2,0,0,0,2,2
+"Non-sports, non-crypto",tol1pct,000,233540,0,0,0,233540,233540
+"Non-sports, non-crypto",tol1pct,001,14909,0,0,14909,14909,14909
+"Non-sports, non-crypto",tol1pct,010,17551,0,17551,0,17551,17551
+"Non-sports, non-crypto",tol1pct,011,10344,0,10344,10344,10344,10344
+"Non-sports, non-crypto",tol1pct,100,23750,23750,0,0,23750,23750
+"Non-sports, non-crypto",tol1pct,101,5894,5894,0,5894,5894,5894
+"Non-sports, non-crypto",tol1pct,110,14600,14600,14600,0,14600,14600
+"Non-sports, non-crypto",tol1pct,111,14701,14701,14701,14701,14701,14701
+"Non-sports, non-crypto",tol1pct,No later slot,12019,1336,407,,0,0
+"Non-sports, non-crypto",tol1pct,Unclassified,2,0,0,0,2,2
+Sports & esports,exact,000,427099,0,0,0,427099,427099
+Sports & esports,exact,001,14001,0,0,14001,14001,14001
+Sports & esports,exact,010,23238,0,23238,0,23238,23238
+Sports & esports,exact,011,18898,0,18898,18898,18898,18898
+Sports & esports,exact,100,62134,62134,0,0,62134,62134
+Sports & esports,exact,101,7178,7178,0,7178,7178,7178
+Sports & esports,exact,110,66894,66894,66894,0,66894,66894
+Sports & esports,exact,111,47688,47688,47688,47688,47688,47688
+Sports & esports,exact,No later slot,255879,31799,11758,,0,0
+Sports & esports,exact,Unclassified,2,0,0,0,2,2
+Sports & esports,tol1pct,000,394359,0,0,0,394359,394359
+Sports & esports,tol1pct,001,16111,0,0,16111,16111,16111
+Sports & esports,tol1pct,010,26584,0,26584,0,26584,26584
+Sports & esports,tol1pct,011,21949,0,21949,21949,21949,21949
+Sports & esports,tol1pct,100,69017,69017,0,0,69017,69017
+Sports & esports,tol1pct,101,8356,8356,0,8356,8356,8356
+Sports & esports,tol1pct,110,75591,75591,75591,0,75591,75591
+Sports & esports,tol1pct,111,55163,55163,55163,55163,55163,55163
+Sports & esports,tol1pct,No later slot,255879,38523,14928,,0,0
+Sports & esports,tol1pct,Unclassified,2,0,0,0,2,2

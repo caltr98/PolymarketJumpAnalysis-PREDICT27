@@ -1,0 +1,45 @@
+\clearpage
+\section*{Sensitivity to slot width and jump threshold}
+For each of three groups, we recompute dollar-weighted prices in three sets of non-overlapping UTC slots. For each width, we compare consecutive occupied slots and apply three absolute price-change thresholds. The general group excludes markets tagged 5m or 15m. The latter tag also covers gold, silver, oil and natural gas contracts. Changing the width also changes the time at which the jump can first be identified.
+
+\begin{table}[!ht]\centering\scriptsize
+\caption{Forecasts and gross gains across 27 settings. Bold rows use the paper's rules. Each gain prices one share at the first qualifying purchase at or after an adjacent jump's close. Brackets give 95\% intervals clustered by market.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrrr@{}}\toprule
+Width (s)&Cutoff (pp)&Jumps&Improved (\%)&Mean $\Delta B$&Entries&Gain (cents)\\\midrule
+\multicolumn{7}{@{}l}{\textbf{General markets}}\\
+900&12&2,370,419&72.64&$-0.0826$&698,177&$-0.43$ [$-0.51$, $-0.35$]\\
+900&17&1,570,359&76.00&$-0.1145$&392,057&$-0.57$ [$-0.67$, $-0.47$]\\
+900&22&1,102,647&78.66&$-0.1475$&227,860&$-0.74$ [$-0.88$, $-0.61$]\\
+1800&12&2,070,198&75.40&$-0.0939$&556,881&$-0.49$ [$-0.58$, $-0.40$]\\
+\bfseries 1800&\bfseries 17&\bfseries 1,434,193&\bfseries 78.98&\bfseries $-0.1261$&\bfseries 325,014&\bfseries $-0.65$ [$-0.76$, $-0.53$]\\
+1800&22&1,042,288&81.67&$-0.1586$&195,588&$-0.84$ [$-0.98$, $-0.70$]\\
+3600&12&1,760,384&78.11&$-0.1056$&415,250&$-0.75$ [$-0.85$, $-0.64$]\\
+3600&17&1,266,565&81.84&$-0.1381$&246,405&$-0.78$ [$-0.91$, $-0.65$]\\
+3600&22&952,321&84.44&$-0.1696$&155,114&$-0.92$ [$-1.08$, $-0.77$]\\
+\midrule
+\multicolumn{7}{@{}l}{\textbf{Five-minute markets}}\\
+1&11&2,138,570&63.89&$-0.0398$&169,472&$+0.02$ [$-0.17$, $0.22$]\\
+1&16&1,018,629&66.68&$-0.0651$&63,003&$+0.20$ [$-0.11$, $0.51$]\\
+1&21&544,332&69.19&$-0.0947$&28,761&$+0.43$ [$-0.02$, $0.87$]\\
+5&11&2,014,675&66.87&$-0.0470$&759,306&$+0.16$ [$0.08$, $0.25$]\\
+\bfseries 5&\bfseries 16&\bfseries 978,434&\bfseries 69.92&\bfseries $-0.0760$&\bfseries 288,517&\bfseries $+0.26$ [$0.13$, $0.40$]\\
+5&21&527,552&72.72&$-0.1100$&128,553&$+0.31$ [$0.12$, $0.51$]\\
+15&11&1,830,304&71.73&$-0.0588$&880,134&$+0.10$ [$0.03$, $0.17$]\\
+15&16&980,957&74.69&$-0.0901$&399,727&$+0.13$ [$0.02$, $0.23$]\\
+15&21&550,441&77.59&$-0.1277$&187,095&$+0.26$ [$0.11$, $0.41$]\\
+\midrule
+\multicolumn{7}{@{}l}{\textbf{Fifteen-minute markets}}\\
+30&14&553,715&71.13&$-0.0695$&257,937&$+0.26$ [$0.13$, $0.40$]\\
+30&19&288,246&74.23&$-0.1039$&107,539&$+0.22$ [$0.01$, $0.43$]\\
+30&24&162,328&77.23&$-0.1434$&48,410&$+0.24$ [$-0.07$, $0.55$]\\
+60&14&548,665&74.57&$-0.0791$&285,595&$+0.29$ [$0.17$, $0.41$]\\
+\bfseries 60&\bfseries 19&\bfseries 307,425&\bfseries 77.27&\bfseries $-0.1138$&\bfseries 136,398&\bfseries $+0.15$ [$-0.03$, $0.33$]\\
+60&24&178,918&79.96&$-0.1538$&65,720&$+0.12$ [$-0.14$, $0.38$]\\
+120&14&491,198&79.54&$-0.0939$&252,475&$+0.44$ [$0.32$, $0.56$]\\
+120&19&306,583&81.77&$-0.1273$&141,215&$+0.26$ [$0.10$, $0.42$]\\
+120&24&189,600&83.93&$-0.1671$&75,542&$+0.26$ [$0.04$, $0.48$]\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The improvement rate and mean change use all jumps. The entry calculation uses only adjacent jumps with a later taker purchase of at least one share of the rising token. The delay can exceed a slot. The accompanying data also give gains for entry restricted to the next slot, counts of contributing markets and confidence margins for every outcome. The sets of jumps and purchases can change across rows. In one-second slots the next-slot restriction leaves only one purchase at each of the 11 and 16~pp thresholds and none at 21~pp. The data omit confidence intervals when fewer than two markets contribute.

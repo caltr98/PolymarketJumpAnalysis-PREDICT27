@@ -1,0 +1,79 @@
+\section*{Two-sided liquidity provision and payments}
+Here we use the paper's full-history flags on the seven-month execution sample. The inclusive flag covers 43,730,726 fills and exact closure covers 37,712,414. Relative to the full-history inclusive flag, applying the detector to seven months alone omits 23,528 fills and adds 44.
+
+A maker qualifies as two-sided when it has supplied liquidity in both directions in the same market against wallets other than the focal taker. We measure prior activity strictly before each fill in settlement order. We also check positive maker rebates by wallet, market and UTC day. The public records cover all 547,416 maker-days for flagged fills and 12 additional days for the reversal checks.
+
+\begin{table}[!ht]\centering\small
+\caption{Percentage of inclusive circular fills by maker activity. The quantity split uses the archived trade amounts. The last column weights all fills by dollars.}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Maker evidence&All&Excl. 0.02&Only 0.02&Dollars\\\midrule
+Earlier two-sided fills&79.96&83.97&42.39&58.00\\
+Same-market daily rebate&95.37&94.90&99.74&72.31\\
+Both&76.27&79.89&42.32&53.04\\\bottomrule
+\end{tabular}\end{table}
+
+Of 43,730,726 fills, 41,704,266 have a maker with a positive rebate that day. Of these, 33,352,951 also have earlier two-sided evidence. Under exact closure the corresponding counts are 36,125,898 and 28,507,732. A circular fill can itself earn a rebate. The payment establishes neither the motivation for the fill nor common control. The separate wallet payout feed records liquidity rewards for 23,828 of 85,597 wallets without identifying the market.
+
+\subsection*{Why conditioning on the pair matters}
+If we first require the same two wallets to trade again in the opposite direction at the same archived size, 11,788,291 of 12,325,417 reversals (95.64\%) preserve the maker role. This statistic measures role persistence conditional on the pair meeting again. The 17.80\% estimate instead selects taker reversals before identifying the maker and uses native quantities.
+
+\subsection*{Comparing fills within the same slot}
+We retain 1,752,256 of the paper's 2,598,036 matched pairs with both endpoints in the observation period. These pairs cover 856,715 markets and 1,497,625 distinct controls. Reuse contributes 254,631 control occurrences. We classify each of 121,416,198 distinct fills under both rules and form the complement separately for each. Native quantities change the 0.02 classification for 18 of 12,123,916 inclusive circular fills in these slots.
+\clearpage
+\section*{Matched jump and control results}
+For each slot we subtract the fraction of noncircular fills whose maker previously supplied both sides from the corresponding fraction of circular fills. We require both populations in that slot. For the difference between gaps we require both populations in both slots and weight each eligible pair equally. This restriction leaves 284,529 pairs in 194,430 markets for the inclusive rule, excluding 1,467,727 pairs. The 95\% intervals cluster by market, retaining repeated controls.
+
+\begin{table}[!ht]\centering\small
+\caption{Prior two-sided activity (\%) on common pairs. C denotes circular fills and N the complement. The last column is the jump gap minus the control gap in percentage points.}
+\begin{tabular}{@{}llrrrrrr@{}}\toprule
+&&&\multicolumn{2}{c}{Jump}&\multicolumn{2}{c}{Control}&\\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Rule&Size&Pairs&C&N&C&N&Diff.\\\midrule
+1\%&All&284,529&80.49&62.85&75.56&61.90&3.97\\
+&Excl. 0.02&248,788&84.62&64.84&79.17&63.91&4.52\\
+&Only 0.02&14,880&57.22&23.31&54.24&22.65&2.32\\
+Exact&All&266,049&80.52&63.77&75.75&62.79&3.80\\
+&Excl. 0.02&229,073&85.01&65.94&79.68&64.98&4.37\\
+&Only 0.02&14,880&57.22&23.31&54.24&22.65&2.32\\\bottomrule
+\end{tabular}\end{table}
+
+The inclusive gap is 17.63 points in jumps and 13.66 in controls. The difference is 3.97 points (95\% interval 3.83 to 4.12). Excluding 0.02 shares gives 4.52 (4.38 to 4.66). For 0.02 shares alone it is 2.32 (1.51 to 3.13). Exact closure gives 3.80 (3.65 to 3.94) for all sizes. Using each endpoint's available sample separately gives 15.79 points for 473,463 jump slots and 12.12 for 447,712 control occurrences. These samples differ, so subtracting those two estimates would change the comparison.
+
+\subsection*{Interpretation and checks}
+Prior two-sided activity is more common on circular fills even within the same slot. Active makers have more opportunities to meet a returning taker. The data support this mechanism but cannot separate it from coordination for a specific pair.
+
+An independent SQL calculation reproduces the common-pair estimate and interval. The execution archive agrees on slot labels and flags for every matched fill. Across 300 validation markets, independent enumeration reproduces the detector's labels on 258,820 fills under both rules for the observed data and one draw per shuffle. The accompanying tables include all simulation and sensitivity settings.
+
+\clearpage
+\section*{Maker rebates in matched slots}
+The high rebate rate among circular fills in Table~S9 raises the question of how often makers on other fills in the same slots also earned rebates. We obtained responses for all 2,332,991 maker-days in the matched sample. For each fill, we checked whether its maker had a positive rebate record in that market on the same UTC day. The record can include the fill itself or later trades that day.
+
+For the pairs in Table~S10, panel~A of Table~\ref{tab:matchedrebates} shows that rebate rates were close to 97\% for both groups under the inclusive rule. Across 284,529 pairs, the gap between circular and noncircular fills was 0.33 percentage points in jumps and 0.22 in controls. The difference between these gaps was 0.10 points (market-clustered 95\% interval 0.07 to 0.13).
+
+\begin{table}[!ht]\centering\small
+\caption{Maker rebate records on circular (C) and noncircular (N) fills. Rates are percentages and gaps are in percentage points.}\label{tab:matchedrebates}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrr@{}}\toprule
+&&\multicolumn{2}{c}{Jump}&\multicolumn{2}{c}{Control}&\multicolumn{3}{c}{Gaps}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(l){7-9}
+Rule&Size&C&N&C&N&Jump&Control&Diff.\\\midrule
+\multicolumn{9}{@{}l}{\emph{A. Same-market rebate on the day of the fill}}\\
+1\%&All&97.16&96.83&97.16&96.93&0.33&0.22&0.10\\
+&Excl. 0.02&96.77&96.40&96.77&96.52&0.37&0.26&0.12\\
+&Only 0.02&99.76&99.76&99.76&99.76&0.00&0.00&0.00\\
+Exact&All&97.23&96.98&97.23&97.06&0.26&0.17&0.09\\
+&Excl. 0.02&96.81&96.51&96.81&96.61&0.30&0.19&0.10\\
+&Only 0.02&99.76&99.76&99.76&99.76&0.00&0.00&0.00\\
+\midrule
+\multicolumn{9}{@{}l}{\emph{B. Rebate and prior two-sided trading with other wallets}}\\
+1\%&All&78.36&61.20&73.61&60.29&17.16&13.32&3.84\\
+&Excl. 0.02&82.19&62.95&76.95&62.08&19.24&14.87&4.37\\
+&Only 0.02&57.15&23.29&54.16&22.62&33.86&31.55&2.31\\
+Exact&All&78.43&62.16&73.82&61.22&16.28&12.60&3.67\\
+&Excl. 0.02&82.58&64.07&77.46&63.17&18.52&14.29&4.23\\
+&Only 0.02&57.15&23.29&54.16&22.62&33.86&31.55&2.31\\
+\bottomrule
+\end{tabular*}\end{table}
+
+Panel~B of Table~\ref{tab:matchedrebates} counts fills whose maker also supplied both sides to other wallets before the fill. With this additional requirement, the gap was 17.16 points in jumps and 13.32 in controls. The difference of 3.84 points (95\% interval 3.70 to 3.99) was close to the 3.97 points obtained from prior activity alone. It was 4.37 points (4.22 to 4.51) after excluding 0.02-share fills and 2.31 points (1.50 to 3.12) for those fills alone.
+
+Each rate averages the corresponding within-slot percentages over the same pairs. We calculate the circular minus noncircular gaps and their difference (jump minus control) before rounding. For 0.02-share fills alone, the difference in panel~A was 0.0017 points (95\% interval $-0.0016$ to 0.0050).

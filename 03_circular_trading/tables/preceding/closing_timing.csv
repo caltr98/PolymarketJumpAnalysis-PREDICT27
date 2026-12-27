@@ -1,0 +1,41 @@
+rule,endpoint_group,closing_timing,category,jumps
+exact,both,after_jump,5/15-min crypto,26263
+exact,both,after_jump,All,35783
+exact,both,after_jump,Crypto (excl. 5/15 min),1221
+exact,both,after_jump,"Non-sports, non-crypto",3042
+exact,both,after_jump,Sports & esports,5257
+exact,both,during_jump,5/15-min crypto,326780
+exact,both,during_jump,All,516614
+exact,both,during_jump,Crypto (excl. 5/15 min),49262
+exact,both,during_jump,"Non-sports, non-crypto",22708
+exact,both,during_jump,Sports & esports,117864
+exact,jump_only,after_jump,5/15-min crypto,41641
+exact,jump_only,after_jump,All,68388
+exact,jump_only,after_jump,Crypto (excl. 5/15 min),3905
+exact,jump_only,after_jump,"Non-sports, non-crypto",9645
+exact,jump_only,after_jump,Sports & esports,13197
+exact,jump_only,during_jump,5/15-min crypto,97678
+exact,jump_only,during_jump,All,162497
+exact,jump_only,during_jump,Crypto (excl. 5/15 min),17518
+exact,jump_only,during_jump,"Non-sports, non-crypto",15143
+exact,jump_only,during_jump,Sports & esports,32158
+tol1pct,both,after_jump,5/15-min crypto,27410
+tol1pct,both,after_jump,All,38982
+tol1pct,both,after_jump,Crypto (excl. 5/15 min),1549
+tol1pct,both,after_jump,"Non-sports, non-crypto",3697
+tol1pct,both,after_jump,Sports & esports,6326
+tol1pct,both,during_jump,5/15-min crypto,339176
+tol1pct,both,during_jump,All,552679
+tol1pct,both,during_jump,Crypto (excl. 5/15 min),52482
+tol1pct,both,during_jump,"Non-sports, non-crypto",25796
+tol1pct,both,during_jump,Sports & esports,135225
+tol1pct,jump_only,after_jump,5/15-min crypto,43816
+tol1pct,jump_only,after_jump,All,74902
+tol1pct,jump_only,after_jump,Crypto (excl. 5/15 min),4263
+tol1pct,jump_only,after_jump,"Non-sports, non-crypto",11105
+tol1pct,jump_only,after_jump,Sports & esports,15718
+tol1pct,jump_only,during_jump,5/15-min crypto,98759
+tol1pct,jump_only,during_jump,All,170643
+tol1pct,jump_only,during_jump,Crypto (excl. 5/15 min),17933
+tol1pct,jump_only,during_jump,"Non-sports, non-crypto",17005
+tol1pct,jump_only,during_jump,Sports & esports,36946

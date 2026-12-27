@@ -1,0 +1,41 @@
+category,participants,rule,match_status,jumps,closing_flagged,closing_pct
+5/15-min crypto,all_market_participants,exact,matched,1280279,492116,38.43818417704266
+5/15-min crypto,all_market_participants,exact,no_eligible_nonjump_in_market,5580,246,4.408602150537634
+5/15-min crypto,all_market_participants,tol1pct,matched,1280279,508850,39.74524302905851
+5/15-min crypto,all_market_participants,tol1pct,no_eligible_nonjump_in_market,5580,311,5.573476702508961
+5/15-min crypto,slot_participants,exact,matched,1280279,492099,38.43685634146932
+5/15-min crypto,slot_participants,exact,no_eligible_nonjump_in_market,5580,246,4.408602150537634
+5/15-min crypto,slot_participants,tol1pct,matched,1280279,508831,39.743758977535364
+5/15-min crypto,slot_participants,tol1pct,no_eligible_nonjump_in_market,5580,311,5.573476702508961
+All,all_market_participants,exact,matched,2598036,775671,29.856052802963468
+All,all_market_participants,exact,no_eligible_nonjump_in_market,122016,7611,6.237706530291109
+All,all_market_participants,tol1pct,matched,2598036,828007,31.870497560464905
+All,all_market_participants,tol1pct,no_eligible_nonjump_in_market,122016,9199,7.539175190138998
+All,slot_participants,exact,matched,2598036,775127,29.83511390912212
+All,slot_participants,exact,no_eligible_nonjump_in_market,122016,7608,6.235247836349331
+All,slot_participants,tol1pct,matched,2598036,827301,31.843323187207567
+All,slot_participants,tol1pct,no_eligible_nonjump_in_market,122016,9196,7.53671649619722
+Crypto (excl. 5/15 min),all_market_participants,exact,matched,143757,68224,47.45786292145774
+Crypto (excl. 5/15 min),all_market_participants,exact,no_eligible_nonjump_in_market,20115,3682,18.304747700720856
+Crypto (excl. 5/15 min),all_market_participants,tol1pct,matched,143757,72104,50.156861926723565
+Crypto (excl. 5/15 min),all_market_participants,tol1pct,no_eligible_nonjump_in_market,20115,4123,20.49714143673875
+Crypto (excl. 5/15 min),slot_participants,exact,matched,143757,68192,47.435603135847295
+Crypto (excl. 5/15 min),slot_participants,exact,no_eligible_nonjump_in_market,20115,3681,18.299776286353467
+Crypto (excl. 5/15 min),slot_participants,tol1pct,matched,143757,72061,50.12695033980954
+Crypto (excl. 5/15 min),slot_participants,tol1pct,no_eligible_nonjump_in_market,20115,4122,20.492170022371365
+"Non-sports, non-crypto",all_market_participants,exact,matched,343451,50389,14.671379614559282
+"Non-sports, non-crypto",all_market_participants,exact,no_eligible_nonjump_in_market,3859,149,3.861103912930811
+"Non-sports, non-crypto",all_market_participants,tol1pct,matched,343451,57431,16.721744877726373
+"Non-sports, non-crypto",all_market_participants,tol1pct,no_eligible_nonjump_in_market,3859,172,4.45711324177248
+"Non-sports, non-crypto",slot_participants,exact,matched,343451,50049,14.57238441582642
+"Non-sports, non-crypto",slot_participants,exact,no_eligible_nonjump_in_market,3859,149,3.861103912930811
+"Non-sports, non-crypto",slot_participants,tol1pct,matched,343451,57004,16.597418554611867
+"Non-sports, non-crypto",slot_participants,tol1pct,no_eligible_nonjump_in_market,3859,172,4.45711324177248
+Sports & esports,all_market_participants,exact,matched,830549,164942,19.859394207927526
+Sports & esports,all_market_participants,exact,no_eligible_nonjump_in_market,92462,3534,3.822110704938245
+Sports & esports,all_market_participants,tol1pct,matched,830549,189622,22.830922678854588
+Sports & esports,all_market_participants,tol1pct,no_eligible_nonjump_in_market,92462,4593,4.967446085959637
+Sports & esports,slot_participants,exact,matched,830549,164787,19.84073185326814
+Sports & esports,slot_participants,exact,no_eligible_nonjump_in_market,92462,3532,3.819947654171443
+Sports & esports,slot_participants,tol1pct,matched,830549,189405,22.804795382331445
+Sports & esports,slot_participants,tol1pct,no_eligible_nonjump_in_market,92462,4591,4.965283035192836

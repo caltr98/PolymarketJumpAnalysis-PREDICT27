@@ -1,0 +1,112 @@
+rule,endpoint_group,preceding_timing,category,jumps,evaluable,both_features
+exact,both,after_jump,5/15-min crypto,944,748,213
+exact,both,after_jump,All,1495,1212,351
+exact,both,after_jump,Crypto (excl. 5/15 min),44,31,10
+exact,both,after_jump,"Non-sports, non-crypto",225,185,60
+exact,both,after_jump,Sports & esports,282,248,68
+exact,both,before_jump,5/15-min crypto,73914,61655,25580
+exact,both,before_jump,All,116123,102734,44551
+exact,both,before_jump,Crypto (excl. 5/15 min),11567,11406,5661
+exact,both,before_jump,"Non-sports, non-crypto",5617,5105,2070
+exact,both,before_jump,Sports & esports,25025,24568,11240
+exact,both,before_or_during,5/15-min crypto,134091,115226,41250
+exact,both,before_or_during,All,254346,230847,89249
+exact,both,before_or_during,Crypto (excl. 5/15 min),32926,32181,15457
+exact,both,before_or_during,"Non-sports, non-crypto",10658,9152,3233
+exact,both,before_or_during,Sports & esports,76671,74288,29309
+exact,both,during_jump,5/15-min crypto,3092,2385,966
+exact,both,during_jump,All,10705,8931,3470
+exact,both,during_jump,Crypto (excl. 5/15 min),1097,1012,440
+exact,both,during_jump,"Non-sports, non-crypto",1679,1287,444
+exact,both,during_jump,Sports & esports,4837,4247,1620
+exact,both,during_or_after,5/15-min crypto,1562,1139,288
+exact,both,during_or_after,All,2088,1653,433
+exact,both,during_or_after,Crypto (excl. 5/15 min),45,41,8
+exact,both,during_or_after,"Non-sports, non-crypto",216,214,62
+exact,both,during_or_after,Sports & esports,265,259,75
+exact,both,unresolved,5/15-min crypto,139440,119970,36496
+exact,both,unresolved,All,167640,146254,45575
+exact,both,unresolved,Crypto (excl. 5/15 min),4804,4391,1477
+exact,both,unresolved,"Non-sports, non-crypto",7355,6790,2217
+exact,both,unresolved,Sports & esports,16041,15103,5385
+exact,preceding_only,after_jump,5/15-min crypto,1733,1283,410
+exact,preceding_only,after_jump,All,3343,2552,815
+exact,preceding_only,after_jump,Crypto (excl. 5/15 min),122,96,25
+exact,preceding_only,after_jump,"Non-sports, non-crypto",875,656,202
+exact,preceding_only,after_jump,Sports & esports,613,517,178
+exact,preceding_only,before_jump,5/15-min crypto,44915,38736,19970
+exact,preceding_only,before_jump,All,110300,100407,59826
+exact,preceding_only,before_jump,Crypto (excl. 5/15 min),15982,15635,11974
+exact,preceding_only,before_jump,"Non-sports, non-crypto",8765,6993,3090
+exact,preceding_only,before_jump,Sports & esports,40638,39043,24792
+exact,preceding_only,during_jump,5/15-min crypto,1,1,0
+exact,preceding_only,during_jump,All,14,11,5
+exact,preceding_only,during_jump,"Non-sports, non-crypto",6,4,2
+exact,preceding_only,during_jump,Sports & esports,7,6,3
+exact,preceding_only,during_or_after,5/15-min crypto,1009,809,280
+exact,preceding_only,during_or_after,All,1627,1397,465
+exact,preceding_only,during_or_after,Crypto (excl. 5/15 min),64,59,14
+exact,preceding_only,during_or_after,"Non-sports, non-crypto",279,263,86
+exact,preceding_only,during_or_after,Sports & esports,275,266,85
+exact,preceding_only,unresolved,5/15-min crypto,73758,60274,23009
+exact,preceding_only,unresolved,All,156430,133880,58744
+exact,preceding_only,unresolved,Crypto (excl. 5/15 min),14204,13074,8378
+exact,preceding_only,unresolved,"Non-sports, non-crypto",17429,14110,5011
+exact,preceding_only,unresolved,Sports & esports,51039,46422,22346
+tol1pct,both,after_jump,5/15-min crypto,1037,816,235
+tol1pct,both,after_jump,All,1744,1381,390
+tol1pct,both,after_jump,Crypto (excl. 5/15 min),73,53,14
+tol1pct,both,after_jump,"Non-sports, non-crypto",276,215,59
+tol1pct,both,after_jump,Sports & esports,358,297,82
+tol1pct,both,before_jump,5/15-min crypto,76685,64196,26770
+tol1pct,both,before_jump,All,123840,109830,47824
+tol1pct,both,before_jump,Crypto (excl. 5/15 min),12341,12106,6055
+tol1pct,both,before_jump,"Non-sports, non-crypto",6389,5741,2324
+tol1pct,both,before_jump,Sports & esports,28425,27787,12675
+tol1pct,both,before_or_during,5/15-min crypto,140772,121078,43361
+tol1pct,both,before_or_during,All,275097,248697,96535
+tol1pct,both,before_or_during,Crypto (excl. 5/15 min),34751,33668,16205
+tol1pct,both,before_or_during,"Non-sports, non-crypto",12081,10091,3550
+tol1pct,both,before_or_during,Sports & esports,87493,83860,33419
+tol1pct,both,during_jump,5/15-min crypto,3435,2592,1031
+tol1pct,both,during_jump,All,12462,9985,3869
+tol1pct,both,during_jump,Crypto (excl. 5/15 min),1162,1021,440
+tol1pct,both,during_jump,"Non-sports, non-crypto",1997,1413,495
+tol1pct,both,during_jump,Sports & esports,5868,4959,1903
+tol1pct,both,during_or_after,5/15-min crypto,1565,1137,297
+tol1pct,both,during_or_after,All,2171,1725,468
+tol1pct,both,during_or_after,Crypto (excl. 5/15 min),60,53,11
+tol1pct,both,during_or_after,"Non-sports, non-crypto",239,235,71
+tol1pct,both,during_or_after,Sports & esports,307,300,89
+tol1pct,both,unresolved,5/15-min crypto,143092,122684,37446
+tol1pct,both,unresolved,All,176347,153371,47993
+tol1pct,both,unresolved,Crypto (excl. 5/15 min),5644,5002,1721
+tol1pct,both,unresolved,"Non-sports, non-crypto",8511,7736,2495
+tol1pct,both,unresolved,Sports & esports,19100,17949,6331
+tol1pct,preceding_only,after_jump,5/15-min crypto,1979,1401,441
+tol1pct,preceding_only,after_jump,All,4073,2888,894
+tol1pct,preceding_only,after_jump,Crypto (excl. 5/15 min),158,113,28
+tol1pct,preceding_only,after_jump,"Non-sports, non-crypto",1107,753,219
+tol1pct,preceding_only,after_jump,Sports & esports,829,621,206
+tol1pct,preceding_only,before_jump,5/15-min crypto,46168,39430,20379
+tol1pct,preceding_only,before_jump,All,118033,105737,62808
+tol1pct,preceding_only,before_jump,Crypto (excl. 5/15 min),16238,15720,12104
+tol1pct,preceding_only,before_jump,"Non-sports, non-crypto",10025,7549,3310
+tol1pct,preceding_only,before_jump,Sports & esports,45602,43038,27015
+tol1pct,preceding_only,before_or_during,5/15-min crypto,2,1,0
+tol1pct,preceding_only,before_or_during,All,3,2,0
+tol1pct,preceding_only,before_or_during,Sports & esports,1,1,0
+tol1pct,preceding_only,during_jump,5/15-min crypto,1,1,0
+tol1pct,preceding_only,during_jump,All,11,8,4
+tol1pct,preceding_only,during_jump,"Non-sports, non-crypto",4,2,1
+tol1pct,preceding_only,during_jump,Sports & esports,6,5,3
+tol1pct,preceding_only,during_or_after,5/15-min crypto,998,794,266
+tol1pct,preceding_only,during_or_after,All,1640,1405,457
+tol1pct,preceding_only,during_or_after,Crypto (excl. 5/15 min),62,59,12
+tol1pct,preceding_only,during_or_after,"Non-sports, non-crypto",303,286,87
+tol1pct,preceding_only,during_or_after,Sports & esports,277,266,92
+tol1pct,preceding_only,unresolved,5/15-min crypto,75917,60804,23217
+tol1pct,preceding_only,unresolved,All,168593,141541,62032
+tol1pct,preceding_only,unresolved,Crypto (excl. 5/15 min),14943,13379,8539
+tol1pct,preceding_only,unresolved,"Non-sports, non-crypto",19349,15195,5371
+tol1pct,preceding_only,unresolved,Sports & esports,58384,52163,24905
